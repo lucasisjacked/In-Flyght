@@ -1,0 +1,10 @@
+# downloaded data: rebuilt by scripts/get_data.sh, never committed
+data/
+
+# large raw simulation output (keep small summaries in results/)
+results/raw/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

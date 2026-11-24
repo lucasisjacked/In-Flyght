@@ -1,0 +1,4 @@
+experiment,n_active_either,pearson_r,top20_overlap,top20_unstimulated_overlap,frac_within_2se,spikes_per_trial_brian,spikes_per_trial_fast,readout,readout_hz_brian,readout_hz_fast,fast_seconds_per_trial,passes
+sugarR_v783,449,0.9998,19,20,0.976,13514.0,13510.0,MN9,83.3,83.1,0.81,True
+waterR_v783,271,0.9997,20,20,0.945,5276.0,5217.0,MN9,6.4,5.5,0.38,True
+sugarR_bitter_v783,445,0.9997,8,20,0.946,13410.0,13506.0,MN9,8.0,7.4,0.5,True

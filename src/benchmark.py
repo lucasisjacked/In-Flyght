@@ -103,9 +103,13 @@ def hampel():
         "aBN1": (to783([720575940630907434]), "high", "Shiu et al. figures.ipynb cell 62 (FlyWire type SAD093)"),
         "aDN1": (to783([720575940616185531]), "medium", "Shiu et al. figures.ipynb cell 54, variable id_DN1_1 (one neuron)"),
         "aDN2": (to783([720575940629806974]), "medium", "Shiu et al. figures.ipynb cell 54, variable id_DN2_l (one neuron)"),
-        "aJO (zones C/E)": (to783(sets["neu_JON_CE"]), "medium", "Shiu et al. JO-CE set (figures.ipynb cell 50); Hampel's aJO+C/E driver may differ"),
+        "aJO (zones C/E)": (to783(sets["neu_JON_CE"]), "medium", "Shiu et al. JO-CE set (figures.ipynb cell 50); Hampel's aJO+C/E driver may differ. Note: eLife 108044 reports that in the connectome only JO-F neurons connect to aBN2 and aDN2, so the driver may include other JO subtypes"),
     }
     known["aDN (aDN-LexA)"] = (known["aDN1"][0] + known["aDN2"][0], "medium", "aDN1 + aDN2 as above")
+    # aBN2: three LB23 neurons labeled aBN2_1-3 in Supplementary file 16 (column Fig13E) of
+    # eLife 108044 (Hampel/Seeds lab, mechanosensory connectome of the head), v783 root IDs.
+    known["aBN2"] = (to783([720575940634683237, 720575940618961857, 720575940621355759]), "high",
+                     "eLife 108044 Supplementary file 16 (aBN2_1-3, v783 IDs)")
     rows = []
     for r in d.itertuples():
         s = known.get(r.stim_type)

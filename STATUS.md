@@ -2,17 +2,19 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-21 (session 1)
+Last updated: 2026-11-23 (session 1)
 
 ## Where things stand
 
 **Phase 0 (setup): done.** Passed the "done when" check from a fresh clone (see below).
 **Next: Phase 1 (reproduce Shiu's results).** Phase 4 (benchmark) can start in parallel.
 
+**Repo location:** the project lives in the GitHub repo `pkqv8s4w6w-cmyk/RankedLife` (it was wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private-until-Phase-1 plan, because repo settings can't be changed from here. If it gets renamed to `flyconnectome-weights`, update the clone URL below.
+
 ## Session start checklist
 
 ```bash
-git clone https://github.com/pkqv8s4w6w-cmyk/flyconnectome-weights.git && cd flyconnectome-weights
+git clone https://github.com/pkqv8s4w6w-cmyk/RankedLife.git flyconnectome-weights && cd flyconnectome-weights
 pip install --break-system-packages -r requirements.txt
 bash scripts/get_data.sh     # ~20 s, ~420 MB into data/
 nproc; free -h               # was 2 cores, 7.8 GB RAM, no GPU on 2026-11-21
@@ -48,4 +50,5 @@ nproc; free -h               # was 2 cores, 7.8 GB RAM, no GPU on 2026-11-21
 
 ## Waiting on Lucas
 
-- Nothing right now.
+- **Make the repo private** (GitHub → RankedLife → Settings → General → Danger Zone → Change visibility). Remind him every session until it's done.
+- Optional: rename the repo to `flyconnectome-weights` and update its description (same Settings page).

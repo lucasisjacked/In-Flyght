@@ -1,0 +1,5 @@
+comparison,our_run,reference_file,active_ours,active_ref,spikes_per_trial_ours,spikes_per_trial_ref,pearson_r,spearman_rho,top20_overlap,top20_overlap_unstimulated,n_neurons_ge1hz,frac_within_2se,sugar_mean_hz_ours,sugar_mean_hz_ref,mn9_hz_ours,mn9_hz_ref
+200 Hz vs repo sugarR.parquet,sugarR_v630_200Hz,sugarR.parquet,447,448,16973.0,17052.0,0.9998,0.9993,19.0,20.0,392.0,0.962,196.5,196.8,93.6,93.3
+100 Hz vs repo sugarR_100Hz.parquet,sugarR_v630_100Hz,sugarR_100Hz.parquet,414,404,9718.0,9636.0,0.9997,0.9984,16.0,20.0,348.0,0.983,99.4,99.0,66.6,67.0
+150 Hz (notebook's stated rate) vs repo sugarR.parquet,sugarR_v630,sugarR.parquet,433,448,13658.0,17052.0,0.9949,0.9892,19.0,19.0,397.0,0.045,148.5,196.8,83.0,93.3
+150 Hz vs Shiu's printed notebook output (commit 3fcc161),sugarR_v630,example.ipynb@3fcc161 cell outputs,433,433,13658.0,13698.0,,,,,,,,,,

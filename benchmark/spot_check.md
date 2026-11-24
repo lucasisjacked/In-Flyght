@@ -18,3 +18,18 @@ Ten benchmark rows picked at random (pandas `sample`, `random_state=20261124`) f
 Tips:
 - Franconville rows: the interactive site lets you click a pair and see its traces and whether it was significant. Rows marked "no response" are pairs the paper did not find significant (p < 0.01 vs controls).
 - Shiu & Sterne 2022 "taste" rows come from Fig. 3B, where the fly's proboscis was touched with sugar, water or bitter solution.
+
+## Rows that need a check before they can be used (not random)
+
+These rows came from text that was weak, implied, or read through a summarizing tool. Please confirm each against the figure.
+
+| exp_id | Paper | Figure | Activated | Recorded | Benchmark says | What to check | OK? |
+|---|---|---|---|---|---|---|---|
+| hampel2015_004 | https://elifesciences.org/articles/08758 | Fig. 6D | aJO (zones C/E) | aDN2 | excited / increased (+1) | the paper calls this response "weak"; should it count as excited or as no response? | |
+| shiu2022_004 | https://elifesciences.org/articles/79887 | Fig. 5C | sugar GRNs (Gr5a) | G2N-1 | excited / increased (+1) | the text implies G2N-1 responds to sugar GRN activation; confirm in Fig. 5C | |
+| shiu2024_001 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 5H (preprint) | JO-CE | aBN1 | excited / increased (+1) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |
+| shiu2024_002 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 5H (preprint) | JO-F | aBN1 | no response / no change (0) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |
+| shiu2024_003 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 3D (preprint) | Ir94e GRNs + sugar (low) | MN9 / PER | inhibited / decreased (−1) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |
+| shiu2024_004 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 3C (preprint) | bitter GRNs + sugar (low) | MN9 / PER | inhibited / decreased (−1) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |
+| shiu2024_005 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 3D (preprint) | Ir94e GRNs + sugar (high) | MN9 / PER | no response / no change (0) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |
+| shiu2024_006 | https://www.biorxiv.org/content/10.1101/2023.05.02.539144 | Fig. 3C (preprint) | bitter GRNs + sugar (high) | MN9 / PER | inhibited / decreased (−1) | confirm the quoted result and the panel letter in the preprint (or the published paper) | |

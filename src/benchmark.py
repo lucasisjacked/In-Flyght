@@ -159,8 +159,33 @@ def shiu2022():
     return rows
 
 
+def shiu2024():
+    """Shiu et al. 2024 experimental tests (from the bioRxiv preprint text).
+    Neuron sets are Shiu's own (figures.ipynb), so the mapping is high confidence.
+    All rows stay 'check' until the quotes are verified against the PDF."""
+    d = pd.read_csv(SRC / "shiu2024_rows.csv")
+    sets = json.load(open(ROOT / "results" / "phase1" / "shiu_v630_sets.json"))
+    MN9, ABN1 = 720575940660219265, 720575940630907434
+    groups = {"JO-CE": sets["neu_JON_CE"], "JO-F": sets["neu_JON_F"], "aBN1": [ABN1], "MN9 / PER": [MN9],
+              "sugar": sets["neu_sugar"], "bitter": sets["neu_bitter"], "Ir94e": sets["neu_ir94e"]}
+    rows = []
+    for r in d.itertuples():
+        stim_keys = [k for k in ("JO-CE", "JO-F", "Ir94e", "bitter", "sugar") if k in r.stim_type]
+        s_ids = to783(sum((groups[k] for k in stim_keys), []))
+        t_ids = to783(groups[r.readout_type])
+        rows.append(dict(
+            source_key=f"shiu2024:{r.pair}", source_doi=r.source_doi, figure=r.figure,
+            stim_cell_type=r.stim_type, stim_flywire_ids=fmt(s_ids),
+            readout_cell_type=r.readout_type, readout_flywire_ids=fmt(t_ids),
+            method=r.method, outcome_sign=int(r.outcome_sign), outcome_size="",
+            mapping_confidence="high", usable="check", calibration=False,
+            interaction="sucrose" in r.pair, group="shiu2024",
+            notes=f"{r.notes}; neuron sets: Shiu et al. figures.ipynb ({', '.join(stim_keys)}); evidence: {r.evidence}"))
+    return rows
+
+
 def main():
-    rows = franconville() + hampel() + shiu2022()
+    rows = franconville() + hampel() + shiu2022() + shiu2024()
     df = pd.DataFrame(rows)
     df.insert(0, "exp_id", [f"{g}_{i:03d}" for g, i in zip(df.group, df.groupby("group").cumcount() + 1)])
     # every row must cite a paper and a figure

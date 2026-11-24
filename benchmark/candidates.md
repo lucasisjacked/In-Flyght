@@ -21,4 +21,5 @@ Search terms used so far: "Drosophila CsChrimson activation calcium imaging func
 - Franconville 2018: 46 (both cell types mapped, self-stimulation excluded). Of those, 39 have high confidence on both sides.
 - Hampel 2015: 8 usable pairs. FlyWire: aBN1 = SAD093 and aDN1/aDN2 IDs are in Shiu's figures.ipynb cell 54; aBN2 and the aJO-C/E group still need mapping.
 - Shiu & Sterne 2022: 36 rows (35 without the flagged one), pending v630→v783 ID mapping.
-- Others: not extracted yet.
+- Shiu et al. 2024 (preprint text): 6 rows marked 'check' (JO-CE/JO-F → aBN1; Ir94e and bitter vs 50 mM / 1 M sucrose PER). The Fig. 2 screen of 106 cell types needs the figure itself.
+- Total: 121 rows, 81 usable now, 8 waiting on a check.

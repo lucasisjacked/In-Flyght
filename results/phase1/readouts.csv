@@ -1,5 +1,7 @@
-experiment,connectome,readout,readout_rate_hz,readout_sd_hz,fires,source
-sugarR,v630,MN9,83.0,5.4,True,Shiu et al. repo example.ipynb cells 3 and 7
-sugarR,v783,MN9,83.3,4.5,True,Shiu et al. 2024 Fig. 1; figures.ipynb cells 4-5
-waterR,v630,MN9,6.3,3.1,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33
-waterR,v783,MN9,6.4,3.0,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33
+experiment,connectome,readout,readout_rate_hz,readout_sd_hz,fires,source,sugar_alone_rate_hz,change_vs_sugar_alone_hz
+sugarR,v630,MN9,83.0,5.4,True,Shiu et al. repo example.ipynb cells 3 and 7,,
+sugarR,v783,MN9,83.3,4.5,True,Shiu et al. 2024 Fig. 1; figures.ipynb cells 4-5,,
+waterR,v630,MN9,6.3,3.1,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33,,
+waterR,v783,MN9,6.4,3.0,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33,,
+sugarR_bitter,v630,MN9,7.7,3.3,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23-24 (sugar + bitter grid, 150/150 Hz point)",83.0,-75.3
+sugarR_bitter,v783,MN9,8.0,3.6,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23-24 (sugar + bitter grid, 150/150 Hz point)",83.3,-75.4

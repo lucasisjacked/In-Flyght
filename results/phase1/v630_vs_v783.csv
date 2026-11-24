@@ -1,3 +1,4 @@
 experiment,active_v630,active_v783,pearson_r_shared_ids,spearman_shared_ids,n_shared_ids_active,n_active_v630_only_ids,n_active_v783_only_ids,max_rate_v630_only_ids,max_rate_v783_only_ids,top20_unstimulated_overlap
 sugarR,433,438,0.9998,0.9988,367,53,54,112.3,111.2,19
 waterR,265,256,1.0,0.993,223,26,26,52.0,52.5,18
+sugarR_bitter,434,431,0.9999,0.9973,350,48,47,76.4,75.5,18

@@ -2,53 +2,62 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-23 (session 1)
+Last updated: 2026-11-24 00:12 CST (session 1, still running)
 
 ## Where things stand
 
-**Phase 0 (setup): done.** Passed the "done when" check from a fresh clone (see below).
-**Next: Phase 1 (reproduce Shiu's results).** Phase 4 (benchmark) can start in parallel.
+- **Phase 0 (setup): done.**
+- **Phase 1 (reproduce Shiu): in progress.** Step 1 (v630 sugar check) is done and passed. The v783 runs for the other paper experiments are running or queued; see "Phase 1" below.
+- **Phase 4 (benchmark): started in parallel**, as the plan allows. Franconville 2018 is extracted (46 usable rows); Hampel 2015 is extracted but 3 of its 5 cell types still need FlyWire mapping.
+- Phases 2, 3, 5 and 6: not started.
 
-**Repo location:** the project lives in the GitHub repo `pkqv8s4w6w-cmyk/RankedLife` (it was wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private-until-Phase-1 plan, because repo settings can't be changed from here. If it gets renamed to `flyconnectome-weights`, update the clone URL below.
+**Repo location:** the project lives in the GitHub repo `pkqv8s4w6w-cmyk/RankedLife` (Lucas had it wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private-until-Phase-1 plan, because repo settings can't be changed from here (the proxy blocks settings writes and branch deletes). If it gets renamed to `flyconnectome-weights`, update the clone URL below.
 
 ## Session start checklist
 
 ```bash
 git clone https://github.com/pkqv8s4w6w-cmyk/RankedLife.git flyconnectome-weights && cd flyconnectome-weights
 pip install --break-system-packages -r requirements.txt
-bash scripts/get_data.sh     # ~20 s, ~420 MB into data/
-nproc; free -h               # was 2 cores, 7.8 GB RAM, no GPU on 2026-11-21
+bash scripts/get_data.sh     # ~1 min: Shiu repo, FlyWire annotations, benchmark sources, neuron table
+nproc; free -h               # was 2 cores, 7.8 GB RAM, no GPU
 ```
 
-## What's done
+Simulation output (spike chunks) is committed under `results/spikes/`, so finished trials don't need rerunning. `bash scripts/run_phase1.sh` reruns only missing trials.
 
-- `scripts/get_data.sh` fetches two repos at pinned commits into `data/` (git-ignored) and builds the neuron table:
-  - Shiu model + connectome: `philshiu/Drosophila_brain_model` @ `91bdd1e` (2024-09-14)
-  - FlyWire annotations: `flyconnectome/flywire_annotations` tag `v3.2.0` @ `a83b277` (2026-09-29)
-- `src/build_neuron_table.py` writes `data/neurons.parquet`: one row per model neuron with root ID, model index, the sign Shiu's model uses, in/out synapse totals, and annotation columns (super class, cell class/sub class, cell type, hemibrain type, side, top_nt and confidence). Column docs are in the script's docstring.
-- `requirements.txt` pinned (Python 3.13.18, brian2 2.11.0).
-- README stub with credits; MIT LICENSE; Shiu's license in `third_party/LICENSE-Shiu`.
+## Phase 1 details
+
+**Simulator wrapper:** `src/sim_brian.py` builds Shiu's network once per chunk, resets it between trials with Brian2 store/restore, seeds each trial, and saves 10-trial chunks. Two parallel workers ran out of memory (6.5 GB), so trials run serially: about 6 s per trial on v783 at 150 Hz (3.4 GB peak).
+
+**Step 1 result (v630 sugar):** see `results/phase1/v630_check.md`. The model matches Shiu's saved output to within trial noise (r = 0.9998, 96% of neurons within 2 SE, MN9 93.6 vs 93.3 Hz) **at 200 Hz**. Shiu's `results/example/sugarR.parquet` is a 200 Hz run, not the 150 Hz his notebook states. At 150 Hz our run matches the numbers his notebook printed in 2023 (13,658 vs 13,698 spikes/trial; 433 vs 433 active neurons). Brian2 2.5.1 (his version) gives the same result as 2.11.0.
+
+**v630 → v783 IDs:** 5 IDs in Shiu's sets are missing from v783. Each was mapped by wiring similarity (cosine ≥ 0.993, runner-up ≤ 0.79, cell type consistent with its set): `results/phase1/id_map_v630_to_v783.csv`, script `src/map_v630_to_v783.py`. All Shiu sets copied from `figures.ipynb` are in `results/phase1/shiu_v630_sets.json`.
+
+**Experiments (all 30 trials, 150 Hz, both connectomes):** `src/experiments.py` defines sugarR, waterR, sugarR_bitter, sugarR_ir94e, JON_all, JON_CE, JON_F on v630 and v783. Readouts: MN9 (feeding) and aBN1 (grooming). `src/phase1_summary.py` makes the per-experiment figures and CSVs once all runs exist.
+
+**Done when (plan):** v630 sugar matches (done), ≥3 experiments on v783 with a figure each, every mismatch written down. Remaining: finish the run queue, run `python3 src/phase1_summary.py`, look at figures, write `results/phase1/README.md` with mismatches.
+
+## Phase 4 details
+
+- `benchmark/candidates.md`: candidate papers and status.
+- `src/benchmark_franconville.py` → `benchmark/sources/franconville2018_pairs.csv` (70 pairs) and `benchmark/mappings/franconville2018_types.csv`. Sign and significance follow the authors' own website code (signif1 = p<0.01; sign of integNorm at 20 pulses). 18 of 24 cell types map to FlyWire through FBbt synonyms; 46 non-self pairs have both types mapped (39 high confidence on both sides).
+- `benchmark/sources/hampel2015_pairs.csv`: 9 pairs from Hampel et al. 2015 Fig. 6 (8 usable). aBN1 = FlyWire `SAD093` (Shiu's ID). aBN2, aDN1, aDN2 and the aJO-C/E group still need FlyWire mapping (try Eichler et al. 2024 eLife, grooming circuit in FAFB).
+- Next: Shiu, Sterne et al. 2022 (eLife 79887, XML already fetchable), Tobin 2017, Dhanasiri 2023; then `benchmark/experiments.csv` in the plan's format; then Lucas's 10-row spot check; then freeze the split.
 
 ## Numbers that matter
 
-- v783 model: 138,639 neurons (row order of `Completeness_783.csv` = model index), 15,091,983 connections, synapse counts 1 to 2,405 per connection.
-- Every presynaptic neuron has a single sign in `Connectivity_783.parquet` (checked). 634 neurons have no outgoing connections.
-- 138,625 of 138,639 model neurons are in the v3.2.0 annotations. 14 aren't (IDs printed by the build script; not yet investigated).
-- **Shiu's signs vs current annotations:** for neurons whose `top_nt` is ACh, GABA or glutamate, the model's sign agrees with `top_nt` for 123,756 of 129,764 (95.4%). About 6,000 disagree, e.g. 1,719 neurons now called cholinergic are inhibitory in the model, and 2,941 now called glutamatergic are excitatory. Most likely Shiu used an earlier neurotransmitter prediction. Shiu's file stays the baseline; the disagreement is worth a sweep in Phase 3.
-- Dopamine, serotonin and octopamine neurons are almost all excitatory in Shiu's model (5,897 of 5,905 dopaminergic, for example).
-
-## Notes for Phase 1
-
-- Shiu's model index = position in `Completeness_783.csv` (`model.py` line 343). `run_exp` needs the results folder to exist first.
-- Sugar neuron IDs in `example.ipynb` are v630 IDs; some aren't in v783.
-- **The annotations retyped the taste neurons in v3.1/v3.2** (following Tastekin et al., Cell 2026). Labellar GRN taste modality is now in `cell_sub_class`: 32 `sugar`, 25 `sugar/low_salt`, 30 `water`, 42 `bitter`, among others. Shiu used 21 sugar neurons. Mapping Shiu's set by cell type alone may not reproduce his set; first try matching his exact v630 IDs that still exist in v783, then decide how to handle the rest and write the choice down.
-- MN9 is not labeled `MN9` in `cell_type`. Find it through the paper's IDs (PMC11446845) or `hemibrain_type`/`synonyms` columns before checking feeding output.
+- v783 model: 138,639 neurons, 15,091,983 connections. v630: 127,400 neurons.
+- Shiu's signs vs current annotations' top_nt: 95.4% agree (123,756 of 129,764 ACh/GABA/Glu neurons).
+- Under the 2026 taste-neuron retyping (annotations v3.2.0), only 11 of Shiu's 21 "sugar" neurons are sugar types (9 LB3c, 2 LB3b); 5 are LB3d (high salt/heavy metal), 4 are LB4b (putative attractive). Phase 1 keeps Shiu's set; matters for Phase 4 and the write-up.
+- Shiu's "right" sets are `side = left` in the annotations (and his "left" set is `right`): a naming convention difference, not an error.
+- MN9 = FlyWire `CB0701`; aBN1 = `SAD093`.
 
 ## Open questions
 
-- None blocking.
+- Which experiments did Shiu et al. use to choose w_syn? Needed to keep them out of the test set. Requires reading the Shiu 2024 methods (blocked, see below).
 
 ## Waiting on Lucas
 
 - **Make the repo private** (GitHub → RankedLife → Settings → General → Danger Zone → Change visibility). Remind him every session until it's done.
-- Optional: rename the repo to `flyconnectome-weights` and update its description (same Settings page).
+- **Delete the old `ranked-life-gamification-akdmfg` branch** and close PR #1 (the proxy blocks deleting branches). Backup was sent to him.
+- **Approve reading the Shiu 2024 paper** at https://pmc.ncbi.nlm.nih.gov/articles/PMC11446845/ (the fetch tool asks him for approval for that URL), or attach the PDF. Needed for expected outcomes and for which experiments set w_syn.
+- Optional: rename the repo to `flyconnectome-weights` (same Settings page).

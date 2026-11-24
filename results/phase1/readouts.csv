@@ -5,3 +5,11 @@ waterR,v630,MN9,6.3,3.1,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33,
 waterR,v783,MN9,6.4,3.0,True,Shiu et al. 2024 Fig. 4; figures.ipynb cells 32-33,,
 sugarR_bitter,v630,MN9,7.7,3.3,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23-24 (sugar + bitter grid, 150/150 Hz point)",83.0,-75.3
 sugarR_bitter,v783,MN9,8.0,3.6,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23-24 (sugar + bitter grid, 150/150 Hz point)",83.3,-75.4
+sugarR_ir94e,v630,MN9,46.1,4.4,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23, 27 (sugar + Ir94e grid, 150/150 Hz point)",83.0,-36.9
+sugarR_ir94e,v783,MN9,46.2,7.4,True,"Shiu et al. 2024 Fig. 3; figures.ipynb cells 23, 27 (sugar + Ir94e grid, 150/150 Hz point)",83.3,-37.1
+JON_all,v630,aBN1,49.8,2.7,True,Shiu et al. 2024 Fig. 5; figures.ipynb cells 50-51,,
+JON_all,v783,aBN1,49.1,2.7,True,Shiu et al. 2024 Fig. 5; figures.ipynb cells 50-51,,
+JON_CE,v630,aBN1,51.4,2.3,True,Shiu et al. 2024 Fig. 5g; figures.ipynb cells 63-65,,
+JON_CE,v783,aBN1,51.2,2.4,True,Shiu et al. 2024 Fig. 5g; figures.ipynb cells 63-65,,
+JON_F,v630,aBN1,1.1,0.9,True,Shiu et al. 2024 Fig. 5g; figures.ipynb cells 66-68,,
+JON_F,v783,aBN1,1.1,0.8,True,Shiu et al. 2024 Fig. 5g; figures.ipynb cells 66-68,,

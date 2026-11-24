@@ -2,15 +2,15 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-24 00:58 CST (session 1, still running)
+Last updated: 2026-11-24 02:08 CST (session 1, still running)
 
 ## Where things stand
 
 - **Phase 0 (setup): done.**
-- **Phase 1 (reproduce Shiu): done-when met** (v630 sugar matches; sugar, water, sugar+bitter reproduced on v783 with figures; mismatches in `results/phase1/README.md`). Grooming (JO) and Ir94e runs are still being added.
-- **Phase 2 (fast simulator): mostly done.** `src/sim_fast.py` matches Brian2 (r ≥ 0.9997, top 20 identical) on sugar, water, sugar+bitter; subcircuits (`src/circuits.py`) are within 10% of whole brain at 3–4 hops and run 470–2,800 trials/min. Remaining: the same checks on the JO and Ir94e experiments once their Brian2 runs finish.
-- **Phase 4 (benchmark): started in parallel**, as the plan allows. Franconville 2018 is extracted (46 usable rows); Hampel 2015 is extracted but 3 of its 5 cell types still need FlyWire mapping.
-- Phases 3, 5 and 6: not started.
+- **Phase 1 (reproduce Shiu): done.** 7 experiments on v630 and v783 (sugar, water, sugar+bitter, sugar+Ir94e, all JO, JO-CE, JO-F); `results/phase1/README.md`.
+- **Phase 2 (fast simulator): done.** Matches Brian2 on all 7 (r ≥ 0.9995); subcircuits within target at 3–4 hops; `results/phase2/README.md`.
+- **Phase 3 (sensitivity): in progress.** Pair-influence ranking done (`results/phase3/pair_influence.csv`, `top_influential_pairs.csv`). Weight sweeps partly done: resume with `python3 src/sensitivity.py --max-minutes 9` (repeat until "remaining points: 0"), then `python3 src/phase3_figures.py`, then write `results/phase3/README.md` (one-page summary). Early finding: the model tips into brain-wide runaway activity at 1.25–1.5× Shiu's w_syn (active neurons ~450 → 11,000–17,000); at 0.5× MN9 goes silent.
+- Phases 5 and 6: not started. Phase 5 also needs the frozen split (after Lucas's spot check).
 
 **Repo location:** the project lives in the GitHub repo `pkqv8s4w6w-cmyk/RankedLife` (Lucas had it wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private-until-Phase-1 plan, because repo settings can't be changed from here (the proxy blocks settings writes and branch deletes). If it gets renamed to `flyconnectome-weights`, update the clone URL below.
 

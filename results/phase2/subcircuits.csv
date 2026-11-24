@@ -1,0 +1,6 @@
+experiment,readout,max_hops,n_neurons,n_connections,readout_hz_whole,readout_hz_sub,rel_error,within_10pct,within_2se,runs_per_min_whole,runs_per_min_sub,r_rates_shared_neurons
+sugarR_v783,MN9,3,446,24347,82.9,86.03,0.038,True,False,70.3,2823.1,0.97
+waterR_v783,MN9,3,419,21521,5.77,3.83,0.335,False,False,170.8,4008.1,0.996
+waterR_v783,MN9,4,3258,315568,5.77,6.3,0.092,True,True,170.8,852.1,0.999
+sugarR_bitter_v783,MN9,3,613,35795,9.07,4.57,0.496,False,False,121.1,2365.9,0.99
+sugarR_bitter_v783,MN9,4,4501,465072,9.07,8.7,0.04,True,True,121.1,472.2,1.0

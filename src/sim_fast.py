@@ -68,10 +68,22 @@ class Network:
         return np.array([self.index_of[int(r)] for r in root_ids], dtype=np.int64)
 
 
+CACHE = ROOT / "data" / "cache"
+
+
 def load_network(version: str = "783", weight_fn=None, w_syn: float = PARAMS["w_syn"]) -> Network:
     """Build the CSR weight matrix. weight_fn(df) -> array of signed weights in
     units of synapses (before w_syn); df has Presynaptic_Index, Postsynaptic_Index,
-    Connectivity, Excitatory. Default: Excitatory * Connectivity (Shiu)."""
+    Connectivity, Excitatory. Default: Excitatory * Connectivity (Shiu).
+
+    The default network is cached in data/cache/ (git-ignored) so later loads
+    are fast and use little memory."""
+    cache = CACHE / f"net_{version}.npz"
+    if weight_fn is None and cache.exists():
+        z = np.load(cache)
+        root_ids = z["root_ids"]
+        return Network(version, len(root_ids), root_ids, z["indptr"], z["indices"].astype(np.int64),
+                       z["signed_count"].astype(np.float64) * w_syn, {int(r): i for i, r in enumerate(root_ids)})
     path_comp, path_con = FILES[version]
     comp = pd.read_csv(path_comp, index_col=0)
     con = pd.read_parquet(path_con, columns=["Presynaptic_Index", "Postsynaptic_Index", "Connectivity", "Excitatory"])
@@ -86,6 +98,11 @@ def load_network(version: str = "783", weight_fn=None, w_syn: float = PARAMS["w_
     np.add.at(indptr, pre_sorted + 1, 1)
     indptr = np.cumsum(indptr)
     root_ids = comp.index.to_numpy().astype(np.int64)
+    if weight_fn is None:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        np.savez(cache, root_ids=root_ids, indptr=indptr,
+                 indices=con["Postsynaptic_Index"].to_numpy()[order].astype(np.int32),
+                 signed_count=(w[order] / w_syn).round().astype(np.int32))
     return Network(version, n, root_ids, indptr, con["Postsynaptic_Index"].to_numpy()[order].astype(np.int64),
                    w[order], {int(r): i for i, r in enumerate(root_ids)})
 

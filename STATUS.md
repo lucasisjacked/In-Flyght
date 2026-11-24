@@ -2,14 +2,15 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-24 00:12 CST (session 1, still running)
+Last updated: 2026-11-24 00:58 CST (session 1, still running)
 
 ## Where things stand
 
 - **Phase 0 (setup): done.**
-- **Phase 1 (reproduce Shiu): in progress.** Step 1 (v630 sugar check) is done and passed. The v783 runs for the other paper experiments are running or queued; see "Phase 1" below.
+- **Phase 1 (reproduce Shiu): done-when met** (v630 sugar matches; sugar, water, sugar+bitter reproduced on v783 with figures; mismatches in `results/phase1/README.md`). Grooming (JO) and Ir94e runs are still being added.
+- **Phase 2 (fast simulator): mostly done.** `src/sim_fast.py` matches Brian2 (r ≥ 0.9997, top 20 identical) on sugar, water, sugar+bitter; subcircuits (`src/circuits.py`) are within 10% of whole brain at 3–4 hops and run 470–2,800 trials/min. Remaining: the same checks on the JO and Ir94e experiments once their Brian2 runs finish.
 - **Phase 4 (benchmark): started in parallel**, as the plan allows. Franconville 2018 is extracted (46 usable rows); Hampel 2015 is extracted but 3 of its 5 cell types still need FlyWire mapping.
-- Phases 2, 3, 5 and 6: not started.
+- Phases 3, 5 and 6: not started.
 
 **Repo location:** the project lives in the GitHub repo `pkqv8s4w6w-cmyk/RankedLife` (Lucas had it wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private-until-Phase-1 plan, because repo settings can't be changed from here (the proxy blocks settings writes and branch deletes). If it gets renamed to `flyconnectome-weights`, update the clone URL below.
 
@@ -35,6 +36,13 @@ Simulation output (spike chunks) is committed under `results/spikes/`, so finish
 **Experiments (all 30 trials, 150 Hz, both connectomes):** `src/experiments.py` defines sugarR, waterR, sugarR_bitter, sugarR_ir94e, JON_all, JON_CE, JON_F on v630 and v783. Readouts: MN9 (feeding) and aBN1 (grooming). `src/phase1_summary.py` makes the per-experiment figures and CSVs once all runs exist.
 
 **Done when (plan):** v630 sugar matches (done), ≥3 experiments on v783 with a figure each, every mismatch written down. Remaining: finish the run queue, run `python3 src/phase1_summary.py`, look at figures, write `results/phase1/README.md` with mismatches.
+
+## Phase 2 details
+
+- **Key finding:** Brian2 discards synaptic input to a neuron while it is refractory (and in the step it spikes), because Shiu's equations mark g "(unless refractory)". A first fast version without this fired 20–35% too fast downstream. `scripts/phase2_two_neuron_test.py` shows identical spike steps after the fix.
+- Fast simulator: numba event loop, only updates neurons that have received input; whole-brain trial 0.4–0.8 s (Brian2 6–50 s). Network cached at `data/cache/net_<version>.npz`.
+- Results: `results/phase2/fast_vs_brian.csv`, `results/phase2/subcircuits.csv`, figures `figures/phase2_*.png`.
+- **Memory:** Brian2 on v783 uses ~3.5 GB; running a second big job alongside got the JON_all_v783 trials 20–29 chunk killed. Rerun it with `python3 src/sim_brian.py JON_all_v783` when nothing else is running.
 
 ## Phase 4 details
 

@@ -34,6 +34,34 @@ fetch_pinned () {
 fetch_pinned "$SHIU_REPO"  "$SHIU_COMMIT"  "$DATA/Drosophila_brain_model"
 fetch_pinned "$ANNOT_REPO" "$ANNOT_COMMIT" "$DATA/flywire_annotations"
 
+# --- Benchmark sources (Phase 4) ---
+# Franconville et al. 2018 (eLife 7:e37017) released data, from the website repo
+# that accompanies the paper (Janelia Research Campus Software License 1.2; we
+# read numbers from it, we don't copy it into this repo).
+FRANC_REPO="https://github.com/romainfr/CX-Functional-Website.git"
+FRANC_COMMIT="8dc9aaa63974db85a740b8bd2b4a50f89a29ab18"
+fetch_pinned "$FRANC_REPO" "$FRANC_COMMIT" "$DATA/benchmark_sources/franconville_site"
+
+# Article XML from eLife's public repository, for figure legends and tables.
+ELIFE_XML_COMMIT="d5aa5c0beb8996922ac29ceda5c760b433f8e1b5"
+fetch_file () {
+  local url="$1" dest="$2"
+  if [ -s "$dest" ]; then echo "[get_data] $dest exists"; return; fi
+  mkdir -p "$(dirname "$dest")"
+  echo "[get_data] downloading $url"
+  curl -sSfL --retry 3 -o "$dest" "$url"
+}
+fetch_file "https://raw.githubusercontent.com/elifesciences/elife-article-xml/$ELIFE_XML_COMMIT/articles/elife-37017-v2.xml" \
+           "$DATA/benchmark_sources/elife-37017-v2.xml"   # Franconville et al. 2018
+fetch_file "https://raw.githubusercontent.com/elifesciences/elife-article-xml/$ELIFE_XML_COMMIT/articles/elife-66039-v4.xml" \
+           "$DATA/benchmark_sources/elife-66039-v4.xml"   # Hulse et al. 2021
+
+# FlyBase anatomy ontology (FBbt) release 2026-11-02, used to map old cell-type
+# names to FlyWire types through its synonyms.
+FBBT_COMMIT="17195f7fa2c884af9e9d19fdc7f6bea125c0fdab"
+fetch_file "https://raw.githubusercontent.com/FlyBase/drosophila-anatomy-developmental-ontology/$FBBT_COMMIT/fbbt.obo" \
+           "$DATA/benchmark_sources/fbbt.obo"
+
 echo "[get_data] building neuron table"
 python3 "$ROOT/src/build_neuron_table.py"
 echo "[get_data] done"

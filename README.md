@@ -1,6 +1,6 @@
 # flyconnectome-weights
 
-**Status: in progress. Phases 0–3 done; Phase 4 (benchmark) being finalized; Phase 5 (weight corrections) next.** See `STATUS.md` for details.
+**Status: in progress. Phases 0–4 done (benchmark of 200 usable experiments, train/test split frozen 2026-11-26); Phase 5 (weight corrections) next.** See `STATUS.md` for details.
 
 ## The question
 
@@ -16,8 +16,8 @@ What this project does **not** do: it does not measure real synaptic strength. A
 | 1 | Reproduce Shiu et al.'s results (v630, then v783) | done (`results/phase1/`) |
 | 2 | Fast simulator and subcircuits, checked against Brian2 | done (`results/phase2/`) |
 | 3 | Sensitivity analysis of the weight assumptions | done (`results/phase3/`) |
-| 4 | Benchmark table of published experiments, frozen train/test split | in progress (`benchmark/`) |
-| 5 | Weight-correction model, tested on held-out experiments | in progress |
+| 4 | Benchmark table of published experiments, frozen train/test split | done (`benchmark/`) |
+| 5 | Weight-correction model, tested on held-out experiments | not started |
 | 6 | Write-up, walkthrough, Colab notebook | not started |
 
 ## How to run

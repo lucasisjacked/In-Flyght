@@ -2,7 +2,7 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-24 03:15 CST (end of session 1)
+Last updated: 2026-11-26 (end of session 2)
 
 ## Where things stand
 
@@ -10,11 +10,11 @@ Last updated: 2026-11-24 03:15 CST (end of session 1)
 - **Phase 1 (reproduce Shiu): done.** 7 experiments on v630 and v783; `results/phase1/README.md`.
 - **Phase 2 (fast simulator): done.** Matches Brian2 on all 7 (r ≥ 0.9995); subcircuits within target at 3–4 hops; `results/phase2/README.md`.
 - **Phase 3 (sensitivity): done.** 8 sweeps × 6 experiments, robustness tests, ranked influential connections, one-page summary; `results/phase3/README.md`.
-- **Phase 4 (benchmark): waiting on Lucas.** 121 rows, 85 usable, 8 to check. Spot-check list ready (`benchmark/spot_check.md`). Split *proposed* (`benchmark/split_proposed.csv`), not frozen.
-- **Phase 5 (weight-correction model): not started.** Blocked until the split is frozen.
+- **Phase 4 (benchmark): done.** 229 rows, 200 usable (+1: 47, 0: 139, −1: 14). Spot check done (`benchmark/spot_check.md`). **Split frozen 2026-11-26** (`benchmark/split.csv`, seed 2): 132 train (29 / 94 / 10 for +1 / 0 / −1), 68 test (18 / 45 / 4).
+- **Phase 5 (weight-correction model): not started.** Lucas said to stop after freezing and start Phase 5 in a new session. Nothing has been scored yet, on train or test.
 - **Phase 6: not started.**
 
-Plan doc checklist (artifact): Data script, Reproduction, Fast simulator, Sensitivity = Done; GitHub repo, Benchmark = In progress.
+Plan doc checklist (artifact): Data script, Reproduction, Fast simulator, Sensitivity, Benchmark = Done; GitHub repo = Done.
 
 **Repo location:** GitHub `lucasisjacked/FlightCheck` (moved and renamed from `pkqv8s4w6w-cmyk/RankedLife`). **Private** as of 2026-11-26 (checked through the GitHub search API). PR #1 (the old Ranked Life app) is closed; its branch `ranked-life-gamification-akdmfg` still exists and only Lucas can delete it (the proxy blocks branch deletes).
 
@@ -30,18 +30,31 @@ nproc; free -h               # session 1: 2 cores, 7.8 GB; session 2: 4 cores, 1
 
 All simulation outputs are committed (`results/spikes/` for Brian2, `results/phase2/`, `results/phase3/sweeps/`). Every runner skips work already saved.
 
-## Next steps, in order
+## Next steps: Phase 5, in order
 
-1. When Lucas returns the spot check (`benchmark/spot_check.md`): fix any wrong rows in `benchmark/sources/*`, set the 8 "check" rows to yes/no (in the source CSVs or `src/benchmark.py`), rerun `python3 src/benchmark.py`.
-2. Rerun `python3 src/split.py`, show Lucas the proposal, then `python3 src/split.py --freeze` and commit `benchmark/split.csv` with the date. **No fitting, and no scoring of any model on the benchmark, before this.**
-3. Phase 5: write `src/score.py` (balanced accuracy of predicted sign; how a model readout becomes +1/0/−1 has to be fixed *before* looking at any score, see "Decisions still open"), score Shiu's baseline on train only, then fit corrections with CMA-ES on train rows using subcircuits.
+The plan was approved by Lucas on 2026-11-26 (session 2). The decisions below are his and are fixed. Write them into `results/phase5/protocol.md` and **commit it before any score is computed**.
 
-## Decisions still open (for Phase 5, decide before scoring anything)
+1. `src/sim_fast.py`: optional **background input** for readout neurons, pre-generated per neuron from the trial seed (CSR arrays of event steps, numpy Generator), kick size `w_bg` added to v, normal refractory period. With the default (no background) the code path must stay unchanged. Check: rerun `sugarR_v783` with seed `base_seed + 7` (see `src/phase2_check.py`), and the rates must equal `results/phase2/rates_fast_sugarR_v783.parquet` exactly. Shiu's own Poisson input can't be reused: it adds w_syn × f_poi = 68.75 mV per event and forces a spike whatever the inhibition.
+2. `scripts/phase5_background_calibration.py`: kick 2 mV; find the rate that makes an isolated model neuron fire 10 Hz. Also check on a toy two-neuron net that inhibitory input lowers it.
+3. `results/phase5/protocol.md` (commit before scoring):
+   - Stimulation: Shiu Poisson input at 150 Hz for 1 s, whole v783 brain, for every row: optogenetic, taste, and the Fig. 2 screen alike. (Shiu used 50 Hz for his own Fig. 2 confusion matrix; we keep 150 Hz everywhere to keep one rule.) Two-input rows put the second set on `exc2` at 150 Hz. Shiu 2024 sucrose rows: sugar at 50 Hz = 50 mM, 200 Hz = 1 M; Ir94e or bitter at 150 Hz.
+   - Control = the same run without the stimulus. For interaction rows (X + sugar vs sugar), control = sugar alone.
+   - Background drive on every neuron of the row's readout type, in both stimulus and control runs, identical trains (same seeds).
+   - Readout = mean rate over the readout type's neurons per trial. Δ = stimulus − control, paired t-test over 30 seed-matched trials. +1 if Δ ≥ 2 Hz and p < 0.01; −1 if Δ ≤ −2 Hz and p < 0.01; else 0 (also 0 when every trial difference is exactly 0).
+   - Score = balanced accuracy (mean recall over classes present) + confusion matrix + per-paper numbers; usable == yes rows only.
+   - Test set: scored once per model, after fitting is finished and committed. At most two fitted models on test, both named in the protocol first. Compare with a bootstrap over split groups plus a sign test on rows where the two models disagree. With 68 test rows (only 4 of them −1), power is limited, and a difference within noise is reported as no improvement.
+4. `src/score.py` (readout rule, balanced accuracy, test lock: `--test` needs `benchmark/split.csv`, logs to `results/phase5/score_log.csv`, refuses a second test call per model id) and `scripts/phase5_score_test.py` (synthetic cases: +2.5 Hz with small p → +1; +1.1 Hz → 0; −3 Hz → −1; all-zero → 0; a hand-worked balanced accuracy; test lock).
+5. `src/weights.py` on top of `EdgeTable` (`src/sensitivity.py`). Five parameters with bounds from Phase 3:
+   - global scale ∈ [0.75, 1.2]
+   - GABA scale ∈ [0.25, 4]
+   - glutamate scale ∈ [0.25, 4]
+   - count exponent a ∈ [0.5, 1.25], normalized so total |weight| equals Shiu's
+   - weak-connection (≤ 2 synapses) scale ∈ [0, 2]
 
-- How a model prediction becomes +1 / 0 / −1 for a benchmark row: e.g. readout rate change vs the readout's spontaneous rate, with a threshold. Phase 1 found JO-F → aBN1 at 1.1 Hz vs 51 Hz for JO-CE, so the threshold matters.
-- Franconville rows are calcium imaging (ΔF/F) in an explant; the model gives spike rates. A rate increase above threshold = +1, decrease = −1.
-- How to simulate "taste on the proboscis" (Shiu & Sterne 2022 Fig. 3B) and "50 mM vs 1 M sucrose" (Shiu 2024 Fig. 3): proposed, GRN set at a fixed rate (150 Hz; 50 mM = lower rate, 1 M = higher rate), chosen before scoring.
-- Baseline neurons that are silent in the model can't be inhibited: a −1 row whose readout is silent at baseline is unscorable unless background input is added. Count how many such rows exist before scoring.
+   Prior penalty λ·Σ(log scale)² + λ·(a − 1)², with λ fixed in the protocol.
+6. `src/predict.py`: rows → unique conditions; whole brain or cached subcircuits (`src/circuits.py`, precompute kept-edge indices); 4 worker processes. Use subcircuits for fitting only if they give the same sign as the whole brain on every train row at Shiu's weights.
+7. `src/fit.py`: CMA-ES (`cma`, pin it in requirements.txt), train rows only, 10 seed-matched trials. The loss is class-balanced: +1 rows relu(2 − Δ), −1 rows relu(Δ + 2), 0 rows relu(|Δ| − 2), plus the prior and a large penalty if any condition has more than 5,000 active neurons. Save the CMA state every generation in `results/phase5/fit_state/`. Time one objective evaluation first, then set the budget.
+8. Runs: Shiu baseline on train (whole brain, 30 trials) → `results/phase5/baseline_train.csv`; fit; fitted on train; then test once each → `results/phase5/test_scores.csv`; `results/phase5/README.md` reports whatever the result is.
 
 ## Phase 1 notes
 
@@ -61,9 +74,13 @@ All simulation outputs are committed (`results/spikes/` for Brian2, `results/pha
 
 ## Phase 4 notes
 
-- Sources: Franconville 2018 (46 usable; authors' released data + FBbt mapping), Shiu & Sterne 2022 (32 usable), Hampel 2015 (7 usable; aBN2 IDs from eLife 108044 Supplementary file 16), Shiu 2024 preprint (6 rows, all "check").
-- Calibration rule: per the Shiu preprint Methods, w_syn was chosen so sugar GRNs at 100 Hz give ~80% of max MN9 firing. Sugar GRN → MN9 rows are calibration rows (train only). None in the current table.
-- The published Shiu 2024 paper (PMC) couldn't be read (needs Lucas's approval); the bioRxiv preprint was read only through a summarizing fetch. Its Fig. 2 screen (106 SEZ cell types → MN9) could add ~100 rows if the figure can be read.
+- Sources: Franconville 2018 (46 usable; authors' released data + FBbt mapping), Shiu & Sterne 2022 (35 usable), Hampel 2015 (7 usable; aBN2 IDs from eLife 108044 Supplementary file 16), Shiu et al. 2024 (112 usable: 6 rows from Fig. 3d,e and 5h, plus 106 from the Fig. 2 screen).
+- Calibration: the published Shiu 2024 Methods say "We chose W_syn such that activation of sugar GRNs at 100 Hz resulted in roughly 80% of maximal MN9 firing." Sugar GRN → MN9 rows would be calibration rows (train only); there are none.
+- Shiu 2024 published paper read on PMC (PMC11446845). PMC's supplementary-file link returns a reCAPTCHA page to scripts; the same xlsx downloads from Springer (URL in `scripts/get_data.sh`). Supplementary Table 3 = Fig. 2 screen (only experimental columns copied, `src/benchmark_shiu2024_screen.py`); Table 9A = PER counts behind Fig. 3d,e.
+- Screen outcome rule is the paper's: any extension (fraction > 0 of 10 flies) → +1. That gives 14 of 106, matching the text's "10 of 11" + 4. Screen stimulus IDs come from Shiu's `sez_neurons.pickle`. 64 of its v630 IDs aren't in v783 and were mapped by wiring similarity (`benchmark/mappings/id_map_v630_to_v783_benchmark.csv`, median cosine 0.999, minimum 0.884).
+- Split rule changes made before freezing (see `src/split.py` docstring): screen rows grouped one per cell type, other Shiu 2024 rows grouped by figure; per-class test share capped at 40% (seed 0 had put 10 of 14 −1 rows in test).
+- Hampel 2015 is a single split group and landed entirely in test (7 rows).
+- Lucas uploaded the eLife PDFs in session 2 (not committed). To get them again: https://cdn.elifesciences.org/articles/79887/elife-79887-figures-v3.pdf (Shiu & Sterne 2022), https://cdn.elifesciences.org/articles/08758/elife-08758-figures-v2.pdf (Hampel 2015), https://cdn.elifesciences.org/articles/37017/elife-37017-figures-v2.pdf (Franconville 2018); drop `-figures` for the article PDF.
 
 ## Numbers that matter
 
@@ -74,5 +91,4 @@ All simulation outputs are committed (`results/spikes/` for Brian2, `results/pha
 
 ## Waiting on Lucas
 
-- **Spot check** the benchmark: `benchmark/spot_check.md` (10 random rows + 8 rows that need a check).
 - **Delete the old `ranked-life-gamification-akdmfg` branch** (GitHub → Branches → trash icon). PR #1 is already closed. Backup was sent to him.

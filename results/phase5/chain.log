@@ -4,3 +4,4 @@
 [chain 23:12:16] waiting for process 1677 (Shiu baseline on train)
 [fit] circuit check L5: 1 rows run in 29 s; 1 match the whole brain
 [fit] fitting circuits: {'L4': 132, 'L5': 1}; wrote results/phase5/fit_circuits.csv
+[chain 23:12:56] baseline done: balanced accuracy 0.8291

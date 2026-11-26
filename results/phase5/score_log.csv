@@ -1,2 +1,2 @@
 call_id,timestamp,model,side,git_head,status,balanced_accuracy
-shiu-train-20261126T224430,2026-11-26T22:44:30,shiu,train,e0566ac32364bb1787388778ab350850afae465d,crashed_before_score,
+shiu-train-20261126T224430,2026-11-26T22:44:30,shiu,train,e0566ac32364bb1787388778ab350850afae465d,scored,0.8291

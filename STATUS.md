@@ -16,15 +16,16 @@ Last updated: 2026-11-24 03:15 CST (end of session 1)
 
 Plan doc checklist (artifact): Data script, Reproduction, Fast simulator, Sensitivity = Done; GitHub repo, Benchmark = In progress.
 
-**Repo location:** GitHub `pkqv8s4w6w-cmyk/RankedLife` (Lucas had it wiped and reused on 2026-11-23, after a backup of the old Ranked Life app was sent to him). The repo is **public** right now, against ground rule 9's keep-private plan, because repo settings can't be changed from here (the proxy blocks settings writes and branch deletes). If it gets renamed to `flyconnectome-weights`, update the clone URL below.
+**Repo location:** GitHub `lucasisjacked/FlightCheck` (moved and renamed from `pkqv8s4w6w-cmyk/RankedLife`). **Private** as of 2026-11-26 (checked through the GitHub search API). PR #1 (the old Ranked Life app) is closed; its branch `ranked-life-gamification-akdmfg` still exists and only Lucas can delete it (the proxy blocks branch deletes).
+
 
 ## Session start checklist
 
 ```bash
-git clone https://github.com/pkqv8s4w6w-cmyk/RankedLife.git flyconnectome-weights && cd flyconnectome-weights
+git clone https://github.com/lucasisjacked/FlightCheck.git && cd FlightCheck
 pip install --break-system-packages -r requirements.txt
 bash scripts/get_data.sh     # ~1 min: Shiu repo, FlyWire annotations, benchmark sources, neuron table
-nproc; free -h               # was 2 cores, 7.8 GB RAM, no GPU
+nproc; free -h               # session 1: 2 cores, 7.8 GB; session 2: 4 cores, 15 GB; no GPU
 ```
 
 All simulation outputs are committed (`results/spikes/` for Brian2, `results/phase2/`, `results/phase3/sweeps/`). Every runner skips work already saved.
@@ -73,8 +74,5 @@ All simulation outputs are committed (`results/spikes/` for Brian2, `results/pha
 
 ## Waiting on Lucas
 
-- **Make the repo private** (GitHub → RankedLife → Settings → General → Danger Zone → Change visibility). Remind him every session until it's done.
 - **Spot check** the benchmark: `benchmark/spot_check.md` (10 random rows + 8 rows that need a check).
-- **Delete the old `ranked-life-gamification-akdmfg` branch** and close PR #1. Backup was sent to him.
-- **Approve reading the Shiu 2024 paper** at https://pmc.ncbi.nlm.nih.gov/articles/PMC11446845/ (or attach the PDF), to verify the 6 Shiu 2024 rows and possibly extract the Fig. 2 screen.
-- Optional: rename the repo to `flyconnectome-weights`.
+- **Delete the old `ranked-life-gamification-akdmfg` branch** (GitHub → Branches → trash icon). PR #1 is already closed. Backup was sent to him.

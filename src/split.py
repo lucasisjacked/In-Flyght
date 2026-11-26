@@ -5,16 +5,22 @@ Rule (fixed before any fitting, and without looking at any model output):
     franconville2018: by stimulated cell type (all pairs that activate the same type)
     shiu2022:         by recorded neuron (sugar/water/bitter/optogenetic rows for one neuron)
     hampel2015:       whole paper is one group (one small circuit)
-    shiu2024:         whole paper is one group
+    shiu2024:         Fig. 2 screen rows: one group per stimulated cell type;
+                      the other rows: one group per figure (Fig. 3 sucrose
+                      interaction rows; Fig. 5 aBN1 rows). Changed 2026-11-26,
+                      before freezing, when the 106 screen rows were added
+                      (a single group would have put all of them on one side).
 - Within each paper, groups are shuffled with a fixed seed and assigned to the
   test set until about 30% of that paper's usable rows are held out. Papers
   that are a single group go to train or test by the same random draw,
   weighted so that the overall held-out share stays near 30%.
 - Seed choice, fixed in advance and using only outcome labels (never model
   output): seeds 0, 1, 2, ... are tried in order and the first one is kept
-  whose split holds out 25-35% of usable rows and at least 25% of the usable
-  rows of each outcome class (+1, 0, -1). This keeps every class scorable on
-  the test set.
+  whose split holds out 25-35% of usable rows and 25-40% of the usable rows
+  of each outcome class (+1, 0, -1). This keeps every class scorable on the
+  test set and leaves most of each class for fitting. (The 40% upper bound
+  was added 2026-11-26, before freezing: without it seed 0 put 10 of the 14
+  -1 rows in test, leaving 4 to fit on. Only label counts were looked at.)
 - Rows flagged calibration=True (the kind of result Shiu et al. used to pick
   w_syn) always go to train.
 - Every row gets a side, including rows not yet usable; scoring uses only
@@ -41,6 +47,10 @@ def group_key(r):
         return f"franconville2018|stim={r.stim_cell_type.split(' (')[0]}"
     if r.group == "shiu2022":
         return f"shiu2022|readout={r.readout_cell_type}"
+    if r.group == "shiu2024":
+        if r.source_key.startswith("shiu2024_screen:"):
+            return f"shiu2024|screen|stim={r.stim_cell_type}"
+        return f"shiu2024|figure={r.figure.split()[1].rstrip(',')[0]}"   # 'Fig. 3d' -> '3'
     return r.group
 
 
@@ -83,7 +93,7 @@ def main():
         u = df[df.usable == "yes"]
         share = (u.side == "test").mean()
         per_class = u.groupby("outcome_sign").side.apply(lambda x: (x == "test").mean())
-        if 0.25 <= share <= 0.35 and (per_class >= 0.25).all():
+        if 0.25 <= share <= 0.35 and (per_class >= 0.25).all() and (per_class <= 0.40).all():
             break
     else:
         raise SystemExit("no seed in 0-999 meets the stratification rule")

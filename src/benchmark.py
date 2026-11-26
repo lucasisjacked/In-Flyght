@@ -150,7 +150,7 @@ def shiu2022():
             usable = "no"
             notes.append(f"{r.readout_type} not in Shiu's sez_neurons.pickle")
         if r.pair == "sugar GRNs -> G2N-1":
-            usable = "check"
+            notes.append("confirmed in Fig. 5C during the 2026-11-26 spot check")
         notes.append(f"readout IDs: Shiu et al. sez_neurons.pickle['{low.get(key, '?')}']; stim: Shiu's {'+'.join(stim_mods)} GRN set(s)")
         calib = r.readout_type == "MN9" and stim_mods == ["sugar"]
         rows.append(dict(
@@ -164,9 +164,9 @@ def shiu2022():
 
 
 def shiu2024():
-    """Shiu et al. 2024 experimental tests (from the bioRxiv preprint text).
+    """Shiu et al. 2024 experimental tests (Fig. 3d,e and Fig. 5h of the published paper).
     Neuron sets are Shiu's own (figures.ipynb), so the mapping is high confidence.
-    All rows stay 'check' until the quotes are verified against the PDF."""
+    Checked 2026-11-26 against the published text and Supplementary Table 9."""
     d = pd.read_csv(SRC / "shiu2024_rows.csv")
     sets = json.load(open(ROOT / "results" / "phase1" / "shiu_v630_sets.json"))
     MN9, ABN1 = 720575940660219265, 720575940630907434
@@ -182,14 +182,42 @@ def shiu2024():
             stim_cell_type=r.stim_type, stim_flywire_ids=fmt(s_ids),
             readout_cell_type=r.readout_type, readout_flywire_ids=fmt(t_ids),
             method=r.method, outcome_sign=int(r.outcome_sign), outcome_size="",
-            mapping_confidence="high", usable="check", calibration=False,
+            mapping_confidence="high", usable=r.usable, calibration=False,
             interaction="sucrose" in r.pair, group="shiu2024",
             notes=f"{r.notes}; neuron sets: Shiu et al. figures.ipynb ({', '.join(stim_keys)}); evidence: {r.evidence}"))
     return rows
 
 
+def shiu2024_screen():
+    """Shiu et al. 2024 Fig. 2 screen: 106 SEZ cell types activated, rostrum extension
+    scored (benchmark/sources/shiu2024_screen.csv, from Supplementary Table 3 via
+    src/benchmark_shiu2024_screen.py). Stimulated neurons: Shiu's sez_neurons.pickle,
+    the set the paper used for its Fig. 2 predictions. Readout: MN9 (the same single
+    MN9 as every other MN9 row)."""
+    d = pd.read_csv(SRC / "shiu2024_screen.csv")
+    sez = pickle.load(open(SHIU / "sez_neurons.pickle", "rb"))
+    MN9 = 720575940660219265
+    key_of = {k.lower(): k for k in sez}   # Table 3 and the pickle differ in capitalization only
+    rows = []
+    for r in d.itertuples():
+        key = key_of[r.stim_type.lower()]
+        s_ids = to783(sez[key])
+        usable = "yes" if s_ids else "no"
+        notes = [f"fraction of flies extending (best line) = {r.extension_fraction}; lines: {r.lines}",
+                 f"stim IDs: Shiu et al. sez_neurons.pickle['{key}']",
+                 "outcome rule (paper's own): any extension -> +1"]
+        rows.append(dict(
+            source_key=f"shiu2024_screen:{r.stim_type}", source_doi=r.source_doi, figure=r.figure,
+            stim_cell_type=r.stim_type, stim_flywire_ids=fmt(s_ids),
+            readout_cell_type="MN9 / rostrum extension", readout_flywire_ids=fmt(to783([MN9])),
+            method=r.method, outcome_sign=int(r.outcome_sign), outcome_size=r.extension_fraction,
+            mapping_confidence="high", usable=usable, calibration=False, interaction=False,
+            group="shiu2024", notes="; ".join(notes)))
+    return rows
+
+
 def main():
-    rows = franconville() + hampel() + shiu2022() + shiu2024()
+    rows = franconville() + hampel() + shiu2022() + shiu2024() + shiu2024_screen()
     df = pd.DataFrame(rows)
     df.insert(0, "exp_id", [f"{g}_{i:03d}" for g, i in zip(df.group, df.groupby("group").cumcount() + 1)])
     # every row must cite a paper and a figure

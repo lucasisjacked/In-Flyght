@@ -2,7 +2,7 @@ pair,stim_type,readout_type,outcome_sign,usable,figure,evidence,source_doi,notes
 aJO-C/E -> aBN1,aJO (zones C/E),aBN1,1,yes,Fig. 6A,"text: ""We detected significant calcium responses in aBN1, aBN2, and aDN1""",10.7554/eLife.08758,isolated CNS; CsChrimson in aJO+C/E (LexA); GCaMP6s in aBN1-spGAL4-1
 aJO-C/E -> aBN2,aJO (zones C/E),aBN2,1,yes,Fig. 6B,same sentence as Fig. 6A,10.7554/eLife.08758,
 aJO-C/E -> aDN1,aJO (zones C/E),aDN1,1,yes,Fig. 6C,same sentence as Fig. 6A,10.7554/eLife.08758,
-aJO-C/E -> aDN2,aJO (zones C/E),aDN2,1,weak,Fig. 6D,"text: ""only a weak response in aDN2 even with high-intensity red light""",10.7554/eLife.08758,authors: aDN2 may be weakly or indirectly downstream; decide before fitting whether weak counts as +1
+aJO-C/E -> aDN2,aJO (zones C/E),aDN2,1,no,Fig. 6D,"text: ""only a weak response in aDN2 even with high-intensity red light""",10.7554/eLife.08758,"excluded after spot check (2026-11-26): the text lists significant responses only in aBN1, aBN2 and aDN1 and calls the aDN2 response weak; Fig. 7 draws JO -> aDN2 as a dashed 'weak and/or inconsistent' connection. Same treatment as aBN2 -> aBN1."
 aBN1 -> aBN2,aBN1,aBN2,1,yes,Fig. 6E,"text: ""Activation of aBN1 induced a calcium response in aBN2""; blocked by mecamylamine",10.7554/eLife.08758,cholinergic
 aBN2 -> aBN1,aBN2,aBN1,1,no,Fig. 6F,"text: weak response only with high-intensity light, 3 of 5 flies; aBN2-LexA also labels other brain neurons",10.7554/eLife.08758,excluded: inconsistent and driver not specific
 aBN1 -> aDNs,aBN1,aDN (aDN-LexA),1,yes,Fig. 6G,"text: ""Activation of aBN1 induced a calcium response in the aDNs""; blocked by mecamylamine",10.7554/eLife.08758,readout driver labels aDNs as a group; map readout to aDN1+aDN2

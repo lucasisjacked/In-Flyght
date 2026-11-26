@@ -62,6 +62,12 @@ FBBT_COMMIT="17195f7fa2c884af9e9d19fdc7f6bea125c0fdab"
 fetch_file "https://raw.githubusercontent.com/FlyBase/drosophila-anatomy-developmental-ontology/$FBBT_COMMIT/fbbt.obo" \
            "$DATA/benchmark_sources/fbbt.obo"
 
+# Shiu et al. 2024 (Nature 634:210) Supplementary Tables 1-12, from Springer's file
+# server (PMC serves the same file behind a captcha). Table 3 = the Fig. 2 screen
+# of 106 SEZ cell types; Table 9A = PER counts behind Fig. 3d,e.
+fetch_file "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07763-9/MediaObjects/41586_2024_7763_MOESM2_ESM.xlsx" \
+           "$DATA/benchmark_sources/shiu2024_supplementary_tables.xlsx"
+
 echo "[get_data] building neuron table"
 python3 "$ROOT/src/build_neuron_table.py"
 echo "[get_data] done"

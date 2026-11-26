@@ -2,7 +2,7 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-26 (end of session 2)
+Last updated: 2026-11-26 (session 3, Phase 5 in progress)
 
 ## Where things stand
 
@@ -10,9 +10,19 @@ Last updated: 2026-11-26 (end of session 2)
 - **Phase 1 (reproduce Shiu): done.** 7 experiments on v630 and v783; `results/phase1/README.md`.
 - **Phase 2 (fast simulator): done.** Matches Brian2 on all 7 (r ≥ 0.9995); subcircuits within target at 3–4 hops; `results/phase2/README.md`.
 - **Phase 3 (sensitivity): done.** 8 sweeps × 6 experiments, robustness tests, ranked influential connections, one-page summary; `results/phase3/README.md`.
-- **Phase 4 (benchmark): done.** 229 rows, 200 usable (+1: 47, 0: 139, −1: 14). Spot check done (`benchmark/spot_check.md`). **Split frozen 2026-11-26** (`benchmark/split.csv`, seed 2): 132 train (29 / 94 / 10 for +1 / 0 / −1), 68 test (18 / 45 / 4).
-- **Phase 5 (weight-correction model): not started.** Lucas said to stop after freezing and start Phase 5 in a new session. Nothing has been scored yet, on train or test.
+- **Phase 4 (benchmark): done.** 229 rows, 200 usable (+1: 47, 0: 139, −1: 14). Spot check done (`benchmark/spot_check.md`). **Split frozen 2026-11-26** (`benchmark/split.csv`, seed 2): 133 train (29 / 94 / 10 for +1 / 0 / −1), 67 test (18 / 45 / 4). (Earlier notes said 132 / 68; that was a typo. The per-class counts and the file were always 133 / 67.)
+- **Phase 5 (weight-correction model): in progress (session 3).** Protocol committed before any score (`results/phase5/protocol.md`, commit e0566ac). Steps 1–7 of the plan below are done as code. Runs are in the order of protocol section 9. Draft PR: lucasisjacked/FlightCheck#3.
 - **Phase 6: not started.**
+
+### Phase 5: how to resume
+
+Every step writes its output and skips work already saved, except `score.py` (each call re-runs).
+
+1. `python3 src/score.py --model shiu --side train` → `results/phase5/baseline_train.csv` (whole brain, 30 trials, ~25 min on 4 cores).
+2. `python3 src/fit.py --check-circuits` → `results/phase5/fit_circuits.csv` (first run builds 4-hop subcircuits, ~10 min, cached in `data/cache/`).
+3. `python3 src/fit.py` → resumes from `results/phase5/fit_state/es.pkl`; writes `fit_log.csv` every generation and `fit_result.json` at the end.
+4. `python3 src/score.py --model fit5 --side train` → `results/phase5/fit5_train.csv`.
+5. Commit `fit_result.json` (the test lock checks it is committed), then `python3 src/score.py --model shiu --test`, `python3 src/score.py --model fit5 --test`, `python3 src/score.py --compare fit5 shiu`. **Each model gets one test call, ever.**
 
 Plan doc checklist (artifact): Data script, Reproduction, Fast simulator, Sensitivity, Benchmark = Done; GitHub repo = Done.
 

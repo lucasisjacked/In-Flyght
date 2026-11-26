@@ -55,8 +55,10 @@ def path_subcircuit(net: Network, stim_idx, out_idx, max_hops: int) -> np.ndarra
     return np.union1d(keep, np.union1d(stim_idx, out_idx))
 
 
-def subnetwork(net: Network, keep_idx) -> Network:
-    """Network restricted to keep_idx (connections among kept neurons only)."""
+def subnetwork_structure(net: Network, keep_idx):
+    """CSR of the network restricted to keep_idx, plus the index of each kept
+    connection in net's arrays, so other weight vectors can be cut the same way
+    (Phase 5 fitting). Returns (keep_idx, indptr, indices, edge_ids)."""
     keep_idx = np.sort(np.asarray(keep_idx))
     new_of = np.full(net.n, -1, dtype=np.int64)
     new_of[keep_idx] = np.arange(keep_idx.size)
@@ -66,10 +68,18 @@ def subnetwork(net: Network, keep_idx) -> Network:
     pre_new = np.repeat(np.arange(keep_idx.size), counts)
     post_new = new_of[net.indices[edges]]
     ok = post_new >= 0
-    pre_new, post_new, w = pre_new[ok], post_new[ok], net.weight[edges][ok]
+    pre_new, post_new, edges = pre_new[ok], post_new[ok], edges[ok]
     indptr = np.zeros(keep_idx.size + 1, dtype=np.int64)
     np.add.at(indptr, pre_new + 1, 1)
     indptr = np.cumsum(indptr)
+    return keep_idx, indptr, post_new.astype(np.int64), edges
+
+
+def subnetwork(net: Network, keep_idx, weight=None) -> Network:
+    """Network restricted to keep_idx (connections among kept neurons only).
+    weight: optional full-network weight vector to use instead of net.weight."""
+    keep_idx, indptr, indices, edges = subnetwork_structure(net, keep_idx)
+    w = (net.weight if weight is None else weight)[edges]
     root_ids = net.root_ids[keep_idx]
-    return Network(net.version, keep_idx.size, root_ids, indptr, post_new.astype(np.int64), w,
+    return Network(net.version, keep_idx.size, root_ids, indptr, indices, w,
                    {int(r): i for i, r in enumerate(root_ids)})

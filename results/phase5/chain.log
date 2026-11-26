@@ -7,3 +7,4 @@
 [chain 23:12:56] baseline done: balanced accuracy 0.8291
 [chain 23:12:58] circuits:     132 L4       1 L5 
 [fit] runaway limits from Shiu's weights (36 s): 0 of 260 runs above 5000
+[fit] generation 1: 253 s; losses 1.839-1006.819; best so far 1.8389 at global 1.000, gaba 1.000, glutamate 1.000, count_exp 1.000, weak 1.000

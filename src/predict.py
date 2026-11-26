@@ -243,9 +243,11 @@ class Predictor:
         self.close()
 
     def run(self, thetas, seeds, max_active=None):
-        """thetas: list of parameter tuples (or None for Shiu). Returns one
-        DataFrame per theta with per-row results."""
-        tasks = [(k, th, tuple(seeds), max_active) for th in thetas for k in self.keys]
+        """thetas: list of parameter tuples (or None for Shiu). max_active: None,
+        one limit for every run, or {run key: limit}. Returns one DataFrame per
+        theta with per-row results."""
+        lim = (lambda k: max_active.get(k)) if isinstance(max_active, dict) else (lambda k: max_active)
+        tasks = [(k, th, tuple(seeds), lim(k)) for th in thetas for k in self.keys]
         # theta-major order, longest runs first within each theta (by past timing)
         order = sorted(range(len(tasks)), key=lambda i: (thetas.index(tasks[i][1]), -self.cost.get(tasks[i][0], 1e9)))
         tasks = [tasks[i] for i in order]
@@ -254,6 +256,7 @@ class Predictor:
         for key, th, rates, n_active, aborted, sec in it:
             res[(key, th)] = (rates, n_active, aborted)
             self.cost[key] = sec
+        self.last_active = {(k, th): int(v[1].max()) for (k, th), v in res.items()}
         out = []
         for th in thetas:
             recs = []

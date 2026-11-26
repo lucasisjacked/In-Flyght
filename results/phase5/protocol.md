@@ -74,6 +74,16 @@ The second fitted-model slot is unused. It can only be filled by a dated amendme
   - two-sided exact sign test on the rows where the two models' predicted classes differ: rows where only fit5 is right vs rows where only shiu is right.
 - *(added)* fit5 counts as an improvement only if the 95% bootstrap interval is above 0 **and** the sign test gives p < 0.05. Anything else is reported as no improvement. With 67 test rows (4 of them −1), power is limited. A difference within noise is reported as no improvement.
 
+## Amendments
+
+### Amendment 1 (2026-11-26, after the Shiu baseline on train, before the fit; no test score exists)
+
+**Change:** the runaway penalty in section 6. Before: 1000 if any run has more than 5,000 active neurons. Now: 1000 if any run passes its own limit, **max(5,000, 1.5 × that run's active-neuron count at Shiu's weights)**, measured on the run's fitting circuit with the fit trials just before the fit starts. A run stops when it passes its limit, as before. The limits are saved to `results/phase5/fit_runaway_limits.csv`.
+
+**Why:** the whole-brain baseline on train (`baseline_train.csv`) shows five runs already above 5,000 active neurons at Shiu's weights: E-PG → PFNd (9,360), E-PG → GB-Eo (9,352), and the screen rows gallinule (8,599), peahen (8,497) and peacock (8,445). Median over train runs: 86. With a flat 5,000, every parameter set near Shiu's would carry the penalty. Any change that quieted those few runs would then gain 1000, and their readouts would be cut off partway. The penalty would steer the fit instead of the data. The rule is meant to catch runaway caused by weight changes. In Phase 3, runaway meant 11,000–31,000 active neurons, at 1.25–1.5× global weight. A limit relative to each run's own baseline keeps that meaning.
+
+**What it does not change:** the loss on the data, the readout rule, the scoring, the models named for test. Only train results were looked at.
+
 ## 9. Order of runs
 
 1. Shiu baseline on train, whole brain, 30 trials → `results/phase5/baseline_train.csv`.

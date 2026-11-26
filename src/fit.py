@@ -8,8 +8,9 @@ Rules: results/phase5/protocol.md, section 6.
 Loss (class-balanced): for each class the mean hinge over its train rows, then
 the mean over classes. +1 rows relu(2 - D), -1 rows relu(D + 2), 0 rows
 relu(|D| - 2), D = mean over the 10 fit trials of stimulus - control. Plus the
-prior (src/weights.py, lambda = 0.5) and 1000 if any run passes 5,000 active
-neurons.
+prior (src/weights.py, lambda = 0.5) and 1000 if any run passes its runaway
+limit: max(5,000, 1.5 x its active-neuron count at Shiu's weights)
+(amendment 1 to the protocol; the original rule was a flat 5,000).
 """
 from __future__ import annotations
 
@@ -33,6 +34,7 @@ P5 = ROOT / "results" / "phase5"
 STATE = P5 / "fit_state"
 LAM = 0.5
 RUNAWAY_PENALTY = 1000.0
+RUNAWAY_FACTOR = 1.5      # amendment 1 (protocol section 6)
 SIGMA0 = 0.25
 POPSIZE = 8
 MAX_GEN = 40
@@ -56,9 +58,12 @@ def data_loss(res: pd.DataFrame, rows: pd.DataFrame) -> tuple[float, dict]:
 
 
 def total_loss(res, rows, theta: dict):
+    """res.aborted marks rows with a run past its runaway limit (amendment 1:
+    max(5,000, 1.5 x that run's active count at Shiu's weights)); the run
+    stops at the limit."""
     dl, parts = data_loss(res, rows)
     pr = prior(theta, LAM)
-    runaway = bool((res.n_active_max > MAX_ACTIVE).any() or res.aborted.any())
+    runaway = bool(res.aborted.any())
     return dl + pr + (RUNAWAY_PENALTY if runaway else 0.0), {"data": round(dl, 4), "prior": round(pr, 4),
                                                             "runaway": runaway, **parts}
 
@@ -95,6 +100,31 @@ def check_circuits(workers: int):
     print(f"[fit] fitting circuits: {out.circuit.value_counts().to_dict()}; wrote results/phase5/fit_circuits.csv")
 
 
+def runaway_limits(p: Predictor) -> dict:
+    """Amendment 1 (protocol section 6): per run, max(5,000, 1.5 x its active
+    count at Shiu's weights on its fitting circuit and the fit trials). Saved
+    to results/phase5/fit_runaway_limits.csv; reused when the fit resumes."""
+    path = P5 / "fit_runaway_limits.csv"
+    if path.exists():
+        d = pd.read_csv(path)
+        saved = dict(zip(d.run, d.limit))
+        lim = {k: int(saved[repr(k)]) for k in p.keys}
+        print(f"[fit] runaway limits loaded: {sum(v > MAX_ACTIVE for v in lim.values())} runs above {MAX_ACTIVE}", flush=True)
+        return lim
+    t0 = time.time()
+    p.run([None], FIT_SEEDS)
+    lim, recs = {}, []
+    for k in p.keys:
+        shiu = p.last_active[(k, None)]
+        lim[k] = max(MAX_ACTIVE, int(np.ceil(RUNAWAY_FACTOR * shiu)))
+        recs.append({"run": repr(k), "circuit": k[2], "n_stim": sum(len(ids) for ids, _ in k[0]),
+                     "readout_first_id": k[1][0], "shiu_active": shiu, "limit": lim[k]})
+    pd.DataFrame(recs).to_csv(path, index=False)
+    print(f"[fit] runaway limits from Shiu's weights ({time.time() - t0:.0f} s): "
+          f"{sum(v > MAX_ACTIVE for v in lim.values())} of {len(lim)} runs above {MAX_ACTIVE}", flush=True)
+    return lim
+
+
 def fit(workers: int):
     import cma
     rows = load_rows("train")
@@ -114,12 +144,13 @@ def fit(workers: int):
         if log_path.exists():
             log_path.unlink()
     with Predictor(rows, circ, workers) as p:
+        limits = runaway_limits(p)
         while not es.stop():
             t0 = time.time()
             X = es.ask()
             thetas = [from_unit(x) for x in X]
             keys = [tuple(sorted(th.items())) for th in thetas]
-            results = p.run(keys, FIT_SEEDS, max_active=MAX_ACTIVE)
+            results = p.run(keys, FIT_SEEDS, max_active=limits)
             losses, recs = [], []
             for k, (x, th, res) in enumerate(zip(X, thetas, results)):
                 L, parts = total_loss(res, rows, th)

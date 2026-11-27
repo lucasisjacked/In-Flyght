@@ -44,15 +44,19 @@ Every knob starts at Shiu's value, and with all knobs at their defaults the weig
 - **Transmitter confidence.** 23,531 neurons have `top_nt_conf` below 0.5. Weight × conf^γ, with γ ≥ 0 and γ = 0 equal to Shiu. One knob lets the model trust low-confidence signs less.
 - **Receptor identity.** If Phase 6 Part 2 gives receptor expression by cell type (for example Fly Cell Atlas: GluClα vs excitatory glutamate receptors, GABA-A vs GABA-B), glutamate and GABA synapses onto types without the inhibitory receptor get their own sign-and-scale knob. That uses measured biology instead of a free guess per cell type.
 
-**Tier 3: pathway level (tens to a few hundred knobs, pooled).**
-- One scale per (presynaptic class → postsynaptic class) pair: `cell_class` where it's set (49 classes), `super_class` otherwise. Only pairs that lie on the fitting circuits of at least 2 train rows get a knob, ranked by influence as in Phase 3 (`results/phase3/pair_influence.csv`). The rest stay at their tier-1 value.
-- **Partial pooling:** log(pair scale) ~ Normal(log(its transmitter scale), τ²), with τ chosen by cross-validation. A pair with little data stays at its group value. This is how hundreds of knobs can work on a few hundred rows without overfitting.
+**Tier 3: finer levels, pooled (tens to a few hundred knobs).** Each level is pulled toward the one above it: global → transmitter → brain region → cell class → cell type.
+- **Brain region × transmitter:** one scale per neuropil for GABA, glutamate and acetylcholine (about 240). This needs a neuropil label per connection. Shiu's `Connectivity_783.parquet` doesn't have one (checked). FlyWire's release connection table does, so add it to `scripts/get_data.sh` first.
+- **Cell class pairs:** one scale per (presynaptic class → postsynaptic class) pair: `cell_class` where it's set (49 classes), `super_class` otherwise.
+- **Cell types:** outgoing scales only for the most influential types from Phase 3 (`results/phase3/pair_influence.csv`), 50–200.
+- **Only where the data reaches.** A knob exists only if it lies on the fitting circuits of at least 2 train rows. The rest stay at the level above.
+- **Partial pooling:** log(knob) ~ Normal(log(its parent), τ²) at each level, with each τ chosen by cross-validation. A knob with little data stays at its parent's value. This is how hundreds of knobs can work on a few hundred rows without overfitting.
 
 **Tier 4: non-weight parameters (about 10 knobs).**
 - **Stimulus strength per stimulation method.** Now every row gets 150 Hz Poisson input. Instead: one input rate per method (CsChrimson with imaging, CsChrimson with behavior, taste, P2X2, TrpA1), fitted on train, with priors from Phase 6 Part 2 opto-drive measurements where they exist.
 - **Spike-frequency adaptation:** strength and time constant, per super class at most (sensory, central, motor/descending). Shiu's model has none. It's the normal biological brake on runaway activity, which Phase 3 hit at 1.25× global weight.
 - **Membrane time constant and threshold** per super class, with priors from Phase 6 Part 2 measurements.
 - **Spontaneous background input** across the whole brain (one rate). Phase 5 put background drive only on the readout neurons.
+- **Readout mapping per method** (1–2 knobs per method): how a firing-rate change maps to a calcium-imaging or behavior result. If it's used, Shiu's weights also get the same fitted readout, scored as a reference. Otherwise a win could come from the readout alone, not the weights.
 
 **Tier 5 (only with specific data): gap junctions** between cell-type pairs that Phase 6 Part 2 names. FlyWire doesn't contain them, so they're added only where a paper shows them.
 
@@ -76,7 +80,7 @@ Every knob starts at Shiu's value, and with all knobs at their defaults the weig
 ## 5. Fitting
 
 - **Compute is the limit.** On 4 cores, one train evaluation (133 rows, 10 trials, 4-hop subcircuits) takes about 20–35 s. CMA-ES is practical here up to about 20–30 knobs. Tier 3 needs another method.
-- **Stage A, surrogate.** A rate model of the same network: each neuron's rate from the LIF f-I curve of its mean input, solved to a fixed point. It's differentiable, so it can be fitted by gradient descent on the smooth loss. It's used only if, at Shiu's weights, it gives the spiking model's class on at least 90% of train rows *(proposed gate)*. If it fails the gate, tier 3 is dropped and CMA-ES fits tiers 1, 2 and 4.
+- **Stage A, surrogate.** A differentiable stand-in for the same network, fitted by gradient descent on the smooth loss, in JAX or PyTorch. First choice: a rate model, where each neuron's rate comes from the LIF f-I curve of its mean input, solved to a fixed point. Second choice: surrogate-gradient spiking on the subcircuits. A GPU (Colab) speeds this up a lot. It's used only if, at Shiu's weights, it gives the spiking model's class on at least 90% of train rows *(proposed gate)*. If it fails the gate, tier 3 is dropped and CMA-ES fits tiers 1, 2 and 4.
 - **Stage B, spiking model.** CMA-ES on the spiking model over the tier 1, 2 and 4 knobs, starting from the surrogate's answer, with the tier 3 knobs held at the surrogate's values.
 - **Stage C, full-setup check.** The top 5 candidates are rescored on the whole brain with 30 scoring trials before one is picked. This closes the fit-vs-score gap from Phase 5.
 - **20 fit trials instead of 10** where the budget allows, since trial noise in Δ was part of that gap.
@@ -101,6 +105,7 @@ The candidate final model averages Δ over the fits from the outer cross-validat
 1. Phase 6: rows extracted, mapped to v783, split frozen.
 2. Reach analysis (section 0) → `results/phase7/reach.csv`.
 3. Code. Each change keeps Shiu's results bit-for-bit at default settings:
+   - a neuropil label per connection (`scripts/get_data.sh`);
    - the smooth loss;
    - the new knobs in `src/weights.py`;
    - adaptation in `src/sim_fast.py`, off by default, with Phase 2 rates unchanged (`scripts/phase5_sim_check.py`);

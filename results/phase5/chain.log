@@ -35,3 +35,7 @@
 [fit] generation 26: 160 s; losses 1.413-1.500; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
 [fit] generation 27: 160 s; losses 1.429-1.504; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
 [fit] generation 28: 169 s; losses 1.423-1.478; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
+[fit] generation 29: 171 s; losses 1.410-1.491; best so far 1.4101 at global 0.750, gaba 1.110, glutamate 0.940, count_exp 0.796, weak 0.935
+[fit] generation 30: 177 s; losses 1.406-1.473; best so far 1.4056 at global 0.757, gaba 1.126, glutamate 0.924, count_exp 0.791, weak 0.944
+[fit] generation 31: 178 s; losses 1.401-1.464; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 32: 182 s; losses 1.411-1.429; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907

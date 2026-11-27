@@ -1,3 +1,3 @@
 call_id,timestamp,model,side,git_head,status,balanced_accuracy
 shiu-train-20261126T224430,2026-11-26T22:44:30,shiu,train,e0566ac32364bb1787388778ab350850afae465d,scored,0.8291
-fit5-train-20261127T011453,2026-11-27T01:14:53,fit5,train,90e66337591eb7a4cebf4f6799d04723c2c2305f,crashed_before_score,
+fit5-train-20261127T011453,2026-11-27T01:14:53,fit5,train,90e66337591eb7a4cebf4f6799d04723c2c2305f,scored,0.7273

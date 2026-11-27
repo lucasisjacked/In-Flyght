@@ -46,5 +46,53 @@
   "model": "shiu",
   "side": "train",
   "call_id": "shiu-train-20261126T224430"
+ },
+ "fit5": {
+  "n_rows": 133,
+  "balanced_accuracy": 0.7273,
+  "accuracy": 0.7293,
+  "recall_+1": 0.7586,
+  "n_+1": 29,
+  "recall_+0": 0.7234,
+  "n_+0": 94,
+  "recall_-1": 0.7,
+  "n_-1": 10,
+  "confusion": {
+   "1": {
+    "1": 22,
+    "0": 14,
+    "-1": 0
+   },
+   "0": {
+    "1": 5,
+    "0": 68,
+    "-1": 3
+   },
+   "-1": {
+    "1": 2,
+    "0": 12,
+    "-1": 7
+   }
+  },
+  "per_paper": {
+   "franconville2018": {
+    "n": 32,
+    "balanced_accuracy": 0.6278,
+    "accuracy": 0.5312
+   },
+   "shiu2022": {
+    "n": 23,
+    "balanced_accuracy": 0.7949,
+    "accuracy": 0.6522
+   },
+   "shiu2024": {
+    "n": 78,
+    "balanced_accuracy": 0.5803,
+    "accuracy": 0.8333
+   }
+  },
+  "model": "fit5",
+  "side": "train",
+  "call_id": "fit5-train-20261127T011453"
  }
 }

@@ -1,6 +1,6 @@
 # flyconnectome-weights
 
-**Status: in progress. Phases 0–4 done (benchmark of 200 usable experiments, train/test split frozen 2026-11-26); Phase 5 (weight corrections) next.** See `STATUS.md` for details.
+**Status: in progress. Phases 0–4 done (benchmark of 200 usable experiments, train/test split frozen 2026-11-26). Phase 5 (five global weight corrections) finished on train: the fitted model scored below Shiu's weights on train (balanced accuracy 0.73 vs 0.83), so it was not tested, and the 67 test rows are still unseen. Next: more benchmark data (Phase 6) and a richer model (Phase 7).** See `STATUS.md` for details.
 
 ## The question
 
@@ -17,8 +17,10 @@ What this project does **not** do: it does not measure real synaptic strength. A
 | 2 | Fast simulator and subcircuits, checked against Brian2 | done (`results/phase2/`) |
 | 3 | Sensitivity analysis of the weight assumptions | done (`results/phase3/`) |
 | 4 | Benchmark table of published experiments, frozen train/test split | done (`benchmark/`) |
-| 5 | Weight-correction model, tested on held-out experiments | not started |
-| 6 | Write-up, walkthrough, Colab notebook | not started |
+| 5 | Five global weight corrections (CMA-ES), protocol committed before scoring | done on train: lower fit loss, but lower balanced accuracy than Shiu (0.73 vs 0.83); not tested (`results/phase5/`) |
+| 6 | More benchmark data: new papers, new rows, their own frozen split (the search brief) | not started |
+| 7 | Model v2: many knobs (per cell class / brain region / transmitter), non-weight parameters (stimulus strength, adaptation), a loss that matches the score; developed with cross-validation on train, tested once | not started |
+| 8 | Write-up, walkthrough, Colab notebook | not started |
 
 ## How to run
 

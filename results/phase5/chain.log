@@ -1,0 +1,69 @@
+[chain 22:52:06] waiting for process 947 (Shiu baseline on train)
+[chain 23:10:26] baseline done: balanced accuracy 0.8291
+[fit] circuit check L4: 133 rows run in 98 s; 132 match the whole brain
+[chain 23:12:16] waiting for process 1677 (Shiu baseline on train)
+[fit] circuit check L5: 1 rows run in 29 s; 1 match the whole brain
+[fit] fitting circuits: {'L4': 132, 'L5': 1}; wrote results/phase5/fit_circuits.csv
+[chain 23:12:56] baseline done: balanced accuracy 0.8291
+[chain 23:12:58] circuits:     132 L4       1 L5 
+[fit] runaway limits from Shiu's weights (36 s): 0 of 260 runs above 5000
+[fit] generation 1: 253 s; losses 1.839-1006.819; best so far 1.8389 at global 1.000, gaba 1.000, glutamate 1.000, count_exp 1.000, weak 1.000
+[fit] generation 2: 270 s; losses 1.999-3.777; best so far 1.8389 at global 1.000, gaba 1.000, glutamate 1.000, count_exp 1.000, weak 1.000
+[fit] generation 3: 257 s; losses 1.800-2.746; best so far 1.7997 at global 0.903, gaba 1.109, glutamate 0.969, count_exp 1.040, weak 1.321
+[fit] generation 4: 238 s; losses 1.837-3.002; best so far 1.7997 at global 0.903, gaba 1.109, glutamate 0.969, count_exp 1.040, weak 1.321
+[fit] generation 5: 233 s; losses 1.677-2.251; best so far 1.6770 at global 0.752, gaba 0.877, glutamate 0.866, count_exp 0.904, weak 1.040
+[fit] generation 6: 206 s; losses 1.559-1003.924; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
+[fit] generation 7: 195 s; losses 1.616-3.298; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
+[fit] generation 8: 172 s; losses 1.624-1.965; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
+[fit] generation 9: 168 s; losses 1.540-2.033; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 10: 172 s; losses 1.610-2.189; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 11: 185 s; losses 1.651-2.279; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 12: 211 s; losses 1.611-2.360; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 13: 184 s; losses 1.630-2.081; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 14: 165 s; losses 1.656-1.881; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 15: 171 s; losses 1.766-2.133; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 16: 177 s; losses 1.637-2.211; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 17: 149 s; losses 1.586-2.058; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 18: 153 s; losses 1.527-1.949; best so far 1.5271 at global 0.755, gaba 1.392, glutamate 0.981, count_exp 0.711, weak 0.655
+[fit] generation 19: 169 s; losses 1.487-1.785; best so far 1.4872 at global 0.754, gaba 1.354, glutamate 0.897, count_exp 0.791, weak 0.813
+[fit] generation 20: 168 s; losses 1.489-1.733; best so far 1.4872 at global 0.754, gaba 1.354, glutamate 0.897, count_exp 0.791, weak 0.813
+[fit] generation 21: 190 s; losses 1.423-2.242; best so far 1.4230 at global 0.751, gaba 1.162, glutamate 0.914, count_exp 0.795, weak 0.977
+[fit] generation 22: 168 s; losses 1.477-1.718; best so far 1.4230 at global 0.751, gaba 1.162, glutamate 0.914, count_exp 0.795, weak 0.977
+[fit] generation 23: 159 s; losses 1.481-1.582; best so far 1.4230 at global 0.751, gaba 1.162, glutamate 0.914, count_exp 0.795, weak 0.977
+[fit] generation 24: 157 s; losses 1.481-1.563; best so far 1.4230 at global 0.751, gaba 1.162, glutamate 0.914, count_exp 0.795, weak 0.977
+[fit] generation 25: 162 s; losses 1.455-1.595; best so far 1.4230 at global 0.751, gaba 1.162, glutamate 0.914, count_exp 0.795, weak 0.977
+[fit] generation 26: 160 s; losses 1.413-1.500; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
+[fit] generation 27: 160 s; losses 1.429-1.504; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
+[fit] generation 28: 169 s; losses 1.423-1.478; best so far 1.4134 at global 0.766, gaba 1.144, glutamate 0.942, count_exp 0.795, weak 0.917
+[fit] generation 29: 171 s; losses 1.410-1.491; best so far 1.4101 at global 0.750, gaba 1.110, glutamate 0.940, count_exp 0.796, weak 0.935
+[fit] generation 30: 177 s; losses 1.406-1.473; best so far 1.4056 at global 0.757, gaba 1.126, glutamate 0.924, count_exp 0.791, weak 0.944
+[fit] generation 31: 178 s; losses 1.401-1.464; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 32: 182 s; losses 1.411-1.429; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 33: 175 s; losses 1.410-1.434; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 34: 170 s; losses 1.405-1.436; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 35: 163 s; losses 1.407-1.429; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[chain-low 01:01:08] waiting for process 1821 (fit5 chain)
+[fit] generation 36: 165 s; losses 1.401-1.425; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 37: 165 s; losses 1.404-1.429; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 38: 165 s; losses 1.405-1.425; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 39: 164 s; losses 1.406-1.431; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[fit] generation 40: 165 s; losses 1.401-1.417; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
+[fit] done: {"theta": {"global": 0.7514879777178112, "gaba": 1.127908712649568, "glutamate": 0.9109901128813975, "count_exp": 0.7995689614347943, "weak": 0.9284449492708614}, "loss": 1.4009561325810267, "x_unit": [0.004216998970267958, 0.5434125769658287, 0.4663768253573341, 0.399425281913059, 0.4642224746354307], "generations": 40, "evaluations": 320, "stop": {"maxiter": "40"}, "shiu_loss_on_fit_trials": 1.8389, "lambda": 0.5, "sigma0": 0.25, "popsize": 8, "cma_seed": 1, "fit_seeds": [6000000, 6000001, 6000002, 6000003, 6000004, 6000005, 6000006, 6000007, 6000008, 6000009], "circuits": {"L4": 132, "L5": 1}}
+[chain 01:14:50] fit done
+[score] fit5 on train: balanced accuracy 0.7273 over 133 rows; recall +1 0.7586, 0 0.7234, -1 0.7
+predicted   1   0  -1
+outcome              
+ 1         22   5   2
+ 0         14  68  12
+-1          0   3   7
+wrote results/phase5/fit5_train.csv and results/phase5/train_scores.json
+figures written
+[chain 01:17:28] fit5 on train: balanced accuracy 0.7273
+[chain 01:17:30] chain finished; test set not touched
+[fit] runaway limits loaded: 0 runs above 5000
+[tests 01:18:16] waiting for process 1821 (fit5 chain: fit5 on train)
+[tests 01:18:16] test: shiu (one call, ever)
+[fit] fit5_low generation 1: 315 s; losses 1.401-2.703; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
+[manual 01:23:39] shiu test call stopped by hand before it produced a score (Lucas is planning a new model; test set kept unseen until he decides)
+[fit] fit5_low generation 2: 180 s; losses 1.500-2.005; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
+[fit] fit5_low generation 3: 162 s; losses 1.483-1.881; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928

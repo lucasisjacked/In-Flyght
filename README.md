@@ -1,6 +1,6 @@
 # flyconnectome-weights
 
-**Status: in progress. Phases 0–4 done (benchmark of 200 usable experiments, train/test split frozen 2026-11-26). Phase 5 (five global weight corrections) finished on train: the fitted model scored below Shiu's weights on train (balanced accuracy 0.73 vs 0.83), A second fit with a lower bound on the global scale (`fit5_low`) is finishing. No model has been tested: every model gets trained first, and then all of them are tested together, once, on the 67 held-out rows. Next: more benchmark data (Phase 6) and a richer model (Phase 7, plan in `results/phase7/plan.md`).** See `STATUS.md` for details.
+**Status: in progress. Phases 0–4 done (benchmark of 200 usable experiments, train/test split frozen 2026-11-26). Phase 5 (five global weight corrections) finished on train: the fitted model scored below Shiu's weights on train (balanced accuracy 0.73 vs 0.83). A second fit with a lower bound on the global scale (`fit5_low`, global down to 0.6) scored lower still on train (0.70). No model has been tested: every model gets trained first, and then all of them are tested together, once, on the 67 held-out rows. Next: more benchmark data (Phase 6) and a richer model (Phase 7, plan in `results/phase7/plan.md`).** See `STATUS.md` for details.
 
 ## The question
 
@@ -17,10 +17,9 @@ What this project does **not** do: it does not measure real synaptic strength. A
 | 2 | Fast simulator and subcircuits, checked against Brian2 | done (`results/phase2/`) |
 | 3 | Sensitivity analysis of the weight assumptions | done (`results/phase3/`) |
 | 4 | Benchmark table of published experiments, frozen train/test split | done (`benchmark/`) |
-| 5 | Five global weight corrections (CMA-ES), protocol committed before scoring | `fit5` done on train: lower fit loss, but lower balanced accuracy than Shiu (0.73 vs 0.83); `fit5_low` (global down to 0.6) finishing; not tested (`results/phase5/`) |
+| 5 | Five global weight corrections (CMA-ES), protocol committed before scoring | `fit5` done on train: lower fit loss, but lower balanced accuracy than Shiu (0.73 vs 0.83); `fit5_low` (global down to 0.6) done on train: 0.70; not tested (`results/phase5/`) |
 | 6 | More benchmark data: new papers, new rows (−1 rows first, effect sizes recorded), their own frozen split (the search brief) | not started |
 | 7 | Model v2 (`results/phase7/plan.md`): reach analysis first; knobs in tiers (transmitter incl. signed modulators, transmitter confidence, receptor identity, pooled pathway scales, stimulus strength per method, adaptation); a smooth loss equal to the score in the limit; leave-one-paper-out nested cross-validation; surrogate rate model to fit many knobs, checked on the spiking model; optional ensemble. Ends with one test of every model at once (`shiu`, `fit5`, `fit5_low`, `phase7`) | not started |
-| 8 | Write-up, walkthrough, Colab notebook | not started |
 | 8 | Write-up, walkthrough, Colab notebook | not started |
 
 ## How to run

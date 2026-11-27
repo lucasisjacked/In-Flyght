@@ -12,7 +12,7 @@ Predict the sign (+1 / 0 / −1) of published experiments the model never saw be
 2. **Counting rows isn't the score.** `fit5` was right on 97 of 133 train rows and Shiu's weights on 96. Balanced accuracy weights each −1 row about 9 times as much as a 0 row. The loss has to weight rows the way the score does.
 3. **Global knobs only trade classes against each other.** Turning everything down removes false effects on 0 rows and weakens the real ones on ±1 rows. Fixing specific errors needs specific knobs.
 4. **The fit and the score used different setups.** Fitting ran 10 trials on 4-hop subcircuits; scoring ran 30 different trials on the whole brain. Part of any gain can disappear in that switch.
-5. `fit5_low` (global down to 0.6): see the end of this file.
+5. **`fit5_low` repeated it.** With global allowed down to 0.6, the loss fell further (1.401 → 1.351) and the train score fell too (0.727 → 0.705), losing a 4th −1 row. Lowering the loss on this hinge and raising the score are different goals.
 
 ## 0. Before any fitting: measure what's out of reach
 
@@ -120,4 +120,4 @@ The candidate final model averages Δ over the fits from the outer cross-validat
 
 - `shiu`: train balanced accuracy 0.829.
 - `fit5` (global ≥ 0.75): train 0.727; fitted global 0.751, GABA 1.13, glutamate 0.91, count exponent 0.80, weak 0.93.
-- `fit5_low` (global ≥ 0.6): fit and train score running in session 4; result added here when done.
+- `fit5_low` (global ≥ 0.6): train 0.705; fitted global 0.633, GABA 1.00, glutamate 0.88, count exponent 0.85, weak 0.96. Fit loss 1.351, lower than `fit5`'s 1.401, and right on more train rows (99 vs 97 vs Shiu's 96), but it lost a 4th −1 row. A lower Hz-hinge loss bought a worse score twice, which is the case for the score-matched loss in section 3.

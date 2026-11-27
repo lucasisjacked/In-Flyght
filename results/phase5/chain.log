@@ -108,3 +108,4 @@ outcome
 -1          0   4   6
 wrote results/phase5/fit5_low_train.csv and results/phase5/train_scores.json
 [chain-low 19:33:22] fit5_low on train: balanced accuracy 0.7046
+[chain-low 19:33:24] chain-low finished; test set not touched

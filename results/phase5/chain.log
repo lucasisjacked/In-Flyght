@@ -49,3 +49,4 @@
 [fit] generation 39: 164 s; losses 1.406-1.431; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
 [fit] generation 40: 165 s; losses 1.401-1.417; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
 [fit] done: {"theta": {"global": 0.7514879777178112, "gaba": 1.127908712649568, "glutamate": 0.9109901128813975, "count_exp": 0.7995689614347943, "weak": 0.9284449492708614}, "loss": 1.4009561325810267, "x_unit": [0.004216998970267958, 0.5434125769658287, 0.4663768253573341, 0.399425281913059, 0.4642224746354307], "generations": 40, "evaluations": 320, "stop": {"maxiter": "40"}, "shiu_loss_on_fit_trials": 1.8389, "lambda": 0.5, "sigma0": 0.25, "popsize": 8, "cma_seed": 1, "fit_seeds": [6000000, 6000001, 6000002, 6000003, 6000004, 6000005, 6000006, 6000007, 6000008, 6000009], "circuits": {"L4": 132, "L5": 1}}
+[chain 01:14:50] fit done

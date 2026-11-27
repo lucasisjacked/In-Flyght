@@ -59,3 +59,7 @@ outcome
 wrote results/phase5/fit5_train.csv and results/phase5/train_scores.json
 figures written
 [chain 01:17:28] fit5 on train: balanced accuracy 0.7273
+[chain 01:17:30] chain finished; test set not touched
+[fit] runaway limits loaded: 0 runs above 5000
+[tests 01:18:16] waiting for process 1821 (fit5 chain: fit5 on train)
+[tests 01:18:16] test: shiu (one call, ever)

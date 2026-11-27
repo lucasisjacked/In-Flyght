@@ -84,6 +84,21 @@ The second fitted-model slot is unused. It can only be filled by a dated amendme
 
 **What it does not change:** the loss on the data, the readout rule, the scoring, the models named for test. Only train results were looked at.
 
+### Amendment 2 (2026-11-27, during the fit5 fit, at generation 34 of 40; no test score exists)
+
+**Change:** a second fitted model fills the open slot in section 7.
+
+| Model id | What | Fitted? |
+|---|---|---|
+| `fit5_low` | same as `fit5`, but the global scale's lower bound is **0.6** instead of 0.75 (`results/phase5/fit_result_low.json`) | yes (fitted model 2) |
+
+- Same loss, prior (λ = 0.5), fit trials, fitting circuits (`fit_circuits.csv`) and runaway limits (`fit_runaway_limits.csv`) as `fit5`; train rows only.
+- Warm start: CMA-ES starts at `fit5`'s fitted parameters (σ₀ = 0.15 in the new unit coordinates, population 8, seed 1, at most 25 generations). The start point is evaluated in the first generation, so `fit5_low`'s train loss can't be worse than `fit5`'s.
+- **No test call for any model until both `fit_result.json` and `fit_result_low.json` are committed** (`src/score.py` enforces this). Nothing from a test score can feed into `fit5_low`.
+- **Reporting:** `fit5` vs `shiu` stays the primary comparison, fixed before any result was seen. `fit5_low` vs `shiu` is reported as a secondary comparison, labeled as a model added after seeing the train fit, with the same improvement criterion. Testing two fitted models gives two chances at a lucky result, so a secondary "improvement" alone is not called a finding.
+
+**Why:** in the `fit5` fit, the best train loss sits at the global scale's lower bound, 0.75 (`fit_log.csv`: from generation 29 on, the best point has global 0.750–0.757). Lucas asked to see whether a lower bound fits better. Phase 3 found MN9 silent at 0.5× global weight, so 0.6 stays above that.
+
 ## 9. Order of runs
 
 1. Shiu baseline on train, whole brain, 30 trials → `results/phase5/baseline_train.csv`.

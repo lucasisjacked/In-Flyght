@@ -36,6 +36,9 @@ BOUNDS = {"global": (0.75, 1.2), "gaba": (0.25, 4.0), "glutamate": (0.25, 4.0),
           "count_exp": (0.5, 1.25), "weak": (0.0, 2.0)}
 SHIU = {k: 1.0 for k in NAMES}
 LOG_SCALED = ("global", "gaba", "glutamate")     # optimized and penalized in log space
+# Amendment 2 (results/phase5/protocol.md): model fit5_low, global scale down to 0.6.
+BOUNDS_LOW = {**BOUNDS, "global": (0.6, 1.2)}
+VALID = BOUNDS_LOW            # widest bounds of any named model; weights() checks against these
 
 
 class WeightModel:
@@ -51,7 +54,7 @@ class WeightModel:
         """Signed weights in mV, one per connection, in the network's CSR order."""
         th = {**SHIU, **theta}
         for k, v in th.items():
-            lo, hi = BOUNDS[k]
+            lo, hi = VALID[k]
             if not (lo - 1e-12 <= v <= hi + 1e-12):
                 raise ValueError(f"{k} = {v} outside [{lo}, {hi}]")
         a = th["count_exp"]
@@ -80,28 +83,28 @@ def prior(theta: dict, lam: float) -> float:
 
 
 # --- coordinates for the optimizer: each parameter mapped to [0, 1] ----------
-def _lin(k):
-    lo, hi = BOUNDS[k]
+def _lin(k, bounds=BOUNDS):
+    lo, hi = bounds[k]
     return (math.log(lo), math.log(hi)) if k in LOG_SCALED else (lo, hi)
 
 
-def to_unit(theta: dict) -> np.ndarray:
+def to_unit(theta: dict, bounds=BOUNDS) -> np.ndarray:
     th = {**SHIU, **theta}
     out = []
     for k in NAMES:
-        lo, hi = _lin(k)
+        lo, hi = _lin(k, bounds)
         x = math.log(th[k]) if k in LOG_SCALED else th[k]
         out.append((x - lo) / (hi - lo))
     return np.array(out)
 
 
-def from_unit(x) -> dict:
+def from_unit(x, bounds=BOUNDS) -> dict:
     th = {}
     for k, xi in zip(NAMES, np.clip(np.asarray(x, dtype=float), 0.0, 1.0)):
-        lo, hi = _lin(k)
+        lo, hi = _lin(k, bounds)
         y = lo + xi * (hi - lo)
         th[k] = float(math.exp(y)) if k in LOG_SCALED else float(y)
     for k in NAMES:   # keep exact bounds after exp/log round trips
-        lo, hi = BOUNDS[k]
+        lo, hi = bounds[k]
         th[k] = min(max(th[k], lo), hi)
     return th

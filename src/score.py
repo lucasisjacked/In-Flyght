@@ -32,7 +32,9 @@ P5 = ROOT / "results" / "phase5"
 LOG = P5 / "score_log.csv"
 SPLIT = ROOT / "benchmark" / "split.csv"
 FIT_RESULT = P5 / "fit_result.json"
-TEST_MODELS = ("shiu", "fit5")          # protocol section 7; nothing else may be scored on test
+FIT_RESULT_LOW = P5 / "fit_result_low.json"
+FIT_RESULTS = (FIT_RESULT, FIT_RESULT_LOW)      # amendment 2: no test call until both fits are committed
+TEST_MODELS = ("shiu", "fit5", "fit5_low")      # protocol section 7 + amendment 2; nothing else may be scored on test
 MIN_DELTA_HZ = 2.0
 ALPHA = 0.01
 CLASSES = (1, 0, -1)
@@ -135,22 +137,26 @@ def _set_status(call_id: str, status: str, ba=None):
     df.to_csv(LOG, index=False)
 
 
-def check_test_allowed(model: str, log_path: Path = None, split_path: Path = None, fit_result: Path = None,
+def check_test_allowed(model: str, log_path: Path = None, split_path: Path = None, fit_results=None,
                        require_committed: bool = True):
     """Raises SystemExit if a test call for this model is not allowed."""
     log_path = log_path or LOG
     split_path = split_path or SPLIT
-    fit_result = fit_result or FIT_RESULT
+    fit_results = fit_results or FIT_RESULTS
     if not split_path.exists():
         raise SystemExit(f"test refused: {split_path} is missing (the split must be frozen)")
     if model not in TEST_MODELS:
         raise SystemExit(f"test refused: model '{model}' is not named in results/phase5/protocol.md ({TEST_MODELS})")
     if require_committed:
-        if not fit_result.exists():
-            raise SystemExit("test refused: fitting is not finished (results/phase5/fit_result.json missing)")
-        rel = str(fit_result.relative_to(ROOT))
-        if not _git("ls-files", rel) or _git("status", "--porcelain", rel):
-            raise SystemExit(f"test refused: {rel} must be committed, unchanged, before any test call")
+        for fit_result in fit_results:
+            if not fit_result.exists():
+                raise SystemExit(f"test refused: fitting is not finished ({fit_result.name} missing)")
+            try:
+                rel = str(fit_result.relative_to(ROOT))
+            except ValueError:
+                rel = str(fit_result)
+            if not _git("ls-files", rel) or _git("status", "--porcelain", rel):
+                raise SystemExit(f"test refused: {rel} must be committed, unchanged, before any test call")
     if log_path.exists():
         log = pd.read_csv(log_path)
         prev = log[(log.model == model) & (log.side == "test") & (log.status != "crashed_before_score")]
@@ -162,8 +168,8 @@ def model_theta(model: str):
     from weights import SHIU
     if model == "shiu":
         return None, dict(SHIU)
-    if model == "fit5":
-        th = json.load(open(FIT_RESULT))["theta"]
+    if model in ("fit5", "fit5_low"):
+        th = json.load(open(FIT_RESULT if model == "fit5" else FIT_RESULT_LOW))["theta"]
         return tuple(sorted(th.items())), th
     raise SystemExit(f"unknown model {model}")
 
@@ -206,7 +212,7 @@ def main():
         res = {"a": a.compare[0], "b": a.compare[1], "bootstrap": bootstrap_difference(A, B), "sign_test": sign_test(A, B)}
         bs, st = res["bootstrap"], res["sign_test"]
         res["improvement"] = bool(bs["ci95_low"] > 0 and st["p_two_sided"] < 0.05)
-        json.dump(res, open(P5 / "test_comparison.json", "w"), indent=1)
+        json.dump(res, open(P5 / f"test_comparison_{a.compare[0]}_vs_{a.compare[1]}.json", "w"), indent=1)
         print(json.dumps(res, indent=1))
         return
 

@@ -85,8 +85,9 @@ def main():
         expect_refusal(lambda: score.check_test_allowed("shiu", **kw), "second test call for shiu")
         score.check_test_allowed("fit5", **kw)                      # a train entry doesn't block test
         print("  allowed as expected (fit5 has only a train entry)")
-    expect_refusal(lambda: score.check_test_allowed("fit5", log_path=ROOT / "nonexistent.csv"),
-                   "fit_result.json missing or not committed")
+    expect_refusal(lambda: score.check_test_allowed("fit5", log_path=ROOT / "nonexistent.csv",
+                                                    fit_results=[ROOT / "nonexistent_fit_result.json"]),
+                   "a fit result missing or not committed")
 
     # bootstrap and sign test on a made-up case: A right on the 2 -1 rows where B is wrong, B never better
     a = pd.DataFrame({"exp_id": [f"r{i}" for i in range(12)], "split_group": [f"g{i // 2}" for i in range(12)],

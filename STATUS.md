@@ -2,7 +2,7 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-26 (session 3, Phase 5 in progress)
+Last updated: 2026-11-27 (session 3, end of Phase 5's train side; Phases 6-7 planned)
 
 ## Where things stand
 
@@ -11,20 +11,22 @@ Last updated: 2026-11-26 (session 3, Phase 5 in progress)
 - **Phase 2 (fast simulator): done.** Matches Brian2 on all 7 (r ≥ 0.9995); subcircuits within target at 3–4 hops; `results/phase2/README.md`.
 - **Phase 3 (sensitivity): done.** 8 sweeps × 6 experiments, robustness tests, ranked influential connections, one-page summary; `results/phase3/README.md`.
 - **Phase 4 (benchmark): done.** 229 rows, 200 usable (+1: 47, 0: 139, −1: 14). Spot check done (`benchmark/spot_check.md`). **Split frozen 2026-11-26** (`benchmark/split.csv`, seed 2): 133 train (29 / 94 / 10 for +1 / 0 / −1), 67 test (18 / 45 / 4). (Earlier notes said 132 / 68; that was a typo. The per-class counts and the file were always 133 / 67.)
-- **Phase 5 (weight-correction model): in progress (session 3).** Protocol committed before any score (`results/phase5/protocol.md`, commit e0566ac). Steps 1–7 of the plan below are done as code. Runs are in the order of protocol section 9. Draft PR: lucasisjacked/FlightCheck#3.
-- **Phase 6: not started.**
+- **Phase 5 (five global weight corrections): train side done, not tested.** Protocol committed before any score (`results/phase5/protocol.md`, e0566ac), with amendments 1–3. Shiu's weights on train: balanced accuracy **0.829** (+1 24/29, 0 62/94, −1 10/10). `fit5` (CMA-ES, 40 generations, train rows, 4-hop subcircuits): fit loss 1.84 → 1.40, but balanced accuracy on train **0.727** (+1 22/29, 0 68/94, −1 7/10). Fitted: global 0.751 (at its lower bound), GABA 1.13, glutamate 0.91, count exponent 0.80, weak 0.93. The loss rewards smaller misses; the score counts classes, and turning the network down flipped 3 of 10 inhibition rows to 0. `fit5_low` (global down to 0.6, warm start from fit5, amendment 2) was still fitting at the end of session 3 (`scripts/phase5_run_chain_low.sh` fits it, then scores it on train). **The shiu test call was stopped by hand before it produced a score** (score_log status `crashed_before_score`). Lucas chose to keep the 67 test rows unseen for the next model. No test score exists for any model.
+- **Phase 6 (more benchmark data): not started.** Lucas runs the search in a separate session from the search brief.
+- **Phase 7 (model v2, many knobs, cross-validated on train, tested once): not started.**
+- **Phase 8 (write-up, walkthrough, Colab): not started.** Lucas writes the write-up himself.
 
-### Phase 5: how to resume
+Full plan for Phases 6–8: the plan doc (artifact "Fly Brain Synaptic Strength Project: Full Plan and Instructions", updated 2026-11-27) and the README phase table. Draft PR: lucasisjacked/FlightCheck#3.
 
-Every step writes its output and skips work already saved, except `score.py` (each call re-runs).
+### Test set: rules still in force
 
-1. `python3 src/score.py --model shiu --side train` → `results/phase5/baseline_train.csv` (whole brain, 30 trials, ~25 min on 4 cores).
-2. `python3 src/fit.py --check-circuits` → `results/phase5/fit_circuits.csv` (first run builds 4-hop subcircuits, ~10 min, cached in `data/cache/`).
-3. `python3 src/fit.py` → resumes from `results/phase5/fit_state/es.pkl`; writes `fit_log.csv` every generation and `fit_result.json` at the end.
-4. `python3 src/score.py --model fit5 --side train` → `results/phase5/fit5_train.csv`.
-5. Commit `fit_result.json` (the test lock checks it is committed), then `python3 src/score.py --model shiu --test`, `python3 src/score.py --model fit5 --test`, `python3 src/score.py --compare fit5 shiu`. **Each model gets one test call, ever.**
+- The 67 test rows have never been scored. Keep it that way until a final Phase 7 model is fixed by cross-validation and named in a committed protocol.
+- `src/score.py --test` allows one call per model id (`shiu`, `fit5`, `fit5_low`); a call that never produced a score can be retried. Phase 7 models need their ids added to `TEST_MODELS` through a protocol amendment.
+- New Phase 6 rows get their own frozen split before any model touches them.
 
-Plan doc checklist (artifact): Data script, Reproduction, Fast simulator, Sensitivity, Benchmark = Done; GitHub repo = Done.
+### If fit5_low is unfinished in a new session
+
+`python3 src/fit.py --model fit5_low` resumes from `results/phase5/fit_state_low/es.pkl` (rebuilds the 4-hop subcircuits first, ~10 min), then `python3 src/score.py --model fit5_low --side train`.
 
 **Repo location:** GitHub `lucasisjacked/FlightCheck` (moved and renamed from `pkqv8s4w6w-cmyk/RankedLife`). **Private** as of 2026-11-26 (checked through the GitHub search API). PR #1 (the old Ranked Life app) is closed; its branch `ranked-life-gamification-akdmfg` still exists and only Lucas can delete it (the proxy blocks branch deletes).
 
@@ -40,31 +42,13 @@ nproc; free -h               # session 1: 2 cores, 7.8 GB; session 2: 4 cores, 1
 
 All simulation outputs are committed (`results/spikes/` for Brian2, `results/phase2/`, `results/phase3/sweeps/`). Every runner skips work already saved.
 
-## Next steps: Phase 5, in order
+## Phase 5 notes
 
-The plan was approved by Lucas on 2026-11-26 (session 2). The decisions below are his and are fixed. Write them into `results/phase5/protocol.md` and **commit it before any score is computed**.
-
-1. `src/sim_fast.py`: optional **background input** for readout neurons, pre-generated per neuron from the trial seed (CSR arrays of event steps, numpy Generator), kick size `w_bg` added to v, normal refractory period. With the default (no background) the code path must stay unchanged. Check: rerun `sugarR_v783` with seed `base_seed + 7` (see `src/phase2_check.py`), and the rates must equal `results/phase2/rates_fast_sugarR_v783.parquet` exactly. Shiu's own Poisson input can't be reused: it adds w_syn × f_poi = 68.75 mV per event and forces a spike whatever the inhibition.
-2. `scripts/phase5_background_calibration.py`: kick 2 mV; find the rate that makes an isolated model neuron fire 10 Hz. Also check on a toy two-neuron net that inhibitory input lowers it.
-3. `results/phase5/protocol.md` (commit before scoring):
-   - Stimulation: Shiu Poisson input at 150 Hz for 1 s, whole v783 brain, for every row: optogenetic, taste, and the Fig. 2 screen alike. (Shiu used 50 Hz for his own Fig. 2 confusion matrix; we keep 150 Hz everywhere to keep one rule.) Two-input rows put the second set on `exc2` at 150 Hz. Shiu 2024 sucrose rows: sugar at 50 Hz = 50 mM, 200 Hz = 1 M; Ir94e or bitter at 150 Hz.
-   - Control = the same run without the stimulus. For interaction rows (X + sugar vs sugar), control = sugar alone.
-   - Background drive on every neuron of the row's readout type, in both stimulus and control runs, identical trains (same seeds).
-   - Readout = mean rate over the readout type's neurons per trial. Δ = stimulus − control, paired t-test over 30 seed-matched trials. +1 if Δ ≥ 2 Hz and p < 0.01; −1 if Δ ≤ −2 Hz and p < 0.01; else 0 (also 0 when every trial difference is exactly 0).
-   - Score = balanced accuracy (mean recall over classes present) + confusion matrix + per-paper numbers; usable == yes rows only.
-   - Test set: scored once per model, after fitting is finished and committed. At most two fitted models on test, both named in the protocol first. Compare with a bootstrap over split groups plus a sign test on rows where the two models disagree. With 68 test rows (only 4 of them −1), power is limited, and a difference within noise is reported as no improvement.
-4. `src/score.py` (readout rule, balanced accuracy, test lock: `--test` needs `benchmark/split.csv`, logs to `results/phase5/score_log.csv`, refuses a second test call per model id) and `scripts/phase5_score_test.py` (synthetic cases: +2.5 Hz with small p → +1; +1.1 Hz → 0; −3 Hz → −1; all-zero → 0; a hand-worked balanced accuracy; test lock).
-5. `src/weights.py` on top of `EdgeTable` (`src/sensitivity.py`). Five parameters with bounds from Phase 3:
-   - global scale ∈ [0.75, 1.2]
-   - GABA scale ∈ [0.25, 4]
-   - glutamate scale ∈ [0.25, 4]
-   - count exponent a ∈ [0.5, 1.25], normalized so total |weight| equals Shiu's
-   - weak-connection (≤ 2 synapses) scale ∈ [0, 2]
-
-   Prior penalty λ·Σ(log scale)² + λ·(a − 1)², with λ fixed in the protocol.
-6. `src/predict.py`: rows → unique conditions; whole brain or cached subcircuits (`src/circuits.py`, precompute kept-edge indices); 4 worker processes. Use subcircuits for fitting only if they give the same sign as the whole brain on every train row at Shiu's weights.
-7. `src/fit.py`: CMA-ES (`cma`, pin it in requirements.txt), train rows only, 10 seed-matched trials. The loss is class-balanced: +1 rows relu(2 − Δ), −1 rows relu(Δ + 2), 0 rows relu(|Δ| − 2), plus the prior and a large penalty if any condition has more than 5,000 active neurons. Save the CMA state every generation in `results/phase5/fit_state/`. Time one objective evaluation first, then set the budget.
-8. Runs: Shiu baseline on train (whole brain, 30 trials) → `results/phase5/baseline_train.csv`; fit; fitted on train; then test once each → `results/phase5/test_scores.csv`; `results/phase5/README.md` reports whatever the result is.
+- Background drive: 109.8 Hz × 2 mV on every readout neuron gives an isolated neuron 10 Hz (`results/phase5/background_calibration.json`). All Phase 5 inputs are pre-generated per neuron from the trial seed (`Drive` in `src/sim_fast.py`); the default path still gives Phase 2's rates bit for bit (`scripts/phase5_sim_check.py`).
+- Timing on 4 cores: whole-brain train evaluation at 10 trials ~520 s; on 4-hop subcircuits ~35 s. 132 of 133 train rows match the whole brain at L4, the last at L5 (`fit_circuits.csv`).
+- Five train runs have 8,400–9,400 active neurons on the whole brain at Shiu's weights (E-PG → PFNd, E-PG → GB-Eo, gallinule, peahen, peacock), hence amendment 1. On subcircuits every run stays under 5,000.
+- Shiu's model calls 29 rows −1 for 10 real −1 rows; 7 false −1s are Fig. 2 screen rows, where behavior can't show inhibition (open question for Lucas: score −1 as a match for 0 on behavior-only rows? only by amendment, before any test score).
+- 10.2 M of the 15.1 M connections have ≤ 2 synapses.
 
 ## Phase 1 notes
 
@@ -102,3 +86,6 @@ The plan was approved by Lucas on 2026-11-26 (session 2). The decisions below ar
 ## Waiting on Lucas
 
 - **Delete the old `ranked-life-gamification-akdmfg` branch** (GitHub → Branches → trash icon). PR #1 is already closed. Backup was sent to him.
+- Merge PR #3 (session 3, Phase 5) so new sessions start from it. (PR #2 is merged.)
+- Run the Phase 6 literature search in a separate session with the search brief, then bring the results back.
+- Decide how behavior-only rows (the Fig. 2 screen) score a −1 prediction (see Phase 5 notes).

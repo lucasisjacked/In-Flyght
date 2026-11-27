@@ -14,3 +14,13 @@
 [fit] generation 5: 233 s; losses 1.677-2.251; best so far 1.6770 at global 0.752, gaba 0.877, glutamate 0.866, count_exp 0.904, weak 1.040
 [fit] generation 6: 206 s; losses 1.559-1003.924; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
 [fit] generation 7: 195 s; losses 1.616-3.298; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
+[fit] generation 8: 172 s; losses 1.624-1.965; best so far 1.5592 at global 0.800, gaba 1.313, glutamate 0.612, count_exp 0.815, weak 0.938
+[fit] generation 9: 168 s; losses 1.540-2.033; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 10: 172 s; losses 1.610-2.189; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 11: 185 s; losses 1.651-2.279; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 12: 211 s; losses 1.611-2.360; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 13: 184 s; losses 1.630-2.081; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 14: 165 s; losses 1.656-1.881; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 15: 171 s; losses 1.766-2.133; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 16: 177 s; losses 1.637-2.211; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130
+[fit] generation 17: 149 s; losses 1.586-2.058; best so far 1.5398 at global 0.771, gaba 1.045, glutamate 1.009, count_exp 0.834, weak 1.130

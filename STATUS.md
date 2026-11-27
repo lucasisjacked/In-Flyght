@@ -2,7 +2,21 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-26 (end of session 2)
+Last updated: 2026-11-26 (end of session 3)
+
+## Session 3 (2026-11-26): literature search for benchmark round 2 and Part 2 parameters
+
+Lucas asked for every usable source for more benchmark rows (search brief: activate a named neuron type, record another named brain neuron type, sign +1/0/−1) and for model-parameter measurements (synaptic strength, membrane properties, transmitter/receptor identity, gap junctions, opto drive, large activity datasets), plus a list of PDFs he must download.
+
+- **348 candidate papers** in `benchmark/candidates_round2.tsv` (A 95, B 185, C 68 by priority; 252 benchmark-only, 64 parameters-only, 32 both). DOIs checked: first author and year match OpenAlex for all 348.
+- **0 rows extracted.** Nothing has been read figure-by-figure yet.
+- Access: 170 I can get myself with figures (115 publisher PDFs + 55 PMC PDFs via NIH's AWS bucket `pmc-oa-opendata`); 132 text-only on PMC; 35 not reachable from here but free for Lucas; 11 paywalled. Download list for Lucas: `benchmark/download_list_round2.md`.
+- Workspace reach found this session: eLife CDN PDFs (including reviewed preprints, `-v1.pdf`), PLOS, Frontiers, EMBO, open-access nature.com PDFs, Europe PMC REST, NCBI E-utilities, OpenAlex, `pmc-oa-opendata.s3.amazonaws.com`. Blocked: Cell Press, J Neurosci, J Neurophysiol, PNAS, Science/Sci Adv, OUP (Genetics), Wiley, bioRxiv PDFs (HTTP 429), and the PMC website (reCAPTCHA; not bypassed).
+- The "Dhanasiri et al. 2023" paper in the search brief doesn't exist; its DOI 10.7554/eLife.84856 is Deere et al. 2023 (fixed in `benchmark/candidates.md`).
+
+**Decision needed from Lucas before any new row is used:** the split was frozen this morning. Options: (a) keep `benchmark/split.csv` as is and make all round-2 rows a second held-out test set (papers never seen in fitting); (b) re-freeze one combined split before any fitting (allowed, since nothing has been scored yet), replacing the current file. Don't fit or score anything on round-2 rows until he picks.
+
+Next for round 2: read the SELF/SELF_PMC_PDF papers (A first), extract rows into `benchmark/sources/<paper>_rows.csv` with figure panels, map cell types to v783, then the PDFs Lucas attaches.
 
 ## Where things stand
 
@@ -90,5 +104,8 @@ The plan was approved by Lucas on 2026-11-26 (session 2). The decisions below ar
 - MN9 = FlyWire `CB0701`; aBN1 = `SAD093`; aBN2 = CB1740, CB3129, CB1779 (one neuron each).
 
 ## Waiting on Lucas
+
+- **Pick split option (a) or (b) for round-2 rows** (see Session 3 above).
+- **Download the round-2 PDFs** in `benchmark/download_list_round2.md` (Group 1 and 3A first).
 
 - **Delete the old `ranked-life-gamification-akdmfg` branch** (GitHub → Branches → trash icon). PR #1 is already closed. Backup was sent to him.

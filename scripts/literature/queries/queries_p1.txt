@@ -1,0 +1,62 @@
+Drosophila CsChrimson calcium imaging brain neurons
+Drosophila optogenetic activation GCaMP functional connectivity
+Drosophila functional connectivity connectome optogenetics
+Drosophila P2X2 ATP calcium imaging neurons
+Drosophila P2X2 functional connectivity
+Drosophila Chrimson whole-cell patch clamp brain
+Drosophila connectome predicts neural activity
+Drosophila FlyWire calcium imaging
+Drosophila hemibrain connectome functional imaging
+Drosophila TrpA1 activation calcium imaging neurons brain
+Drosophila mushroom body output neurons dopamine neurons optogenetic imaging
+Drosophila dopaminergic neurons activation mushroom body output neuron response
+Drosophila Kenyon cells APL neuron inhibition imaging
+Drosophila mushroom body output neuron whole-cell recording
+Drosophila lateral horn neurons whole-cell recording odor
+Drosophila lateral horn output neurons functional
+Drosophila antennal lobe projection neurons local neurons inhibition recording
+Drosophila olfactory receptor neurons projection neurons synaptic transmission
+Drosophila antennal lobe electrical coupling
+Drosophila GABAergic projection neurons lateral horn inhibition
+Drosophila gustatory receptor neurons second-order neurons calcium imaging
+Drosophila subesophageal zone interneurons taste calcium imaging
+Drosophila taste projection neurons
+Drosophila bitter sweet taste interneurons feeding
+Drosophila feeding motor program interneurons proboscis
+Drosophila grooming circuit mechanosensory neurons imaging
+Drosophila Johnston's organ neurons AMMC neurons recording
+Drosophila auditory courtship song neurons calcium imaging
+Drosophila wind sensing antennal neurons central brain
+Drosophila descending neurons calcium imaging optogenetic activation
+Drosophila giant fiber looming LPLC2 LC4 recording
+Drosophila descending neurons steering walking recording
+Drosophila central complex optogenetic activation imaging
+Drosophila head direction compass neurons optogenetic
+Drosophila fan-shaped body neurons activation imaging sleep
+Drosophila ellipsoid body ring neurons calcium imaging
+Drosophila PFL3 PFN steering central complex
+Drosophila clock neurons calcium imaging activation
+Drosophila circadian neurons functional connectivity
+Drosophila DN1 clock neurons output circuit
+Drosophila lobula columnar neurons optogenetic activation
+Drosophila visual projection neurons central brain calcium imaging
+Drosophila lobula plate tangential cells optogenetic inhibition
+Drosophila P1 neurons calcium imaging pheromone
+Drosophila courtship ppk23 neurons P1 excitation inhibition
+Drosophila pC1 neurons female receptivity imaging
+Drosophila cVA pheromone lateral horn neurons
+Drosophila thermosensory projection neurons calcium imaging
+Drosophila hygrosensory neurons calcium imaging brain
+Drosophila CO2 avoidance neurons brain imaging
+Drosophila serotonergic neuron antennal lobe CSD
+Drosophila octopamine neurons activation calcium imaging
+Drosophila insulin-producing cells activity neurons upstream
+Drosophila neuropeptide neurons activation downstream calcium imaging
+Drosophila oviposition neurons circuit imaging
+Drosophila aggression neurons circuit activation imaging
+Drosophila thirst neurons water taste circuit
+Drosophila hunger neurons feeding circuit imaging
+Drosophila nociception adult brain neurons imaging
+Drosophila optogenetic activation inhibition downstream neurons whole-cell
+Drosophila effectome
+Drosophila connectome validation neurons imaging

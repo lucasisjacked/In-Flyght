@@ -1,0 +1,4 @@
+fc_title	TITLE_ABS:"functional connectivity" AND TITLE_ABS:Drosophila AND (PUB_YEAR:[2010 TO 2026])
+conn_pred_title	TITLE_ABS:Drosophila AND (TITLE_ABS:connectome OR TITLE_ABS:FlyWire OR TITLE_ABS:hemibrain) AND (TITLE_ABS:"calcium imaging" OR TITLE_ABS:optogenetic OR TITLE_ABS:"whole-cell" OR TITLE_ABS:physiology OR TITLE_ABS:functional) AND (PUB_YEAR:[2020 TO 2026])
+flywire_opto_ft	(FlyWire OR FAFB OR "FlyWire Codex") AND (CsChrimson OR Chrimson OR P2X2 OR ReaChR) AND (GCaMP OR "whole-cell" OR electrophysiology) AND Drosophila AND (PUB_YEAR:[2023 TO 2026])
+hemibrain_opto_ft	(hemibrain OR neuPrint) AND (CsChrimson OR Chrimson OR P2X2 OR ReaChR) AND (GCaMP OR "whole-cell") AND Drosophila AND (PUB_YEAR:[2020 TO 2026])

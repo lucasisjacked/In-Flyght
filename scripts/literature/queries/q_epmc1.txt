@@ -1,0 +1,5 @@
+conn_era_opto	(FlyWire OR hemibrain) AND (CsChrimson OR Chrimson OR ReaChR OR P2X2 OR TrpA1) AND (GCaMP OR "whole-cell") AND Drosophila AND (PUB_YEAR:[2019 TO 2026])
+fc_opto	"functional connectivity" AND (CsChrimson OR Chrimson OR ReaChR OR P2X2) AND GCaMP AND Drosophila
+p2x2_gcamp	P2X2 AND ATP AND GCaMP AND Drosophila AND brain
+chrimson_wholecell	(CsChrimson OR Chrimson OR ReaChR) AND "whole-cell" AND Drosophila AND brain AND adult
+connectome_predict	(connectome OR FlyWire OR hemibrain) AND Drosophila AND ("functional connectivity" OR "predicted" ) AND (GCaMP OR "whole-cell") AND (TITLE:connectome OR TITLE:connectivity OR TITLE:circuit) AND (PUB_YEAR:[2018 TO 2026])

@@ -9,6 +9,9 @@ Last updated: 2026-11-27 (session 4: fit5_low fit resumed; Lucas decided to test
 - Lucas decided not to test any model yet: not `shiu`, not `fit5` (global bound 0.75), not `fit5_low` (bound 0.6), not the Phase 7 model. He will train all of them first and test them all at the same time. **Run no `--test` call until he says so.**
 - This branch (`blissful-meitner-wywof6`) merges PR #3 (Phase 5) with main (PR #4, round 2 search).
 - `fit5_low` resumed from its saved CMA state (generation 3 of 25).
+- **Phase 7 plan written** at Lucas's request ("as close to the ceiling as possible"): `results/phase7/plan.md`. In short: measure what's out of reach first; knobs in tiers, each kept only if leave-one-paper-out cross-validation says it helps (transmitter scales with signed knobs for dopamine, serotonin and octopamine, which Shiu's model makes excitatory; transmitter-confidence discount; receptor identity if Phase 6 finds expression data; pooled pathway scales; stimulus strength per method; adaptation); a smooth loss that equals 1 − balanced accuracy in the limit, class- and paper-balanced; a surrogate rate model to fit many knobs, gated against the spiking model; top candidates rescored on the whole brain before picking; optional ensemble. Numbers marked *(proposed)* there get fixed in `results/phase7/protocol.md` before any Phase 7 score.
+- the search brief updated for Phase 7: asks for effect sizes and stimulation details, puts −1 rows first, and fixes the nonexistent "Dhanasiri et al. 2023" (it's Deere et al. 2023).
+- Lucas's question this session: `fit5` was right on more train rows than Shiu's weights (97 vs 96 of 133) but scored lower, because balanced accuracy weights each −1 row about 9× a 0 row and `fit5` lost 3 of them.
 
 ## Benchmark round 2 literature search (2026-11-26, a separate session also called session 3, PR #4)
 
@@ -33,15 +36,15 @@ Next for round 2: read the SELF/SELF_PMC_PDF papers (A first), extract rows into
 - **Phase 4 (benchmark): done.** 229 rows, 200 usable (+1: 47, 0: 139, −1: 14). Spot check done (`benchmark/spot_check.md`). **Split frozen 2026-11-26** (`benchmark/split.csv`, seed 2): 133 train (29 / 94 / 10 for +1 / 0 / −1), 67 test (18 / 45 / 4). (Earlier notes said 132 / 68; that was a typo. The per-class counts and the file were always 133 / 67.)
 - **Phase 5 (five global weight corrections): train side done, not tested.** Protocol committed before any score (`results/phase5/protocol.md`, e0566ac), with amendments 1–3. Shiu's weights on train: balanced accuracy **0.829** (+1 24/29, 0 62/94, −1 10/10). `fit5` (CMA-ES, 40 generations, train rows, 4-hop subcircuits): fit loss 1.84 → 1.40, but balanced accuracy on train **0.727** (+1 22/29, 0 68/94, −1 7/10). Fitted: global 0.751 (at its lower bound), GABA 1.13, glutamate 0.91, count exponent 0.80, weak 0.93. The loss rewards smaller misses; the score counts classes, and turning the network down flipped 3 of 10 inhibition rows to 0. `fit5_low` (global down to 0.6, warm start from fit5, amendment 2) was still fitting at the end of session 3 (`scripts/phase5_run_chain_low.sh` fits it, then scores it on train). **The shiu test call was stopped by hand before it produced a score** (score_log status `crashed_before_score`). Lucas chose to keep the 67 test rows unseen for the next model. No test score exists for any model.
 - **Phase 6 (more benchmark data): not started.** Lucas runs the search in a separate session from the search brief.
-- **Phase 7 (model v2, many knobs, cross-validated on train, tested once): not started.**
+- **Phase 7 (model v2): planned, not started.** Plan: `results/phase7/plan.md` (session 4). Ends with one test of every model at once.
 - **Phase 8 (write-up, walkthrough, Colab): not started.** Lucas writes the write-up himself.
 
-Full plan for Phases 6–8: the plan doc (artifact "Fly Brain Synaptic Strength Project: Full Plan and Instructions", updated 2026-11-27) and the README phase table. Draft PR: lucasisjacked/FlightCheck#3.
+Full plan for Phases 6–8: the plan doc (artifact "Fly Brain Synaptic Strength Project: Full Plan and Instructions"), the README phase table, and for Phase 7 in detail `results/phase7/plan.md`. Draft PR: lucasisjacked/FlightCheck#5 (includes all of #3).
 
 ### Test set: rules still in force
 
-- The 67 test rows have never been scored. Keep it that way until a final Phase 7 model is fixed by cross-validation and named in a committed protocol.
-- `src/score.py --test` allows one call per model id (`shiu`, `fit5`, `fit5_low`); a call that never produced a score can be retried. Phase 7 models need their ids added to `TEST_MODELS` through a protocol amendment.
+- The 67 test rows have never been scored. Keep it that way until a final Phase 7 model is fixed by cross-validation and named in a committed protocol. Then test every model at once (Lucas, 2026-11-27): `shiu`, `fit5`, `fit5_low`, `phase7`. Primary comparison `phase7` vs `shiu`; the others secondary, Holm-corrected (`results/phase7/plan.md`, section 7).
+- `src/score.py --test` allows one call per model id (`shiu`, `fit5`, `fit5_low`); a call that never produced a score can be retried. Phase 7 models need their ids added to `TEST_MODELS` through a protocol amendment. Phase 5's protocol allows at most two fitted models on test; testing three needs that amendment to say why.
 - New Phase 6 rows get their own frozen split before any model touches them.
 
 ### If fit5_low is unfinished in a new session
@@ -105,10 +108,10 @@ All simulation outputs are committed (`results/spikes/` for Brian2, `results/pha
 
 ## Waiting on Lucas
 
-- **Pick split option (a) or (b) for round-2 rows** (see Session 3 above).
+- **Pick split option (a) or (b) for round-2 rows** (see Session 3 above). Probably settled already: (b) is no longer possible, because `shiu` and `fit5` have train scores now, and the later Phase 5 notes give Phase 6 rows their own frozen train/test split. Lucas wants to train Phase 7 on the new papers, so all-test (a) doesn't fit either. Confirm with Lucas: own split for Phase 6 rows.
 - **Download the round-2 PDFs** in `benchmark/download_list_round2.md` (Group 1 and 3A first).
 
 - **Delete the old `ranked-life-gamification-akdmfg` branch** (GitHub → Branches → trash icon). PR #1 is already closed. Backup was sent to him.
-- Merge PR #3 (session 3, Phase 5) so new sessions start from it. (PR #2 is merged.)
 - Run the Phase 6 literature search in a separate session with the search brief, then bring the results back.
-- Decide how behavior-only rows (the Fig. 2 screen) score a −1 prediction (see Phase 5 notes).
+- Decide how behavior-only rows (the Fig. 2 screen) score a −1 prediction (see Phase 5 notes). Must be settled before any test score, since it changes every model's score.
+- Merge PR #5 (this branch) so new sessions start from it; it contains all of #3's commits, so #3 can be closed. (PR #2 and #4 are merged.)

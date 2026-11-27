@@ -94,3 +94,4 @@ figures written
 [fit] fit5_low generation 19: 164 s; losses 1.361-1.425; best so far 1.3543 at global 0.628, gaba 0.963, glutamate 0.974, count_exp 0.847, weak 0.978
 [fit] fit5_low generation 20: 162 s; losses 1.351-1.402; best so far 1.3508 at global 0.633, gaba 0.998, glutamate 0.880, count_exp 0.849, weak 0.958
 [fit] fit5_low generation 21: 162 s; losses 1.356-1.396; best so far 1.3508 at global 0.633, gaba 0.998, glutamate 0.880, count_exp 0.849, weak 0.958
+[fit] fit5_low generation 22: 158 s; losses 1.364-1.422; best so far 1.3508 at global 0.633, gaba 0.998, glutamate 0.880, count_exp 0.849, weak 0.958

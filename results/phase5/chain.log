@@ -42,3 +42,4 @@
 [fit] generation 33: 175 s; losses 1.410-1.434; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
 [fit] generation 34: 170 s; losses 1.405-1.436; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
 [fit] generation 35: 163 s; losses 1.407-1.429; best so far 1.4011 at global 0.750, gaba 1.095, glutamate 0.899, count_exp 0.803, weak 0.907
+[chain-low 01:01:08] waiting for process 1821 (fit5 chain)

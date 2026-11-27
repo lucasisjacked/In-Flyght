@@ -99,6 +99,12 @@ The second fitted-model slot is unused. It can only be filled by a dated amendme
 
 **Why:** in the `fit5` fit, the best train loss sits at the global scale's lower bound, 0.75 (`fit_log.csv`: from generation 29 on, the best point has global 0.750–0.757). Lucas asked to see whether a lower bound fits better. Phase 3 found MN9 silent at 0.5× global weight, so 0.6 stays above that.
 
+### Amendment 3 (2026-11-27, after the fit5 fit finished, before any test score)
+
+**Change:** the timing rule in amendment 2. `shiu` and `fit5` may be scored on test once `fit_result.json` is committed and `fit5` has been scored on train. They no longer wait for `fit5_low`. `fit5_low` is scored on test once `fit_result_low.json` is committed.
+
+**Why this keeps `fit5_low` separate from the test set:** its whole setup was fixed and committed in amendment 2 (commit 008dab8: bounds, start point, σ₀, budget, seeds, circuits, loss) before any test score existed, and its fit reads train rows only. No setting of `fit5_low` may change after this point. If one had to change, `fit5_low` would no longer count as a named model. Lucas approved this order on 2026-11-27.
+
 ## 9. Order of runs
 
 1. Shiu baseline on train, whole brain, 30 trials → `results/phase5/baseline_train.csv`.

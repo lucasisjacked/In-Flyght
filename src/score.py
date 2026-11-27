@@ -33,7 +33,9 @@ LOG = P5 / "score_log.csv"
 SPLIT = ROOT / "benchmark" / "split.csv"
 FIT_RESULT = P5 / "fit_result.json"
 FIT_RESULT_LOW = P5 / "fit_result_low.json"
-FIT_RESULTS = (FIT_RESULT, FIT_RESULT_LOW)      # amendment 2: no test call until both fits are committed
+FIT_RESULTS = (FIT_RESULT, FIT_RESULT_LOW)
+# amendment 3: shiu and fit5 need fit_result.json committed; fit5_low needs fit_result_low.json
+NEEDS_COMMITTED = {"shiu": (FIT_RESULT,), "fit5": (FIT_RESULT,), "fit5_low": (FIT_RESULT_LOW,)}
 TEST_MODELS = ("shiu", "fit5", "fit5_low")      # protocol section 7 + amendment 2; nothing else may be scored on test
 MIN_DELTA_HZ = 2.0
 ALPHA = 0.01
@@ -142,7 +144,7 @@ def check_test_allowed(model: str, log_path: Path = None, split_path: Path = Non
     """Raises SystemExit if a test call for this model is not allowed."""
     log_path = log_path or LOG
     split_path = split_path or SPLIT
-    fit_results = fit_results or FIT_RESULTS
+    fit_results = fit_results or NEEDS_COMMITTED.get(model, FIT_RESULTS)
     if not split_path.exists():
         raise SystemExit(f"test refused: {split_path} is missing (the split must be frozen)")
     if model not in TEST_MODELS:

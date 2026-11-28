@@ -1,0 +1,12 @@
+paper_key,doi,decision,n_rows,reason
+Liu_and_Wilson_2013_PNAS,10.1073/pnas.1220560110,rows,10,P2X2 activation of Glu-LNs / GABA-LNs with whole-cell readout of PNs and LNs; paired recordings
+Yaksi_and_Wilson_2010_Neuron,10.1016/j.neuron.2010.08.041,rows,6,"ChR2 and paired recordings, krasavietz LNs and PNs; electrical eLN->PN synapses"
+Olsen_and_Wilson_2008_Nature,10.1038/nature06864,part2 only,0,stimuli are odors to whole antennae (many ORN classes) or GABA iontophoresis; no single named stimulated type. Sign depends on ORN state (presynaptic inhibition)
+Huang_2010_Neuron,10.1016/j.neuron.2010.08.025,rows,11,"paired recordings krasavietz eLNs, PNs, iLNs; ORN nerve stimulation"
+Kazama_and_Wilson_2008_Neuron,10.1016/j.neuron.2008.02.030,rows,4,minimal antennal nerve stimulation -> identified PNs; mostly Part 2 (unitary synaptic strength)
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819,10.1016/j.neuron.2007.03.010,rows,5,"single ORN type stimulated (genetic rescue / selective odor), lateral excitation recorded in identified PNs"
+Wilson_and_Laurent_2005_J_Neurosci,10.1523/JNEUROSCI.2070-05.2005,part2 only,0,GABA iontophoresis and receptor antagonists only (pharmacology); no named-neuron activation
+Bhandawat_2007_Nat_Neurosci,10.1038/nn1976,part2 only,0,"odor panel recorded in ORNs and PNs of the same glomeruli; stimulus is odor (many ORN classes), not activation of one named type"
+Shang_2007_Cell,10.1016/j.cell.2006.12.034,part2 only,0,"lateral excitation measured with odors in flies lacking receptors in some ORNs, synapto-pHluorin imaging of populations; no single named stimulated type with a single named readout type"
+Suzuki_2020_Curr_Biol,10.1016/j.cub.2020.01.018,rows,2,Chrimson in R70A09 LNs -> DA1 PN whole-cell; CSDn stimulation
+Nagel_and_Wilson_2016_J_Neurosci,10.1523/JNEUROSCI.3887-15.2016,rows,2,antennal nerve stimulation -> LNs; ChR2 LNs -> ChR- LNs

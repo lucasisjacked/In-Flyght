@@ -136,6 +136,11 @@ def main():
     ok = ok.drop(review.index) if len(ok) else ok
     review.drop(columns=["batch"], errors="ignore").to_csv(ROOT / "benchmark" / "round2_rows_review.csv", index=False)
     pok, pbad = verify_rows(params, PARAM_REQUIRED)
+    retyped = {l.strip() for l in open(R2 / "retyped_text_ids.txt") if l.strip() and not l.startswith("#")}
+    for df in (ok, review, pok):
+        if len(df):
+            df["text_source"] = ["re-typed during extraction (quote check not independent)" if i in retyped
+                                 else "saved from tool output" for i in df.drive_file_id]
     out = ROOT / "benchmark"
     ok.drop(columns=["batch"], errors="ignore").to_csv(out / "round2_rows.csv", index=False)
     bad.to_csv(out / "round2_rows_failed.csv", index=False)

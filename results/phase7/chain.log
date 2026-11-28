@@ -5,3 +5,6 @@
 [fit7] v1_fold_franconville2018 generation 5 (stage 1): 267 s; losses 0.1819-0.3490
 [fit7] v1_fold_franconville2018 generation 6 (stage 1): 267 s; losses 0.1587-0.2733
 [fit7] v1_fold_franconville2018 generation 7 (stage 1): 270 s; losses 0.1401-10.1847
+[fit7] v1_fold_franconville2018 generation 8 (stage 1): 263 s; losses 0.1533-10.1880
+[fit7] v1_fold_franconville2018 generation 9 (stage 1): 265 s; losses 0.1454-0.2796
+[fit7] v1_fold_franconville2018 generation 10 (stage 1): 258 s; losses 0.1377-10.2728

@@ -7,3 +7,4 @@ pandas==3.0.5
 pyarrow==26.0.1
 matplotlib==3.11.2
 numba==0.68.1
+cma==4.6.0

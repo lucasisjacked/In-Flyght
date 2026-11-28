@@ -1,0 +1,118 @@
+{
+ "w_bg_mv": 2.0,
+ "target_hz": 10.0,
+ "background_rate_hz": 109.8,
+ "isolated_rate_hz": 10.0,
+ "isolated_rate_se_hz": 0.183,
+ "isolated_rate_fresh_seeds_hz": 10.31,
+ "n_trials": 200,
+ "bisection": [
+  [
+   510.0,
+   90.475
+  ],
+  [
+   265.0,
+   43.955
+  ],
+  [
+   142.5,
+   17.08
+  ],
+  [
+   81.25,
+   4.78
+  ],
+  [
+   111.875,
+   10.415
+  ],
+  [
+   96.562,
+   7.465
+  ],
+  [
+   104.219,
+   8.955
+  ],
+  [
+   108.047,
+   9.67
+  ],
+  [
+   109.961,
+   10.04
+  ],
+  [
+   109.004,
+   9.865
+  ],
+  [
+   109.482,
+   9.945
+  ],
+  [
+   109.722,
+   9.985
+  ],
+  [
+   109.841,
+   10.005
+  ],
+  [
+   109.781,
+   9.99
+  ],
+  [
+   109.811,
+   10.005
+  ]
+ ],
+ "input_output_curve": {
+  "0": 0.0,
+  "50": 1.01,
+  "100": 8.14,
+  "82.35": 4.94,
+  "109.8": 10.0,
+  "137.25": 15.96,
+  "400": 70.94
+ },
+ "toy": [
+  {
+   "synapses_A_to_B": -20,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 2.2,
+   "delta_hz": -8.93
+  },
+  {
+   "synapses_A_to_B": -5,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 7.57,
+   "delta_hz": -3.57
+  },
+  {
+   "synapses_A_to_B": -1,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 10.4,
+   "delta_hz": -0.73
+  },
+  {
+   "synapses_A_to_B": 1,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 11.87,
+   "delta_hz": 0.73
+  },
+  {
+   "synapses_A_to_B": 5,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 14.9,
+   "delta_hz": 3.77
+  },
+  {
+   "synapses_A_to_B": 20,
+   "B_rate_control_hz": 11.13,
+   "B_rate_stim_hz": 27.0,
+   "delta_hz": 15.87
+  }
+ ]
+}

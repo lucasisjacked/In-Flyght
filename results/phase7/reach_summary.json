@@ -1,0 +1,42 @@
+{
+ "rows": 200,
+ "hops_counts": {
+  "1": 78,
+  "2": 111,
+  "3": 11
+ },
+ "by_side": {
+  "test": {
+   "rows": 67,
+   "hops_counts": {
+    "1": 31,
+    "2": 34,
+    "3": 2
+   },
+   "behavior_only": 34,
+   "state": 12,
+   "natural_stim": 9,
+   "interaction": 0,
+   "long_path": 2,
+   "flagged_any": 46,
+   "no_direct_connection": 36
+  },
+  "train": {
+   "rows": 133,
+   "hops_counts": {
+    "1": 47,
+    "2": 77,
+    "3": 9
+   },
+   "behavior_only": 76,
+   "state": 23,
+   "natural_stim": 18,
+   "interaction": 6,
+   "long_path": 9,
+   "flagged_any": 99,
+   "no_direct_connection": 86
+  }
+ },
+ "duplicate_pairs": 2,
+ "duplicate_pairs_disagreeing": 1
+}

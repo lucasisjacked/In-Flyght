@@ -1,0 +1,65 @@
+# Phase 7 protocol (version 1)
+
+Written and committed 2026-11-28, **before any Phase 7 model was fitted or scored on any benchmark row.** It fills in the numbers marked *(proposed)* in `results/phase7/plan.md` and says what this first version does and does not contain. Nothing here uses the 67 test rows.
+
+## What had been run before this file was committed
+
+- `src/reach.py` → `results/phase7/reach.csv`: wiring-only measures (hops, path counts, direct synapses) and flags taken from each row's method and notes. It reads outcome labels only to count how often rows that test the same cell-type pair agree. No simulation and no model output.
+- `scripts/phase7_surrogate_gate.py` → `results/phase7/surrogate_gate.*`: a rate-model surrogate compared with the spiking model's own classes (`results/phase5/baseline_train.csv`, already committed in Phase 5) on the 133 train rows. Outcomes were not used. **The gate failed: 116 of 133 rows agree (87.2%, gate 90%).** The plan says the surrogate and tier 3 are then dropped. I did not adjust the surrogate to pass.
+- Timing runs and synthetic checks (`scripts/phase7_checks.py`, `scripts/phase7_loss_test.py`). `phase7_checks.py` simulates 12 train rows at Shiu's weights for 3 trials to confirm `Predictor7` gives exactly Phase 5's per-trial differences; those differences were compared with Phase 5's, not with outcomes.
+- Phase 5's train scores (`shiu` 0.829, `fit5` 0.727, `fit5_low` 0.705) were known before this file was written.
+
+## 1. What this version contains
+
+Knobs (`src/weights7.py`, `src/predict7.py`). Every knob equals Shiu's value at its default, and at all defaults the weights are bit-for-bit Shiu's (`scripts/phase7_checks.py`).
+
+| Tier | Knob | Meaning | Bounds | Scale |
+|---|---|---|---|---|
+| 1 | `global` | all weights × s | 0.6 – 1.25 | log |
+| 1 | `ach`, `gaba`, `glu` | connections from acetylcholine, GABA, glutamate neurons × s | 0.5 – 2, 0.25 – 4, 0.25 – 4 | log |
+| 1 | `da`, `ser`, `oct` | connections from dopamine, serotonin, octopamine neurons × s (signed: Shiu's model makes nearly all of them excitatory, and the data may flip that) | −1 – 2 | linear |
+| 1 | `count_exp` | w ∝ n^a, total \|weight\| unchanged | 0.5 – 1.25 | linear |
+| 1 | `weak` | connections of ≤ 2 synapses × s | 0 – 2 | linear |
+| 2 | `conf_gamma` | weight × (transmitter confidence)^γ, total \|weight\| unchanged | 0 – 2 | linear |
+| 2 | `sign_update` | connections whose Shiu sign disagrees with the presynaptic neuron's current `top_nt` (acetylcholine +, GABA/glutamate −) × (1 − 2m) | 0 – 1 | linear |
+| 4 | `f_opto_imaging`, `f_opto_behavior`, `f_taste` | factor on the 150 Hz input rate for rows of that method class (two-input rows: second set only) | 0.25 – 2 | log |
+
+14 knobs. Method classes come from each row's `method` text: taste stimulation → taste; behavior readout without imaging → opto_behavior; everything else → opto_imaging.
+
+**Not in this version:** tier 3 (region/class/type scales; dropped by the failed surrogate gate), spike-frequency adaptation, membrane parameters, whole-brain spontaneous background, readout mapping, gap junctions, receptor identity (no expression data yet), and the Phase 6 rows (no new papers have been extracted). Adaptation and readout mapping are written as plan items but were not built. No tier-by-tier ablation is run: all 14 knobs are fitted together.
+
+## 2. Simulation and scoring rules
+
+Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Shiu's Poisson input at 150 Hz on the stimulated neurons (50 Hz = 50 mM and 200 Hz = 1 M for the Shiu 2024 sucrose rows), background drive on the readout neurons (109.8 Hz × 2 mV), readout = mean rate of the readout type, Δ = stimulus − control, paired t-test, +1 if Δ ≥ 2 Hz and p < 0.01, −1 if Δ ≤ −2 Hz and p < 0.01, else 0; score = balanced accuracy. Scoring always uses the whole brain and the 30 scoring trials (seeds 5,000,000 …). The open question about counting −1 predictions on behavior-only rows is **not** settled here; the score below uses the Phase 5 rule.
+
+## 3. Fit
+
+- CMA-ES (`cma` 4.6.0), train rows only, coordinates mapped to [0, 1] within the bounds (log scale where listed). Start at Shiu's values, σ₀ = 0.15, population 10, seed 1, **20 generations** (200 evaluations), Shiu's own point evaluated in generation 1.
+- **5 fit trials** per evaluation (seeds 6,000,000 – 6,000,004, never the scoring seeds), on each row's fitting circuit (`results/phase5/fit_circuits.csv`: 4-hop or 5-hop subcircuits that match the whole brain at Shiu's weights). Measured cost: about 15 s per evaluation on 4 cores.
+- Loss = smooth loss + prior + runaway penalty.
+  - **Smooth loss** (`src/loss7.py`): per row, 1 − P(true class), with P from logistic gates on the 2 Hz size rule and the p < 0.01 evidence rule; as the temperatures go to 0 the loss equals 1 − balanced accuracy (checked in `scripts/phase7_loss_test.py`). Temperatures (T_hz, T_t): **(0.75, 0.5)** for generations 1–10 and **(0.35, 0.25)** for generations 11–20.
+  - **Weights:** class-balanced like the score; a paper holds at most **0.5** of a class's total weight (`cap`). Papers are the `group` column (franconville2018, shiu2022, shiu2024, where shiu2024 includes the Fig. 2 screen).
+  - **Prior:** λ = **0.01** × the sum of squared distances from Shiu's values (log distance for the four scales and the three stimulus factors, plain distance for the rest). In this loss's units, flipping the dopamine sign (da: 1 → −1) costs 0.04, doubling GABA costs 0.005.
+  - **Runaway:** + **10** if any run passes its limit, max(5,000, 1.5 × its active-neuron count at Shiu's weights), the limits file from Phase 5 (`results/phase5/fit_runaway_limits.csv`).
+- λ and the cap are fixed here, not chosen by cross-validation (the plan wanted CV to pick them; the compute budget doesn't allow a nested search).
+- The fitted model is the best member of stage 2 (generations 11–20) by that stage's loss.
+
+## 4. Cross-validation
+
+- **Folds:** leave one paper out of the fit, **three folds**: franconville2018 (32 train rows), shiu2022 (23), shiu2024 (78, including the Fig. 2 screen as one paper). Hampel 2015 has no train rows. (The plan proposed splitting the screen by cell type; with one setting and this compute budget, whole-paper folds are used.)
+- Each fold's fit uses the other two papers' train rows only. The fold's held-out rows are scored with the real rule (whole brain, 30 scoring trials) at the fold's fitted knobs.
+- **CV score:** balanced accuracy over all 133 train rows, each predicted by the fold that never saw its paper, plus per-paper numbers. Shiu's weights have no fitted knobs, so their CV prediction for a row is their normal prediction (`results/phase5/baseline_train.csv`).
+- **Comparison:** v1 vs Shiu on the same 133 rows: difference in balanced accuracy, with a bootstrap over `split_group` (10,000 resamples, seed 0) and the sign test on rows where the two disagree (`src/score.py` functions).
+- **Decision rule, fixed now:** v1 is called an improvement in cross-validation only if the bootstrap interval is above 0 and the sign test gives p < 0.05. Otherwise the result is "no improvement shown in cross-validation". The final fit is made either way (Lucas wants every model tested together), and the cross-validation result is reported next to it.
+
+## 5. The model named for the test, and the test
+
+- Final model `phase7_v1`: the same 20-generation fit on **all 133 train rows**, scored on train (in-sample, whole brain, 30 trials) → `results/phase7/phase7_v1_train.csv`.
+- **Test set:** untouched. `src/score.py` is not changed and does not accept `phase7_v1`. Adding it to `TEST_MODELS` needs a dated amendment to this file, committed before any test call, together with Lucas's go-ahead (STATUS.md: every model is tested together, at the end, and only when he says so). Phase 6 rows will need their own frozen split first.
+
+## 6. Order of runs
+
+1. Fold fits and held-out scoring: `v1_fold_franconville2018`, `v1_fold_shiu2022`, `v1_fold_shiu2024`.
+2. Final fit and train score: `v1_final`.
+3. `src/cv7.py` → `results/phase7/cv_summary.json`.
+4. `results/phase7/README.md` reports whatever the result is.

@@ -10,6 +10,7 @@ texts data/round2_text/<drive_file_id>.txt. A row is VERIFIED only if
 Writes
   benchmark/round2_rows.csv          verified benchmark rows (what the user gets)
   benchmark/round2_rows_failed.csv   rows that failed a check, with the reason
+  benchmark/round2_rows_review.csv   verified quotes, but the extraction step flagged the row "LOWER CONFIDENCE"
   benchmark/round2_params.csv        verified parameter rows
   benchmark/round2_params_failed.csv
   benchmark/round2_rejected.csv      papers and results left out, with reasons
@@ -129,6 +130,11 @@ def main():
     if len(ok):
         ok["outcome_sign"] = ok.outcome_sign.str.replace("+", "", regex=False).astype(int)
         ok = ok.drop_duplicates(["drive_file_id", "figure_panel", "stim_cell_type", "readout_cell_type", "outcome_sign"])
+    # rows the extraction step itself marked as lower confidence (for example a 0 read from
+    # "only X responded" instead of an explicit no-response statement) are held out for review
+    review = ok[ok.notes.str.upper().str.contains("LOWER CONFIDENCE")] if len(ok) else ok
+    ok = ok.drop(review.index) if len(ok) else ok
+    review.drop(columns=["batch"], errors="ignore").to_csv(ROOT / "benchmark" / "round2_rows_review.csv", index=False)
     pok, pbad = verify_rows(params, PARAM_REQUIRED)
     out = ROOT / "benchmark"
     ok.drop(columns=["batch"], errors="ignore").to_csv(out / "round2_rows.csv", index=False)
@@ -139,7 +145,8 @@ def main():
 
     def lines(p):
         return sum(1 for _ in open(p, encoding="utf-8"))
-    print(f"benchmark rows: {len(rows)} written during extraction, {len(ok)} verified, {len(bad)} failed a check")
+    print(f"benchmark rows: {len(rows)} written during extraction, {len(ok)} verified, {len(bad)} failed a check, "
+          f"{len(review)} held for review (flagged lower confidence during extraction)")
     if len(ok):
         print("  by sign:", ok.outcome_sign.value_counts().sort_index().to_dict(), "| papers:", ok.paper.nunique())
         print("  by paper:", ok.groupby("paper").size().to_dict())

@@ -2,7 +2,18 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-27 (session 4: fit5_low trained and scored on train; Phase 7 plan written; Lucas decided to test all models together at the end)
+Last updated: 2026-11-28 (session 5: Phase 7 version 1 built; fits running; the round-2 PDFs are not reachable yet)
+
+## Session 5 (2026-11-28): Phase 7 version 1
+
+- **Branch:** `beautiful-ptolemy-8wvyda`, which includes everything from `blissful-meitner-wywof6` (Phase 5 and the Phase 7 plan). GitHub says the repo moved to `lucasisjacked/In-Flyght`; the old URL still redirects, the remote was not changed.
+- **Protocol first:** `results/phase7/protocol.md` was committed (99f9411) before any Phase 7 fit or score. It lists what had been run before it (reach analysis, surrogate gate, timing, synthetic tests) and fixes every number.
+- **Reach analysis** (`src/reach.py`, `results/phase7/reach.csv`): every one of the 200 usable rows has its readout within 3 connections of the stimulated neurons (1 hop: 78, 2: 111, 3: 11). 122 rows have no direct connection (86 train, 36 test). 110 of 200 are behavior-only rows, 35 are in food-deprived flies. Only 2 duplicate cell-type pairs exist across papers, and one of them disagrees (Ir94e + sugar → MN9, −1 vs 0).
+- **Surrogate gate failed:** the rate model agreed with the spiking model on 116 of 133 train rows (87.2%; gate 90%), so by the plan tier 3 (hundreds of region/class/type scales) is dropped. Not tuned to pass.
+- **Built:** `src/weights7.py` (11 weight knobs; defaults give Shiu's weights bit for bit), `src/loss7.py` (smooth loss equal to 1 − balanced accuracy when sharpened, class- and paper-balanced), `src/predict7.py` (adds a stimulus-rate factor per method class), `src/fit7.py`, `src/cv7.py`, `scripts/phase7_run_chain.sh`. Checks: `scripts/phase7_checks.py`, `scripts/phase7_loss_test.py`.
+- **Not built:** spike-frequency adaptation, membrane parameters, whole-brain background, readout mapping, gap junctions, receptor identity, any Phase 6 row. No tier ablation.
+- **Runs:** `bash scripts/phase7_run_chain.sh` fits three leave-one-paper-out folds, writes `results/phase7/cv_summary.json`, then fits `v1_final` on all 133 train rows. It resumes from `results/phase7/fit_state/` and commits after each step. Test set untouched; `src/score.py` does not accept `phase7_v1`.
+- **PDFs:** Lucas added `FlightCheck_papers` to Remote Control, but his computer doesn't offer it to cloud sessions (listed as `not_available`; the app may need updating). Workarounds: Google Drive folder (Drive PDFs are readable from here) or chat attachments. When rows are extracted, Lucas wants them as a CSV plus the line count.
 
 ## Session 4 (2026-11-27)
 

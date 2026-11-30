@@ -10,3 +10,6 @@ Bhandawat_2007_Nat_Neurosci,10.1038/nn1976,part2 only,0,"odor panel recorded in 
 Shang_2007_Cell,10.1016/j.cell.2006.12.034,part2 only,0,"lateral excitation measured with odors in flies lacking receptors in some ORNs, synapto-pHluorin imaging of populations; no single named stimulated type with a single named readout type"
 Suzuki_2020_Curr_Biol,10.1016/j.cub.2020.01.018,rows,2,Chrimson in R70A09 LNs -> DA1 PN whole-cell; CSDn stimulation
 Nagel_and_Wilson_2016_J_Neurosci,10.1523/JNEUROSCI.3887-15.2016,rows,2,antennal nerve stimulation -> LNs; ChR2 LNs -> ChR- LNs
+Liang_2013_Neuron,10.1016/j.neuron.2013.06.014,rows,3,Or67d ORN optogenetics -> vlpr LH neurons and DA1 iPNs (GCaMP); iPN inhibition shown by mACT transection
+Fişek_and_Wilson_2014_Nat_Neurosci,10.1038/nn.3613,rows,11,paired PN-LHN recordings with glomerulus identity
+Jeanne_2018_Neuron,10.1016/j.neuron.2018.05.011,rows,159,"Single-glomerulus ReaChR photostimulation of GH146+ PNs with whole-cell recordings from 110 LHNs (39 morphology types); rows built from Supplemental Table S2 at LHN-type x glomerulus level. Partial-type connections (k<n cells) are in jeanne2018_tableS2_type_summary.csv, not rows."

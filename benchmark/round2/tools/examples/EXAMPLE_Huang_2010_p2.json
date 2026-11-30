@@ -1,0 +1,48 @@
+{
+ "paper_key": "Huang_2010_Neuron",
+ "doi": "10.1016/j.neuron.2010.08.025",
+ "rows": [
+  {
+   "figure_or_table": "Fig. 3C-D",
+   "cell_types": "krasavietz eLN <-> adPN",
+   "category": "gap junctions",
+   "quantity": "coupling coefficient (post dV / pre dV)",
+   "value": "eLN->PN larger than PN->eLN (values in Fig. 3D)",
+   "units": "ratio",
+   "method": "paired recordings, hyperpolarizing and subthreshold steps, 20 trials per pair",
+   "n": "",
+   "notes": "reciprocal excitation partly resistant to mecamylamine (n=8) and a-BTX (n=7), implying electrical component"
+  },
+  {
+   "figure_or_table": "Fig. 4G",
+   "cell_types": "krasavietz eLN <-> eLN",
+   "category": "gap junctions",
+   "quantity": "dye coupling",
+   "value": "biocytin spread from one eLN to another",
+   "units": "",
+   "method": "biocytin fill",
+   "n": ""
+  },
+  {
+   "figure_or_table": "Fig. 5C",
+   "cell_types": "krasavietz eLN",
+   "category": "membrane properties",
+   "quantity": "spontaneous IPSP amplitude and frequency",
+   "value": "about 0.8 mV; about 10 Hz",
+   "units": "mV; Hz",
+   "method": "whole-cell current clamp",
+   "n": "45",
+   "notes": "rhythmic sIPSPs in about 50% of eLNs; blocked by picrotoxin and by CGP54626 (n=5 each)"
+  },
+  {
+   "figure_or_table": "Fig. 1A-D",
+   "cell_types": "krasavietz type I vs type II LNs",
+   "category": "membrane properties",
+   "quantity": "firing pattern",
+   "value": "type I: transient high-frequency burst then sparse spiking; type II: low-frequency adapting train",
+   "units": "",
+   "method": "current clamp steps, voltage ramp",
+   "n": ""
+  }
+ ]
+}

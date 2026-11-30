@@ -1,0 +1,80 @@
+{
+ "paper_key": "Kazama_and_Wilson_2008_Neuron",
+ "doi": "10.1016/j.neuron.2008.02.030",
+ "common": {
+  "cell_types": "single ORN axon -> uniglomerular PN (antennal)",
+  "method": "minimal antennal nerve stimulation, whole-cell in vivo"
+ },
+ "rows": [
+  {
+   "figure_or_table": "text, Fig. 2",
+   "category": "synaptic strength",
+   "quantity": "unitary EPSC amplitude (mean across glomeruli)",
+   "value": "29.0 ± 2.6",
+   "units": "pA",
+   "n": "45 PNs"
+  },
+  {
+   "figure_or_table": "text, Fig. 2",
+   "category": "synaptic strength",
+   "quantity": "unitary EPSP amplitude",
+   "value": "6.19 ± 0.45",
+   "units": "mV",
+   "n": "23 PNs",
+   "notes": "one ORN spike depolarizes a PN by about 6 mV"
+  },
+  {
+   "figure_or_table": "Fig. 3A",
+   "category": "synaptic strength",
+   "quantity": "correlation of uEPSC amplitude with glomerular volume",
+   "value": "r = 0.75",
+   "units": "Pearson r",
+   "n": "39",
+   "notes": "uEPSC scales with glomerulus size; uEPSP is matched across glomeruli by PN input resistance (Fig. 4)"
+  },
+  {
+   "figure_or_table": "Fig. 4A-B",
+   "category": "synaptic strength",
+   "quantity": "uEPSC differs by glomerulus; uEPSP similar",
+   "value": "DM6, VM2, DL5, DM4 values in Fig. 4",
+   "units": "pA / mV",
+   "n": "9, 10, 9, 10"
+  },
+  {
+   "figure_or_table": "Fig. 5, text",
+   "category": "synaptic strength",
+   "quantity": "release sites N, quantal size q, release probability p",
+   "value": "N = 51.4 ± 7.8; q = 1.05 ± 0.11; p = 0.79 ± 0.02",
+   "units": "sites; pA; probability",
+   "n": "",
+   "notes": "multiple-probability fluctuation analysis; >25 release sites per ORN axon per PN in large glomeruli"
+  },
+  {
+   "figure_or_table": "Fig. 6",
+   "category": "synaptic strength",
+   "quantity": "mEPSC (quantal) size",
+   "value": "about 1.05 average estimated quantal size; invariant across glomeruli",
+   "units": "pA",
+   "n": "",
+   "notes": "blocked by mecamylamine: nicotinic"
+  },
+  {
+   "figure_or_table": "Fig. 8-9",
+   "category": "synaptic strength",
+   "quantity": "short-term depression",
+   "value": "ORN-PN synapses depress at odor-like rates (20-50 Hz); nonlinear ORN-to-PN rate transform",
+   "units": "",
+   "n": "",
+   "notes": "model synapses have no depression"
+  },
+  {
+   "figure_or_table": "Fig. 1G-H",
+   "cell_types": "ORN -> PN, direct vs lateral",
+   "category": "synaptic strength",
+   "quantity": "lateral EPSC onset delay vs direct",
+   "value": "about 1.5",
+   "units": "ms",
+   "n": "32 direct, 5 lateral"
+  }
+ ]
+}

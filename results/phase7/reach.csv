@@ -1,0 +1,201 @@
+exp_id,group,side,outcome_sign,stim_cell_type,readout_cell_type,n_stim,n_readout,hops,paths_1,paths_2,paths_3,syn_direct,syn_direct_inh,behavior_only,natural_stim,state,interaction,explant,mapping_confidence,long_path,flagged
+franconville2018_001,franconville2018,train,0,Delta7 (Delta7:42),IS-P (IbSpsP:30),42,30,1,256.0,8637.0,377291.0,1439,1308,False,False,False,False,True,high,False,False
+franconville2018_003,franconville2018,train,0,E-PG (EPG:47),IS-P (IbSpsP:30),47,30,1,99.0,8609.0,736014.0,263,0,False,False,False,False,True,high,False,False
+franconville2018_005,franconville2018,test,1,GL-N1 (GLNO:4),L-Ei (ER1:29),4,29,2,0.0,912.0,90356.0,0,0,False,False,False,False,True,medium,False,False
+franconville2018_006,franconville2018,test,0,GL-N1 (GLNO:4),L-Em (ER1:29),4,29,2,0.0,912.0,90356.0,0,0,False,False,False,False,True,medium,False,False
+franconville2018_008,franconville2018,test,-1,GL-N1 (GLNO:4),P-F3N2d (PFNd:40),4,40,1,2.0,508.0,48222.0,2,2,False,False,False,False,True,high,False,False
+franconville2018_009,franconville2018,test,0,GL-N1 (GLNO:4),P-F3N2v (PFNv:21),4,21,1,1.0,336.0,27527.0,1,1,False,False,False,False,True,high,False,False
+franconville2018_011,franconville2018,train,0,L-Ei (ER1:29),L-N3 (LNOa:2),29,2,2,0.0,18.0,8570.0,0,0,False,False,False,False,True,medium,False,False
+franconville2018_014,franconville2018,train,0,L-N3 (LNOa:2),WL-L (LAL138:2),2,2,2,0.0,3.0,366.0,0,0,False,False,False,False,True,high,False,False
+franconville2018_015,franconville2018,test,0,P-EN1 (PEN_a(PEN1):20),GL-N1 (GLNO:4),20,4,1,40.0,2434.0,240273.0,911,0,False,False,False,False,True,high,False,False
+franconville2018_018,franconville2018,train,0,P-F3N2d (PFNd:40),PF-LCre (PFL1:14),40,14,1,4.0,2172.0,273748.0,4,0,False,False,False,False,True,high,False,False
+franconville2018_022,franconville2018,test,1,AMPG-E (PFGs:22;FC3:1;PFR_a:1),E-PG (EPG:47),24,47,1,8.0,3880.0,707831.0,11,0,False,False,False,False,True,medium,False,False
+franconville2018_023,franconville2018,test,0,CreL-N2 (LNO1:4),P-F3N2v (PFNv:21),4,21,1,42.0,1153.0,54084.0,2593,1824,False,False,False,False,True,high,False,False
+franconville2018_024,franconville2018,train,-1,Delta7 (Delta7:42),E-PG (EPG:47),42,47,1,336.0,23055.0,3173113.0,1610,1388,False,False,False,False,True,high,False,False
+franconville2018_025,franconville2018,train,0,Delta7 (Delta7:42),P-EG (PEG:20),42,20,1,189.0,11234.0,742963.0,1665,1487,False,False,False,False,True,high,False,False
+franconville2018_026,franconville2018,train,1,Delta7 (Delta7:42),P-EN1 (PEN_a(PEN1):20),42,20,1,106.0,11552.0,1052864.0,319,284,False,False,False,False,True,high,False,False
+franconville2018_027,franconville2018,train,1,Delta7 (Delta7:42),P-EN2 (PEN_b(PEN2):22),42,22,1,185.0,13603.0,1121247.0,2396,2116,False,False,False,False,True,high,False,False
+franconville2018_029,franconville2018,train,-1,Delta7 (Delta7:42),P-F3N2v (PFNv:21),42,21,1,144.0,9027.0,606100.0,629,558,False,False,False,False,True,high,False,False
+franconville2018_030,franconville2018,train,0,Delta7 (Delta7:42),PF-LCre (PFL1:14),42,14,1,182.0,8454.0,586473.0,2486,2223,False,False,False,False,True,high,False,False
+franconville2018_031,franconville2018,train,0,E-PG (EPG:47),AMPG-E (PFGs:22;FC3:1;PFR_a:1),47,24,1,138.0,12858.0,2111328.0,589,0,False,False,False,False,True,medium,False,False
+franconville2018_032,franconville2018,train,1,E-PG (EPG:47),Delta7 (Delta7:42),47,42,1,960.0,41520.0,5094275.0,3698,0,False,False,False,False,True,high,False,False
+franconville2018_033,franconville2018,train,1,E-PG (EPG:47),GB-Eo (ER6:4),47,4,1,133.0,5706.0,871273.0,2057,0,False,False,False,False,True,high,False,False
+franconville2018_034,franconville2018,train,1,E-PG (EPG:47),GL-N1 (GLNO:4),47,4,1,76.0,4255.0,636551.0,309,0,False,False,False,False,True,high,False,False
+franconville2018_035,franconville2018,train,0,E-PG (EPG:47),P-EN1 (PEN_a(PEN1):20),47,20,1,305.0,36501.0,4076869.0,2868,0,False,False,False,False,True,high,False,False
+franconville2018_037,franconville2018,train,0,E-PG (EPG:47),P-F3N2d (PFNd:40),47,40,1,130.0,14531.0,1657330.0,907,0,False,False,False,False,True,high,False,False
+franconville2018_038,franconville2018,train,0,E-PG (EPG:47),P-F3N2v (PFNv:21),47,21,1,67.0,9781.0,1060256.0,283,0,False,False,False,False,True,high,False,False
+franconville2018_039,franconville2018,train,0,E-PG (EPG:47),PF-LCre (PFL1:14),47,14,1,56.0,9098.0,944540.0,418,0,False,False,False,False,True,high,False,False
+franconville2018_040,franconville2018,train,-1,GB-Eo (ER6:4),E-PG (EPG:47),4,47,1,99.0,6010.0,1287449.0,1028,1028,False,False,False,False,True,high,False,False
+franconville2018_041,franconville2018,test,-1,GL-N1 (GLNO:4),P-EN1 (PEN_a(PEN1):20),4,20,1,40.0,1493.0,103844.0,4102,4102,False,False,False,False,True,high,False,False
+franconville2018_042,franconville2018,test,-1,GL-N1 (GLNO:4),P-EN2 (PEN_b(PEN2):22),4,22,1,44.0,1475.0,94306.0,3409,3409,False,False,False,False,True,high,False,False
+franconville2018_043,franconville2018,train,0,IS-P (IbSpsP:30),Delta7 (Delta7:42),30,42,1,150.0,5391.0,286492.0,197,0,False,False,False,False,True,high,False,False
+franconville2018_044,franconville2018,train,1,IS-P (IbSpsP:30),E-PG (EPG:47),30,47,1,21.0,4788.0,668877.0,30,0,False,False,False,False,True,high,False,False
+franconville2018_045,franconville2018,train,1,IS-P (IbSpsP:30),P-EN1 (PEN_a(PEN1):20),30,20,1,74.0,2777.0,241064.0,409,0,False,False,False,False,True,high,False,False
+franconville2018_047,franconville2018,train,1,IS-P (IbSpsP:30),P-F3N2d (PFNd:40),30,40,1,139.0,4160.0,302234.0,826,0,False,False,False,False,True,high,False,False
+franconville2018_048,franconville2018,train,1,IS-P (IbSpsP:30),P-F3N2v (PFNv:21),30,21,1,68.0,1920.0,142528.0,307,0,False,False,False,False,True,high,False,False
+franconville2018_049,franconville2018,train,0,IS-P (IbSpsP:30),PF-LCre (PFL1:14),30,14,1,32.0,1486.0,143928.0,78,0,False,False,False,False,True,high,False,False
+franconville2018_050,franconville2018,train,-1,L-Ei (ER1:29),E-PG (EPG:47),29,47,1,1129.0,60655.0,10412188.0,4617,4592,False,False,False,False,True,medium,False,False
+franconville2018_051,franconville2018,train,1,P-EG (PEG:20),GB-Eo (ER6:4),20,4,1,75.0,1753.0,133913.0,2284,0,False,False,False,False,True,high,False,False
+franconville2018_052,franconville2018,train,0,P-EG (PEG:20),P-EN1 (PEN_a(PEN1):20),20,20,1,55.0,6592.0,682130.0,132,0,False,False,False,False,True,high,False,False
+franconville2018_053,franconville2018,test,1,P-EN1 (PEN_a(PEN1):20),E-PG (EPG:47),20,47,1,345.0,50812.0,6324195.0,5399,0,False,False,False,False,True,high,False,False
+franconville2018_054,franconville2018,test,0,P-EN1 (PEN_a(PEN1):20),P-EG (PEG:20),20,20,1,50.0,8788.0,943053.0,106,0,False,False,False,False,True,high,False,False
+franconville2018_055,franconville2018,test,1,P-EN1 (PEN_a(PEN1):20),P-EN2 (PEN_b(PEN2):22),20,22,1,255.0,15035.0,1551316.0,1194,0,False,False,False,False,True,high,False,False
+franconville2018_056,franconville2018,train,0,P-EN2 (PEN_b(PEN2):22),P-EN1 (PEN_a(PEN1):20),22,20,1,234.0,14007.0,1521073.0,1160,0,False,False,False,False,True,high,False,False
+franconville2018_058,franconville2018,train,-1,PF-LCre (PFL1:14),L-Ei (ER1:29),14,29,1,14.0,1086.0,113040.0,19,0,False,False,False,False,True,medium,False,False
+franconville2018_061,franconville2018,train,-1,PF-LCre (PFL1:14),WL-L (LAL138:2),14,2,1,4.0,204.0,13274.0,4,0,False,False,False,False,True,high,False,False
+franconville2018_062,franconville2018,test,0,S-P (SpsP:7),P-EN1 (PEN_a(PEN1):20),7,20,1,14.0,538.0,55501.0,17,17,False,False,False,False,True,high,False,False
+franconville2018_063,franconville2018,test,0,S-P (SpsP:7),P-F3N2v (PFNv:21),7,21,1,8.0,499.0,47155.0,29,29,False,False,False,False,True,high,False,False
+hampel2015_001,hampel2015,test,1,aJO (zones C/E),aBN1,70,1,1,18.0,1313.0,122724.0,77,0,False,False,False,False,True,medium,False,False
+hampel2015_002,hampel2015,test,1,aJO (zones C/E),aBN2,70,3,2,0.0,254.0,30539.0,0,0,False,False,False,False,True,medium,False,False
+hampel2015_003,hampel2015,test,1,aJO (zones C/E),aDN1,70,1,2,0.0,78.0,11836.0,0,0,False,False,False,False,True,medium,False,False
+hampel2015_005,hampel2015,test,1,aBN1,aBN2,1,3,1,3.0,72.0,6546.0,50,0,False,False,False,False,True,high,False,False
+hampel2015_007,hampel2015,test,1,aBN1,aDN (aDN-LexA),1,2,1,2.0,80.0,4258.0,184,0,False,False,False,False,True,medium,False,False
+hampel2015_008,hampel2015,test,1,aBN2,aDN1,3,1,1,3.0,59.0,4335.0,77,0,False,False,False,False,True,medium,False,False
+hampel2015_009,hampel2015,test,-1,aBN2,aDN2,3,1,1,3.0,66.0,3851.0,15,0,False,False,False,False,True,medium,False,False
+shiu2022_001,shiu2022,train,1,sugar GRNs (Gr5a),Roundup,21,2,2,0.0,629.0,91293.0,0,0,False,False,True,False,False,medium,False,True
+shiu2022_002,shiu2022,train,0,bitter GRNs (Gr66a),Roundup,21,2,2,0.0,193.0,45583.0,0,0,False,False,True,False,False,medium,False,True
+shiu2022_003,shiu2022,train,-1,"sugar + bitter GRNs, compared with sugar alone",Roundup,21,2,2,0.0,193.0,45583.0,0,0,False,False,True,True,False,medium,False,True
+shiu2022_004,shiu2022,train,1,sugar GRNs (Gr5a),G2N-1,21,2,1,31.0,1451.0,86050.0,396,0,False,False,True,False,False,medium,False,True
+shiu2022_005,shiu2022,train,0,"sugar + bitter GRNs, compared with sugar alone",G2N-1,21,2,2,0.0,206.0,30875.0,0,0,False,False,True,True,False,medium,False,True
+shiu2022_006,shiu2022,test,1,sugar GRNs (Gr5a),Fdg,21,2,1,7.0,877.0,95425.0,10,0,False,False,True,False,False,medium,False,True
+shiu2022_007,shiu2022,test,1,sugar taste on proboscis (model: sugar GRNs),Clavicle,21,2,1,22.0,1180.0,75837.0,282,0,False,True,True,False,False,medium,False,True
+shiu2022_008,shiu2022,test,0,water taste on proboscis (model: water GRNs),Clavicle,18,2,1,18.0,740.0,49286.0,210,0,False,True,True,False,False,medium,False,True
+shiu2022_009,shiu2022,test,0,bitter taste on proboscis (model: bitter GRNs),Clavicle,21,2,2,0.0,255.0,30442.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_010,shiu2022,train,1,sugar taste on proboscis (model: sugar GRNs),FMIn,21,2,1,21.0,1053.0,79671.0,232,0,False,True,True,False,False,medium,False,True
+shiu2022_011,shiu2022,train,0,water taste on proboscis (model: water GRNs),FMIn,18,2,1,10.0,608.0,49054.0,43,0,False,True,True,False,False,medium,False,True
+shiu2022_012,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),FMIn,21,2,2,0.0,221.0,32335.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_016,shiu2022,train,1,sugar taste on proboscis (model: sugar GRNs),G2N-1,21,2,1,31.0,1451.0,86050.0,396,0,False,True,True,False,False,medium,False,True
+shiu2022_017,shiu2022,train,0,water taste on proboscis (model: water GRNs),G2N-1,18,2,1,19.0,855.0,53572.0,76,0,False,True,True,False,False,medium,False,True
+shiu2022_018,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),G2N-1,21,2,2,0.0,206.0,30875.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_019,shiu2022,train,0,sugar taste on proboscis (model: sugar GRNs),Usnea,21,2,1,42.0,1160.0,72765.0,285,0,False,True,True,False,False,medium,False,True
+shiu2022_020,shiu2022,train,1,water taste on proboscis (model: water GRNs),Usnea,18,2,1,35.0,916.0,51685.0,305,0,False,True,True,False,False,medium,False,True
+shiu2022_021,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),Usnea,21,2,1,6.0,296.0,33255.0,10,0,False,True,True,False,False,medium,False,True
+shiu2022_022,shiu2022,train,1,sugar taste on proboscis (model: sugar GRNs),Phantom,21,2,1,25.0,894.0,58451.0,153,0,False,True,True,False,False,medium,False,True
+shiu2022_023,shiu2022,train,1,water taste on proboscis (model: water GRNs),Phantom,18,2,1,32.0,720.0,41079.0,315,0,False,True,True,False,False,medium,False,True
+shiu2022_024,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),Phantom,21,2,2,0.0,202.0,24115.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_025,shiu2022,test,1,sugar taste on proboscis (model: sugar GRNs),Rattle,21,2,1,18.0,1005.0,85352.0,206,0,False,True,True,False,False,medium,False,True
+shiu2022_026,shiu2022,test,0,water taste on proboscis (model: water GRNs),Rattle,18,2,1,9.0,502.0,51463.0,28,0,False,True,True,False,False,medium,False,True
+shiu2022_027,shiu2022,test,0,bitter taste on proboscis (model: bitter GRNs),Rattle,21,2,2,0.0,288.0,45641.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_028,shiu2022,test,0,sugar taste on proboscis (model: sugar GRNs),Fdg,21,2,1,7.0,877.0,95425.0,10,0,False,True,True,False,False,medium,False,True
+shiu2022_029,shiu2022,test,0,water taste on proboscis (model: water GRNs),Fdg,18,2,2,0.0,424.0,57232.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_030,shiu2022,test,0,bitter taste on proboscis (model: bitter GRNs),Fdg,21,2,2,0.0,370.0,61849.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_031,shiu2022,train,1,sugar taste on proboscis (model: sugar GRNs),Bract,21,4,2,0.0,909.0,117373.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_032,shiu2022,train,0,water taste on proboscis (model: water GRNs),Bract,18,4,2,0.0,406.0,64960.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_033,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),Bract,21,4,2,0.0,316.0,59390.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_034,shiu2022,train,1,sugar taste on proboscis (model: sugar GRNs),Roundup,21,2,2,0.0,629.0,91293.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_035,shiu2022,train,0,water taste on proboscis (model: water GRNs),Roundup,18,2,2,0.0,349.0,55649.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_036,shiu2022,train,0,bitter taste on proboscis (model: bitter GRNs),Roundup,21,2,2,0.0,193.0,45583.0,0,0,False,True,True,False,False,medium,False,True
+shiu2022_037,shiu2022,test,0,water GRNs (ppk28),Fdg,18,2,2,0.0,424.0,57232.0,0,0,False,False,True,False,False,medium,False,True
+shiu2022_038,shiu2022,test,0,bitter GRNs (Gr66a),Fdg,21,2,2,0.0,370.0,61849.0,0,0,False,False,True,False,False,medium,False,True
+shiu2024_001,shiu2024,train,1,JO-CE,aBN1,70,1,1,18.0,1313.0,122724.0,77,0,False,False,False,False,False,high,False,False
+shiu2024_002,shiu2024,train,0,JO-F,aBN1,60,1,1,16.0,610.0,52163.0,69,0,False,False,False,False,False,high,False,False
+shiu2024_003,shiu2024,train,-1,Ir94e GRNs + sugar (low),MN9 / PER,18,1,2,0.0,9.0,7655.0,0,0,True,False,False,True,False,high,False,True
+shiu2024_004,shiu2024,train,-1,bitter GRNs + sugar (low),MN9 / PER,21,1,2,0.0,58.0,14969.0,0,0,True,False,False,True,False,high,False,True
+shiu2024_005,shiu2024,train,0,Ir94e GRNs + sugar (high),MN9 / PER,18,1,2,0.0,9.0,7655.0,0,0,True,False,False,True,False,high,False,True
+shiu2024_006,shiu2024,train,-1,bitter GRNs + sugar (high),MN9 / PER,21,1,2,0.0,58.0,14969.0,0,0,True,False,False,True,False,high,False,True
+shiu2024_007,shiu2024,test,1,roundup,MN9 / rostrum extension,2,1,1,2.0,154.0,18831.0,427,0,True,False,False,False,False,high,False,True
+shiu2024_008,shiu2024,train,1,diatom,MN9 / rostrum extension,14,1,2,0.0,114.0,21129.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_009,shiu2024,test,1,sink_sync,MN9 / rostrum extension,4,1,1,2.0,146.0,21932.0,24,0,True,False,False,False,False,high,False,True
+shiu2024_010,shiu2024,train,1,G2N_1,MN9 / rostrum extension,2,1,2,0.0,50.0,8689.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_011,shiu2024,train,1,clavicle,MN9 / rostrum extension,2,1,2,0.0,33.0,6733.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_012,shiu2024,test,1,Fdg,MN9 / rostrum extension,2,1,2,0.0,38.0,9471.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_013,shiu2024,train,1,bract,MN9 / rostrum extension,4,1,2,0.0,83.0,11974.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_014,shiu2024,train,0,vice,MN9 / rostrum extension,6,1,2,0.0,32.0,5816.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_015,shiu2024,train,1,rattle,MN9 / rostrum extension,2,1,2,0.0,49.0,8751.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_016,shiu2024,train,1,FMIn,MN9 / rostrum extension,2,1,2,0.0,40.0,8013.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_017,shiu2024,train,1,TH_VUM,MN9 / rostrum extension,1,1,1,1.0,109.0,15566.0,26,0,True,False,False,False,False,high,False,True
+shiu2024_018,shiu2024,train,0,aster,MN9 / rostrum extension,4,1,2,0.0,9.0,2571.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_019,shiu2024,test,0,seagull,MN9 / rostrum extension,1,1,2,0.0,16.0,2885.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_020,shiu2024,test,0,mist,MN9 / rostrum extension,2,1,2,0.0,139.0,24513.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_021,shiu2024,train,0,kitty,MN9 / rostrum extension,4,1,2,0.0,138.0,22486.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_022,shiu2024,test,0,fudog,MN9 / rostrum extension,2,1,2,0.0,13.0,3531.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_023,shiu2024,train,0,aDT6,MN9 / rostrum extension,11,1,3,0.0,0.0,273.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_024,shiu2024,train,0,aSG1,MN9 / rostrum extension,2,1,3,0.0,0.0,96.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_025,shiu2024,train,0,aSG7,MN9 / rostrum extension,5,1,3,0.0,0.0,192.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_026,shiu2024,train,0,amulet,MN9 / rostrum extension,2,1,2,0.0,9.0,4768.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_027,shiu2024,train,0,asteroid,MN9 / rostrum extension,3,1,1,1.0,83.0,8645.0,1,1,True,False,False,False,False,high,False,True
+shiu2024_028,shiu2024,test,0,bamboo,MN9 / rostrum extension,2,1,2,0.0,4.0,863.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_029,shiu2024,train,0,basket,MN9 / rostrum extension,15,1,2,0.0,10.0,1683.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_030,shiu2024,train,0,bluebell,MN9 / rostrum extension,2,1,2,0.0,25.0,5220.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_031,shiu2024,test,0,bobber,MN9 / rostrum extension,1,1,2,0.0,21.0,3676.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_032,shiu2024,test,0,box,MN9 / rostrum extension,2,1,2,0.0,14.0,2697.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_033,shiu2024,train,0,bridle,MN9 / rostrum extension,4,1,3,0.0,0.0,64.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_034,shiu2024,train,0,brontosaraus,MN9 / rostrum extension,12,1,2,0.0,9.0,3804.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_035,shiu2024,train,0,broom,MN9 / rostrum extension,2,1,2,0.0,15.0,4182.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_036,shiu2024,test,0,buddy,MN9 / rostrum extension,3,1,1,3.0,173.0,17996.0,416,416,True,False,False,False,False,high,False,True
+shiu2024_037,shiu2024,train,0,coy,MN9 / rostrum extension,1,1,2,0.0,4.0,1732.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_038,shiu2024,train,0,crab,MN9 / rostrum extension,2,1,2,0.0,10.0,2035.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_039,shiu2024,train,0,cradle,MN9 / rostrum extension,2,1,2,0.0,75.0,10115.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_040,shiu2024,train,0,damsel,MN9 / rostrum extension,2,1,2,0.0,3.0,124.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_041,shiu2024,train,0,doublescoop,MN9 / rostrum extension,2,1,2,0.0,1.0,833.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_042,shiu2024,train,0,earmuff,MN9 / rostrum extension,4,1,2,0.0,3.0,1252.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_043,shiu2024,train,0,eiffel,MN9 / rostrum extension,2,1,2,0.0,5.0,1546.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_044,shiu2024,train,0,fluff,MN9 / rostrum extension,2,1,2,0.0,114.0,13664.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_045,shiu2024,train,0,foxglove,MN9 / rostrum extension,2,1,2,0.0,27.0,5586.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_046,shiu2024,train,0,gallinule,MN9 / rostrum extension,10,1,2,0.0,8.0,4004.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_047,shiu2024,test,0,gazebo,MN9 / rostrum extension,2,1,2,0.0,5.0,2339.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_048,shiu2024,train,0,genie,MN9 / rostrum extension,4,1,1,4.0,205.0,26190.0,6,6,True,False,False,False,False,high,False,True
+shiu2024_049,shiu2024,train,0,gnome,MN9 / rostrum extension,2,1,2,0.0,10.0,4376.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_050,shiu2024,test,0,good_dog,MN9 / rostrum extension,2,1,2,0.0,3.0,1302.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_051,shiu2024,train,0,gumdrop,MN9 / rostrum extension,2,1,2,0.0,31.0,5622.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_052,shiu2024,test,0,handle,MN9 / rostrum extension,4,1,2,0.0,76.0,10280.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_053,shiu2024,test,0,handup,MN9 / rostrum extension,2,1,1,1.0,27.0,2678.0,5,5,True,False,False,False,False,high,False,True
+shiu2024_054,shiu2024,train,0,haystack,MN9 / rostrum extension,2,1,2,0.0,31.0,8937.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_055,shiu2024,train,0,horn,MN9 / rostrum extension,3,1,2,0.0,11.0,3901.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_056,shiu2024,test,0,horntail,MN9 / rostrum extension,2,1,2,0.0,116.0,19427.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_057,shiu2024,train,0,horseshoe,MN9 / rostrum extension,9,1,2,0.0,3.0,1104.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_058,shiu2024,test,0,hound,MN9 / rostrum extension,2,1,2,0.0,42.0,10582.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_059,shiu2024,test,0,hyacinth,MN9 / rostrum extension,6,1,2,0.0,15.0,6654.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_060,shiu2024,train,0,justice,MN9 / rostrum extension,2,1,2,0.0,101.0,17289.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_061,shiu2024,test,0,kelp,MN9 / rostrum extension,4,1,2,0.0,16.0,5674.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_062,shiu2024,train,0,knees,MN9 / rostrum extension,2,1,2,0.0,4.0,225.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_063,shiu2024,train,0,kokopelli,MN9 / rostrum extension,2,1,2,0.0,15.0,3606.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_064,shiu2024,train,0,landslide,MN9 / rostrum extension,2,1,2,0.0,2.0,233.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_065,shiu2024,train,0,lion,MN9 / rostrum extension,2,1,1,1.0,14.0,1206.0,1,1,True,False,False,False,False,high,False,True
+shiu2024_066,shiu2024,train,0,mandala,MN9 / rostrum extension,10,1,2,0.0,8.0,2085.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_067,shiu2024,train,1,marge,MN9 / rostrum extension,2,1,2,0.0,44.0,10245.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_068,shiu2024,train,0,meteor,MN9 / rostrum extension,2,1,2,0.0,12.0,4069.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_069,shiu2024,train,0,mime,MN9 / rostrum extension,14,1,2,0.0,30.0,12555.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_070,shiu2024,test,0,moor,MN9 / rostrum extension,2,1,2,0.0,65.0,7334.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_071,shiu2024,train,0,mothership,MN9 / rostrum extension,2,1,2,0.0,38.0,5460.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_072,shiu2024,train,0,mute,MN9 / rostrum extension,2,1,2,0.0,1.0,255.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_073,shiu2024,train,0,nagini,MN9 / rostrum extension,2,1,2,0.0,8.0,2093.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_074,shiu2024,test,0,nori,MN9 / rostrum extension,3,1,1,2.0,118.0,12007.0,56,56,True,False,False,False,False,high,False,True
+shiu2024_075,shiu2024,train,0,oink,MN9 / rostrum extension,9,1,1,2.0,119.0,13582.0,56,56,True,False,False,False,False,high,False,True
+shiu2024_076,shiu2024,test,0,OinkT,MN9 / rostrum extension,6,1,2,0.0,5.0,3778.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_077,shiu2024,train,0,oval,MN9 / rostrum extension,2,1,2,0.0,31.0,4818.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_078,shiu2024,train,0,pSG1,MN9 / rostrum extension,6,1,2,0.0,4.0,378.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_079,shiu2024,train,0,peacock,MN9 / rostrum extension,4,1,3,0.0,0.0,419.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_080,shiu2024,test,0,peafowl,MN9 / rostrum extension,2,1,3,0.0,0.0,138.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_081,shiu2024,train,0,peahen,MN9 / rostrum extension,4,1,3,0.0,0.0,161.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_082,shiu2024,test,1,phantom,MN9 / rostrum extension,2,1,2,0.0,15.0,4664.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_083,shiu2024,test,0,planter,MN9 / rostrum extension,2,1,1,1.0,11.0,1022.0,1,1,True,False,False,False,False,high,False,True
+shiu2024_084,shiu2024,train,0,pleco,MN9 / rostrum extension,2,1,2,0.0,170.0,18962.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_085,shiu2024,train,0,pringle,MN9 / rostrum extension,2,1,2,0.0,69.0,13256.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_086,shiu2024,test,0,puddle,MN9 / rostrum extension,2,1,1,1.0,155.0,19119.0,2,0,True,False,False,False,False,high,False,True
+shiu2024_087,shiu2024,test,0,rocket,MN9 / rostrum extension,18,1,2,0.0,11.0,3325.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_088,shiu2024,train,0,rose,MN9 / rostrum extension,1,1,2,0.0,4.0,1668.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_089,shiu2024,train,0,ruby,MN9 / rostrum extension,2,1,2,0.0,1.0,119.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_090,shiu2024,train,0,Salivary_MN13,MN9 / rostrum extension,2,1,2,0.0,2.0,496.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_091,shiu2024,test,0,shark,MN9 / rostrum extension,4,1,2,0.0,4.0,327.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_092,shiu2024,train,0,snake,MN9 / rostrum extension,2,1,2,0.0,13.0,2804.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_093,shiu2024,train,0,spirit,MN9 / rostrum extension,2,1,2,0.0,13.0,2250.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_094,shiu2024,train,0,spray,MN9 / rostrum extension,2,1,2,0.0,31.0,5951.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_095,shiu2024,test,0,sullivan,MN9 / rostrum extension,2,1,2,0.0,1.0,487.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_096,shiu2024,test,0,sundrop,MN9 / rostrum extension,2,1,2,0.0,67.0,12133.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_097,shiu2024,train,1,tentacular,MN9 / rostrum extension,2,1,2,0.0,106.0,13595.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_098,shiu2024,train,0,tinctoria,MN9 / rostrum extension,4,1,2,0.0,61.0,10301.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_099,shiu2024,train,0,tophat,MN9 / rostrum extension,4,1,2,0.0,2.0,1032.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_100,shiu2024,test,0,TPN4,MN9 / rostrum extension,2,1,3,0.0,0.0,166.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_101,shiu2024,test,0,trident,MN9 / rostrum extension,1,1,2,0.0,13.0,2314.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_102,shiu2024,train,0,trogon,MN9 / rostrum extension,1,1,3,0.0,0.0,122.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_103,shiu2024,train,0,trumpet,MN9 / rostrum extension,2,1,2,0.0,10.0,2871.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_104,shiu2024,train,0,tulip,MN9 / rostrum extension,2,1,2,0.0,6.0,1692.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_105,shiu2024,train,0,tundra,MN9 / rostrum extension,2,1,2,0.0,103.0,12353.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_106,shiu2024,train,0,turner,MN9 / rostrum extension,2,1,3,0.0,0.0,516.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_107,shiu2024,train,0,twirl,MN9 / rostrum extension,1,1,2,0.0,7.0,1647.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_108,shiu2024,test,1,usnea,MN9 / rostrum extension,2,1,2,0.0,4.0,3441.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_109,shiu2024,test,0,wafflecone,MN9 / rostrum extension,2,1,2,0.0,25.0,6872.0,0,0,True,False,False,False,False,high,False,True
+shiu2024_110,shiu2024,train,0,weaver,MN9 / rostrum extension,13,1,3,0.0,0.0,443.0,0,0,True,False,False,False,False,high,True,True
+shiu2024_111,shiu2024,test,0,web,MN9 / rostrum extension,6,1,1,2.0,203.0,28361.0,39,39,True,False,False,False,False,high,False,True
+shiu2024_112,shiu2024,train,0,whisker,MN9 / rostrum extension,2,1,2,0.0,90.0,15182.0,0,0,True,False,False,False,False,high,False,True

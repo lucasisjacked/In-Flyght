@@ -8,3 +8,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# Drive file listing (names of unrelated files; local only) and saved paper texts (copyrighted)
+benchmark/drive_inventory*.csv
+data/

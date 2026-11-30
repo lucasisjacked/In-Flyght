@@ -2,7 +2,20 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-27 (session 4: fit5_low trained and scored on train; Phase 7 plan written; Lucas decided to test all models together at the end)
+Last updated: 2026-11-28 (session 5: Phase 7 version 1 built; fits running; the round-2 PDFs are not reachable yet)
+
+## Session 5 (2026-11-28): Phase 7 version 1
+
+- **Branch:** `beautiful-ptolemy-8wvyda`, which includes everything from `blissful-meitner-wywof6` (Phase 5 and the Phase 7 plan). GitHub says the repo moved to `lucasisjacked/In-Flyght`; the old URL still redirects, the remote was not changed.
+- **Protocol first:** `results/phase7/protocol.md` was committed (99f9411) before any Phase 7 fit or score. It lists what had been run before it (reach analysis, surrogate gate, timing, synthetic tests) and fixes every number.
+- **Reach analysis** (`src/reach.py`, `results/phase7/reach.csv`): every one of the 200 usable rows has its readout within 3 connections of the stimulated neurons (1 hop: 78, 2: 111, 3: 11). 122 rows have no direct connection (86 train, 36 test). 110 of 200 are behavior-only rows, 35 are in food-deprived flies. Only 2 duplicate cell-type pairs exist across papers, and one of them disagrees (Ir94e + sugar → MN9, −1 vs 0).
+- **Surrogate gate failed:** the rate model agreed with the spiking model on 116 of 133 train rows (87.2%; gate 90%), so by the plan tier 3 (hundreds of region/class/type scales) is dropped. Not tuned to pass.
+- **Built:** `src/weights7.py` (11 weight knobs; defaults give Shiu's weights bit for bit), `src/loss7.py` (smooth loss equal to 1 − balanced accuracy when sharpened, class- and paper-balanced), `src/predict7.py` (adds a stimulus-rate factor per method class), `src/fit7.py`, `src/cv7.py`, `scripts/phase7_run_chain.sh`. Checks: `scripts/phase7_checks.py`, `scripts/phase7_loss_test.py`.
+- **Not built:** spike-frequency adaptation, membrane parameters, whole-brain background, readout mapping, gap junctions, receptor identity, any Phase 6 row. No tier ablation.
+- **Runs:** `bash scripts/phase7_run_chain.sh` fits three leave-one-paper-out folds, writes `results/phase7/cv_summary.json`, then fits `v1_final` on all 133 train rows. It resumes from `results/phase7/fit_state/` and commits after each step. Test set untouched; `src/score.py` does not accept `phase7_v1`.
+- **PDFs:** `FlightCheck_papers` is listed in Remote Control but his computer doesn't serve it to cloud sessions (`not_available`). Google Drive works instead: PDFs there are readable from a cloud session (`read_file_content` returns the text and figure legends, not the figure images).
+- **Round 2 first pass (21 papers, 4 helpers), then stopped:** Lucas said another session will extract all the rows, so extraction here was stopped. Output: `benchmark/round2_rows.csv` (18 verified benchmark rows from Dolan 2018, Guo 2018, Kohl 2013, Sayin 2019, Sun 2022; 19 lines with the header), `round2_rows_review.csv` (1 held-back row: a Guo 2018 zero inferred from "only X responded"), `round2_params.csv` (82 parameter rows), `round2_rejected.csv` (51 entries). Rules: `benchmark/round2/EXTRACTION_SPEC.md`; checker: `src/round2_verify.py` (confirms each evidence quote is in the saved paper text; it can't confirm the sign or cell types). 18 parameter rows (Cao 2008, Joesch 2008, Schnell 2017) come from text a helper re-typed, so their quote check isn't independent. None of these rows are mapped to v783 or split; they are not part of any Phase 5 or Phase 7 train or test set.
+- **Drive contents:** of 247 PDFs synced at the time, only about 21 were fly-circuit papers; the rest were unrelated Cell Press articles. `benchmark/drive_inventory*.csv` (local, git-ignored) lists them. 495 more files were still uploading. The `PIIS0896627321002828` file (Turner-Evans 2021) is only a correction notice, so the real paper was not in Drive yet.
 
 ## Session 4 (2026-11-27)
 

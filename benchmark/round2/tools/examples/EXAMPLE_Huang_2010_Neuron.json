@@ -1,0 +1,143 @@
+{
+ "paper_key": "Huang_2010_Neuron",
+ "doi": "10.1016/j.neuron.2010.08.025",
+ "reason": "paired recordings krasavietz eLNs, PNs, iLNs; ORN nerve stimulation",
+ "common": {
+  "stim_method": "current injection (paired recording)",
+  "stim_details": "100-ms depolarizing current steps (4-6 spikes); dissected brain",
+  "readout_method": "paired whole-cell recording",
+  "flywire_names_given": "no"
+ },
+ "rows": [
+  {
+   "figure_panel": "Fig. 2B-C; Fig. 3",
+   "stim_cell_type": "krasavietz type I LN (excitatory LN, eLN)",
+   "stim_driver_or_ids": "krasavietz-Gal4",
+   "readout_cell_type": "antennal lobe PN (anterior-dorsal cluster, adPN)",
+   "readout_driver_or_ids": "unlabeled, identified by spike size and biocytin fill",
+   "outcome_sign": "+1",
+   "evidence": "in 35 pairs (16 flies) type I krasavietz neurons elicited excitatory responses in PNs",
+   "n_animals": "35 pairs, 16 flies",
+   "stats_reported": "yes",
+   "notes": "gap junctions plus cholinergic synapses"
+  },
+  {
+   "figure_panel": "Fig. 2B-C",
+   "stim_cell_type": "antennal lobe PN (adPN)",
+   "stim_driver_or_ids": "",
+   "readout_cell_type": "krasavietz type I LN (eLN)",
+   "readout_driver_or_ids": "krasavietz-Gal4",
+   "outcome_sign": "+1",
+   "evidence": "step currents to the PN induced depolarization in the paired eLN (reciprocal)",
+   "n_animals": "35 pairs",
+   "stats_reported": "yes"
+  },
+  {
+   "figure_panel": "Fig. S3 (text)",
+   "stim_cell_type": "krasavietz type II LN (putative iLN)",
+   "stim_driver_or_ids": "krasavietz-Gal4",
+   "readout_cell_type": "antennal lobe PN (adPN)",
+   "outcome_sign": "0",
+   "evidence": "type II neurons did not elicit significant responses in all 15 paired PNs",
+   "n_animals": "15 pairs",
+   "stats_reported": "no",
+   "notes": "supplementary figure not in this PDF; result taken from main text"
+  },
+  {
+   "figure_panel": "Fig. S3 (text)",
+   "stim_cell_type": "antennal lobe PN (adPN)",
+   "readout_cell_type": "krasavietz type II LN (putative iLN)",
+   "readout_driver_or_ids": "krasavietz-Gal4",
+   "outcome_sign": "+1",
+   "evidence": "type II krasavietz neurons could be excited by PNs in most cases",
+   "stats_reported": "no",
+   "notes": "from main text; supplementary figure not in this PDF"
+  },
+  {
+   "figure_panel": "Fig. S4A-C (text)",
+   "stim_cell_type": "single identified iLN (GH298-, NP1227-, NP2426-Gal4 types)",
+   "stim_driver_or_ids": "GH298-Gal4; NP1227-Gal4; NP2426-Gal4",
+   "readout_cell_type": "antennal lobe PN (adPN)",
+   "outcome_sign": "-1",
+   "evidence": "activation of three types of identified iLNs caused very small inhibitory responses in the paired PNs",
+   "stats_reported": "no",
+   "include": "check",
+   "exclude_reason": "three drivers pooled in one sentence; effect very small; supplementary figure not in this PDF",
+   "notes": "could be split into 3 rows once Fig. S4 is seen"
+  },
+  {
+   "figure_panel": "Fig. S4D-E (text)",
+   "stim_cell_type": "iLN population",
+   "stim_driver_or_ids": "driver not named in main text (one of the iLN Gal4 lines) > P2X2",
+   "readout_cell_type": "antennal lobe PN (adPN)",
+   "stim_method": "P2X2 + ATP",
+   "stim_details": "ATP",
+   "readout_method": "whole-cell",
+   "outcome_sign": "-1",
+   "evidence": "P2X2-mediated activation of iLN populations did induce inhibitory responses in PNs",
+   "stats_reported": "no",
+   "include": "check",
+   "exclude_reason": "driver for the P2X2 experiment not given in main text; supplementary figure needed"
+  },
+  {
+   "figure_panel": "Fig. 5E and text",
+   "stim_cell_type": "putative iLN (dorsolateral, spike >30 mV)",
+   "readout_cell_type": "krasavietz type I LN (eLN)",
+   "readout_driver_or_ids": "krasavietz-Gal4",
+   "outcome_sign": "0",
+   "evidence": "only 1 of 10 putative iLN-eLN pairs showed inhibition",
+   "n_animals": "10 pairs",
+   "stats_reported": "no",
+   "include": "check",
+   "exclude_reason": "stimulated cell identified only as 'putative iLN' by spike size and location",
+   "notes": "connection rare (1/10)"
+  },
+  {
+   "figure_panel": "Fig. 5 text",
+   "stim_cell_type": "krasavietz type I LN (eLN)",
+   "stim_driver_or_ids": "krasavietz-Gal4",
+   "readout_cell_type": "putative iLN",
+   "outcome_sign": "0",
+   "evidence": "no detectable excitation in iLNs by activation of krasavietz eLNs",
+   "n_animals": "10 pairs",
+   "include": "check",
+   "exclude_reason": "readout identified only as 'putative iLN'"
+  },
+  {
+   "figure_panel": "Fig. 6A-B",
+   "stim_cell_type": "antennal ORNs (antennal nerve)",
+   "stim_driver_or_ids": "electrical stimulation of the antennal nerve",
+   "readout_cell_type": "krasavietz type I LN (eLN)",
+   "readout_driver_or_ids": "krasavietz-Gal4",
+   "stim_method": "electrical nerve stimulation",
+   "stim_details": "current pulses at three intensities",
+   "readout_method": "whole-cell",
+   "outcome_sign": "+1",
+   "evidence": "stimulating the ORN nerve induced depolarizing responses with monosynaptic latency, abolished by a-BTX",
+   "n_animals": "16 eLNs",
+   "stats_reported": "yes (ANOVA on latency)"
+  },
+  {
+   "figure_panel": "Fig. 6B",
+   "stim_cell_type": "antennal ORNs (antennal nerve)",
+   "stim_driver_or_ids": "electrical stimulation of the antennal nerve",
+   "readout_cell_type": "antennal lobe PN (adPN)",
+   "stim_method": "electrical nerve stimulation",
+   "readout_method": "whole-cell",
+   "outcome_sign": "+1",
+   "evidence": "PNs showed 2-3 ms onset latency (positive control for monosynaptic ORN input)",
+   "n_animals": "15 PNs",
+   "stats_reported": "yes"
+  },
+  {
+   "figure_panel": "Fig. 4A-B",
+   "stim_cell_type": "krasavietz eLN",
+   "readout_cell_type": "krasavietz eLN",
+   "outcome_sign": "+1",
+   "evidence": "step depolarization of one eLN induced excitatory responses in the other",
+   "include": "no",
+   "exclude_reason": "self-stimulation (same cell type)"
+  }
+ ],
+ "decision": "rows"
+}

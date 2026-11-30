@@ -1,0 +1,1662 @@
+[
+{
+"key": "Huang_2010_Neuron",
+"paper": "Huang et al. 2010 Neuron",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.neuron.2010.08.025",
+"area": "AL",
+"part": "1+2",
+"expect": "excitatory LNs, gap junctions to PNs"
+},
+{
+"key": "Huoviala_2018_bioRxiv",
+"paper": "Huoviala et al. 2018 bioRxiv",
+"group": "1",
+"prio": "B",
+"doi": "10.1101/394403",
+"area": "LH",
+"part": "1",
+"expect": "aversive odour pathway to descending output (never published)"
+},
+{
+"key": "Bilz_2020_Neuron",
+"paper": "Bilz et al. 2020 Neuron",
+"group": "1",
+"prio": "C",
+"doi": "10.1016/j.neuron.2020.03.010",
+"area": "MB",
+"part": "1",
+"expect": "distributed memory code"
+},
+{
+"key": "Eschbach_2025_bioRxiv",
+"paper": "Eschbach et al. 2025 bioRxiv",
+"group": "1",
+"prio": "B",
+"doi": "10.1101/2025.09.26.678749",
+"area": "MB",
+"part": "1",
+"expect": "valence encoder"
+},
+{
+"key": "Inada_2017_Neuron",
+"paper": "Inada et al. 2017 Neuron",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.neuron.2017.06.039",
+"area": "MB",
+"part": "1",
+"expect": "cell-type-specific MB processing"
+},
+{
+"key": "Lewis_2015_Curr_Biol",
+"paper": "Lewis et al. 2015 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2015.07.015",
+"area": "MB",
+"part": "1",
+"expect": "MB circuit for conflicting cues"
+},
+{
+"key": "Siju_2020_Curr_Biol",
+"paper": "Siju et al. 2020 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2020.04.037",
+"area": "MB",
+"part": "1",
+"expect": "DAN responses to taste/shock"
+},
+{
+"key": "Turner_Evans_2020_Neuron",
+"paper": "Turner-Evans et al. 2020 Neuron",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.neuron.2021.04.016",
+"area": "CX",
+"part": "1",
+"expect": "ring attractor function and ultrastructure"
+},
+{
+"key": "Raccuglia_2019_Curr_Biol",
+"paper": "Raccuglia et al. 2019 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2019.08.070",
+"area": "SLEEP",
+"part": "1",
+"expect": "R5 slow-wave oscillations"
+},
+{
+"key": "Ache_2019_Curr_Biol",
+"paper": "Ache et al. 2019 Curr Biol",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cub.2019.01.079",
+"area": "DN",
+"part": "1",
+"expect": "LC4/LPLC2 -> GF size/velocity"
+},
+{
+"key": "Jones_2025_bioRxiv",
+"paper": "Jones et al. 2025 bioRxiv",
+"group": "1",
+"prio": "B",
+"doi": "10.1101/2025.09.30.679458",
+"area": "DN",
+"part": "1",
+"expect": "DNs integrate MB output for escape"
+},
+{
+"key": "von_Reyn_2017_Neuron",
+"paper": "von Reyn et al. 2017 Neuron",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.neuron.2017.05.036",
+"area": "DN",
+"part": "1",
+"expect": "LC4/LPLC2 -> GF"
+},
+{
+"key": "Ammer_2022_Curr_Biol",
+"paper": "Ammer et al. 2022 Curr Biol",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cub.2022.03.040",
+"area": "VIS",
+"part": "1+2",
+"expect": "electrical synapses across brain, shakB"
+},
+{
+"key": "Falt_2026_bioRxiv",
+"paper": "Falt et al. 2026 bioRxiv",
+"group": "1",
+"prio": "B",
+"doi": "10.64898/2026.08.11.744090",
+"area": "VIS",
+"part": "1+2",
+"expect": "gap junctions, efference copy"
+},
+{
+"key": "Klapoetke_2022_Neuron",
+"paper": "Klapoetke et al. 2022 Neuron",
+"group": "1",
+"prio": "C",
+"doi": "10.1016/j.neuron.2022.02.013",
+"area": "VIS",
+"part": "1",
+"expect": "LC visual feature map"
+},
+{
+"key": "Mauss_2015_Cell",
+"paper": "Mauss et al. 2015 Cell",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cell.2015.06.035",
+"area": "VIS",
+"part": "1",
+"expect": "LPi activation inhibits LPTCs"
+},
+{
+"key": "Ribeiro_2018_Cell",
+"paper": "Ribeiro et al. 2018 Cell",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cell.2018.06.020",
+"area": "VIS",
+"part": "1",
+"expect": "LC10 courtship"
+},
+{
+"key": "Bohra_2018_Curr_Biol",
+"paper": "Bohra et al. 2018 Curr Biol",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cub.2018.01.084",
+"area": "TASTE",
+"part": "1",
+"expect": "bitter interneuron pair"
+},
+{
+"key": "Jacobs_2024_Cell_Rep",
+"paper": "Jacobs et al. 2024 Cell Rep",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.celrep.2024.114782",
+"area": "TASTE",
+"part": "1",
+"expect": "sugar response circuits"
+},
+{
+"key": "Kain_2015_Neuron",
+"paper": "Kain et al. 2015 Neuron",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.neuron.2015.01.005",
+"area": "TASTE",
+"part": "1",
+"expect": "secondary sweet taste neurons"
+},
+{
+"key": "Li_J_2025_Curr_Biol_preprint",
+"paper": "Li J et al. 2025 Curr Biol (preprint)",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cub.2025.04.035",
+"area": "TASTE",
+"part": "1",
+"expect": "taste-circuit imaging compared with connectome"
+},
+{
+"key": "Feng_2014_Neuron",
+"paper": "Feng et al. 2014 Neuron",
+"group": "1",
+"prio": "C",
+"doi": "10.1016/j.neuron.2014.05.017",
+"area": "SOCIAL",
+"part": "1",
+"expect": "SAG neurons (VNC cell bodies; check)"
+},
+{
+"key": "Kohatsu_2011_Neuron",
+"paper": "Kohatsu et al. 2011 Neuron",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.neuron.2010.12.017",
+"area": "SOCIAL",
+"part": "1",
+"expect": "female contact activates P1"
+},
+{
+"key": "Guo_2018_Neuron",
+"paper": "Guo et al. 2018 Neuron",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.neuron.2018.09.002",
+"area": "CLOCK",
+"part": "1",
+"expect": "DN1 -> TuBu output"
+},
+{
+"key": "Lamaze_2018_Curr_Biol",
+"paper": "Lamaze et al. 2018 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2018.07.024",
+"area": "CLOCK",
+"part": "1",
+"expect": "DN1p -> TuBu wake circuit"
+},
+{
+"key": "Vaughan_2014_Curr_Biol",
+"paper": "Vaughan et al. 2014 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2014.03.048",
+"area": "MECH",
+"part": "1",
+"expect": "song detection pathways"
+},
+{
+"key": "Randel_2025_bioRxiv",
+"paper": "Randel et al. 2025 bioRxiv",
+"group": "1",
+"prio": "B",
+"doi": "10.1101/2025.09.25.678485",
+"area": "WB",
+"part": "2",
+"expect": "brain-wide imaging + EM"
+},
+{
+"key": "Deng_2019_Neuron",
+"paper": "Deng et al. 2019 Neuron",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.neuron.2019.01.045",
+"area": "MOL",
+"part": "2",
+"expect": "chemoconnectomics: transmitter and receptor knock-ins"
+},
+{
+"key": "Janssens_2022_Nature_preprint",
+"paper": "Janssens et al. 2022 Nature (preprint)",
+"group": "1",
+"prio": "B",
+"doi": "10.1038/s41586-021-04262-z",
+"area": "MOL",
+"part": "2",
+"expect": "brain gene regulation atlas"
+},
+{
+"key": "Kondo_2020_Cell_Rep",
+"paper": "Kondo et al. 2020 Cell Rep",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.celrep.2019.12.018",
+"area": "MOL",
+"part": "2",
+"expect": "tagged receptors across brain"
+},
+{
+"key": "Kurmangaliyev_2020_Neuron",
+"paper": "Kurmangaliyev et al. 2020 Neuron",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.neuron.2020.10.006",
+"area": "MOL",
+"part": "2",
+"expect": "visual system transcriptional programs"
+},
+{
+"key": "Wu_CL_2011_Curr_Biol",
+"paper": "Wu CL et al. 2011 Curr Biol",
+"group": "1",
+"prio": "A",
+"doi": "10.1016/j.cub.2011.02.041",
+"area": "GJ",
+"part": "2",
+"expect": "APL-DPM heterotypic gap junctions"
+},
+{
+"key": "Lima_and_Miesenböck_2005_Cell",
+"paper": "Lima & Miesenböck 2005 Cell",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cell.2005.02.004",
+"area": "OPTO",
+"part": "2",
+"expect": "P2X2 activation"
+},
+{
+"key": "Mohammad_2017_Nat_Methods_preprint",
+"paper": "Mohammad et al. 2017 Nat Methods (preprint)",
+"group": "1",
+"prio": "C",
+"doi": "10.1038/nmeth.4148",
+"area": "OPTO",
+"part": "2",
+"expect": "GtACR inhibition"
+},
+{
+"key": "Joesch_2008_Curr_Biol",
+"paper": "Joesch et al. 2008 Curr Biol",
+"group": "1",
+"prio": "B",
+"doi": "10.1016/j.cub.2008.02.022",
+"area": "MEMB",
+"part": "2",
+"expect": "LPTC response properties"
+},
+{
+"key": "PMCHTML_3A_Coates_2017_J_Neurosci_PMC5546105",
+"paper": "Coates et al. 2017 J Neurosci",
+"group": "3A",
+"prio": "A",
+"doi": "10.1523/JNEUROSCI.0192-17.2017",
+"area": "AL",
+"part": "1",
+"expect": "CSD activation -> LN/PN responses"
+},
+{
+"key": "Kazama_and_Wilson_2008_Neuron",
+"paper": "Kazama & Wilson 2008 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2008.02.030",
+"area": "AL",
+"part": "1+2",
+"expect": "ORN->PN synaptic strength, PN membrane properties"
+},
+{
+"key": "Kim_HS_2025_Curr_Biol",
+"paper": "Kim HS et al. 2025 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2025.05.051",
+"area": "AL",
+"part": "1+2",
+"expect": "divergent synaptic dynamics in olfactory circuit"
+},
+{
+"key": "Liu_and_Wilson_2013_PNAS",
+"paper": "Liu & Wilson 2013 PNAS",
+"group": "3A",
+"prio": "A",
+"doi": "10.1073/pnas.1220560110",
+"area": "AL",
+"part": "1+2",
+"expect": "glutamatergic LNs inhibit PNs via GluCl"
+},
+{
+"key": "Olsen_and_Wilson_2008_Nature",
+"paper": "Olsen & Wilson 2008 Nature",
+"group": "3A",
+"prio": "A",
+"doi": "10.1038/nature06864",
+"area": "AL",
+"part": "1+2",
+"expect": "lateral presynaptic inhibition, GABA-B on ORN terminals"
+},
+{
+"key": "PMCHTML_3A_Olsen_2007_Neuron_PMC2048819",
+"paper": "Olsen et al. 2007 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2007.03.010",
+"area": "AL",
+"part": "1",
+"expect": "ORN input to one glomerulus -> PNs of other glomeruli (lateral excitation)"
+},
+{
+"key": "Taisz_2023_Cell",
+"paper": "Taisz et al. 2023 Cell",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cell.2023.04.038",
+"area": "AL",
+"part": "1",
+"expect": "lLN2/LH neurons, position vs identity"
+},
+{
+"key": "Yaksi_and_Wilson_2010_Neuron",
+"paper": "Yaksi & Wilson 2010 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2010.08.041",
+"area": "AL",
+"part": "1+2",
+"expect": "electrical coupling between PNs/LNs"
+},
+{
+"key": "Dolan_2018_Neuron",
+"paper": "Dolan et al. 2018 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2018.08.037",
+"area": "LH",
+"part": "1",
+"expect": "MBON -> LHN connection"
+},
+{
+"key": "Fişek_and_Wilson_2014_Nat_Neurosci",
+"paper": "Fişek & Wilson 2014 Nat Neurosci",
+"group": "3A",
+"prio": "A",
+"doi": "10.1038/nn.3613",
+"area": "LH",
+"part": "1+2",
+"expect": "PN -> LHN connectivity, whole-cell"
+},
+{
+"key": "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793",
+"paper": "Jeanne & Wilson 2015 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2015.10.018",
+"area": "LH",
+"part": "1+2",
+"expect": "PN -> LHN convergence, synaptic strength"
+},
+{
+"key": "Jeanne_2018_Neuron",
+"paper": "Jeanne et al. 2018 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2018.05.011",
+"area": "LH",
+"part": "1",
+"expect": "glomerulus -> LHN connectivity map"
+},
+{
+"key": "Kohl_2013_Cell",
+"paper": "Kohl et al. 2013 Cell",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cell.2013.11.025",
+"area": "LH",
+"part": "1",
+"expect": "cVA -> DA1 PN -> sex-specific LHNs"
+},
+{
+"key": "Liang_2013_Neuron",
+"paper": "Liang et al. 2013 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2013.06.014",
+"area": "LH",
+"part": "1",
+"expect": "GABAergic PNs inhibit LHNs"
+},
+{
+"key": "Wang_K_2014_PNAS",
+"paper": "Wang K et al. 2014 PNAS",
+"group": "3A",
+"prio": "A",
+"doi": "10.1073/pnas.1317911111",
+"area": "LH",
+"part": "1",
+"expect": "inhibitory PNs, opposite polarity"
+},
+{
+"key": "Cohn_2015_Cell",
+"paper": "Cohn et al. 2015 Cell",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cell.2015.11.019",
+"area": "MB",
+"part": "1",
+"expect": "DAN activation -> MBON responses"
+},
+{
+"key": "Hige_2015_Neuron",
+"paper": "Hige et al. 2015 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2015.11.003",
+"area": "MB",
+"part": "1+2",
+"expect": "DAN-induced KC->MBON plasticity, whole-cell"
+},
+{
+"key": "PMCHTML_3A_Pavlowsky_2018_Curr_Biol_PMC5988562",
+"paper": "Pavlowsky et al. 2018 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2018.04.040",
+"area": "MB",
+"part": "1",
+"expect": "GABAergic feedback onto DANs"
+},
+{
+"key": "Sayin_2019_Neuron",
+"paper": "Sayin et al. 2019 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2019.07.028",
+"area": "MB",
+"part": "1",
+"expect": "MBON/DAN circuit in hungry flies"
+},
+{
+"key": "Ho_2022_Curr_Biol",
+"paper": "Ho et al. 2022 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2022.09.048",
+"area": "SLEEP",
+"part": "1",
+"expect": "sleep-need changes in functional connectivity"
+},
+{
+"key": "Frighetto_2026_Curr_Biol",
+"paper": "Frighetto et al. 2026 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2026.09.060",
+"area": "VIS",
+"part": "1+2",
+"expect": "electrical synapses in orientation behavior"
+},
+{
+"key": "Mauss_2014_J_Neurosci",
+"paper": "Mauss et al. 2014 J Neurosci",
+"group": "3A",
+"prio": "A",
+"doi": "10.1523/JNEUROSCI.3938-13.2014",
+"area": "VIS",
+"part": "1",
+"expect": "T4/T5 activation -> LPTCs"
+},
+{
+"key": "Snell_2022_Curr_Biol",
+"paper": "Snell et al. 2022 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2022.07.048",
+"area": "TASTE",
+"part": "1",
+"expect": "second-order gustatory neurons, tastants"
+},
+{
+"key": "Clowney_2015_Neuron",
+"paper": "Clowney et al. 2015 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2015.07.025",
+"area": "SOCIAL",
+"part": "1",
+"expect": "chemosensory pathways -> P1"
+},
+{
+"key": "Hindmarsh_Sten_2021_Nature",
+"paper": "Hindmarsh Sten et al. 2021 Nature",
+"group": "3A",
+"prio": "A",
+"doi": "10.1038/s41586-021-03714-w",
+"area": "SOCIAL",
+"part": "1",
+"expect": "P1 activation gates LC10a"
+},
+{
+"key": "Jung_2020_Neuron",
+"paper": "Jung et al. 2020 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2019.10.028",
+"area": "SOCIAL",
+"part": "1",
+"expect": "P1 -> pCd integrator"
+},
+{
+"key": "Wang_F_2020_Nature",
+"paper": "Wang F et al. 2020 Nature",
+"group": "3A",
+"prio": "A",
+"doi": "10.1038/s41586-020-2055-9",
+"area": "SOCIAL",
+"part": "1",
+"expect": "SAG -> pC1 -> oviDN"
+},
+{
+"key": "PMCHTML_3A_Liang_2017_Neuron_PMC5502710",
+"paper": "Liang et al. 2017 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2017.05.007",
+"area": "CLOCK",
+"part": "1",
+"expect": "suppressive signals between clock groups"
+},
+{
+"key": "Liang_2019_Neuron",
+"paper": "Liang et al. 2019 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2019.03.028",
+"area": "CLOCK",
+"part": "1",
+"expect": "M/E pacemakers -> dopamine relay"
+},
+{
+"key": "Muraro_2015_J_Neurosci",
+"paper": "Muraro et al. 2015 J Neurosci",
+"group": "3A",
+"prio": "A",
+"doi": "10.1523/JNEUROSCI.1571-15.2015",
+"area": "CLOCK",
+"part": "1",
+"expect": "visual ACh -> l-LNv, whole-cell"
+},
+{
+"key": "Yao_2012_J_Neurophysiol",
+"paper": "Yao et al. 2012 J Neurophysiol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1152/jn.00110.2012",
+"area": "CLOCK",
+"part": "1+2",
+"expect": "P2X2 activation of clock neuron groups + GCaMP in other clock groups (functional connectivity map); P2X2 dose-response"
+},
+{
+"key": "Alpert_2020_Curr_Biol",
+"paper": "Alpert et al. 2020 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2020.04.038",
+"area": "THERMO",
+"part": "1",
+"expect": "absolute cold circuit"
+},
+{
+"key": "Alpert_2022_Curr_Biol",
+"paper": "Alpert et al. 2022 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2022.07.060",
+"area": "THERMO",
+"part": "1",
+"expect": "hot thermometer circuit"
+},
+{
+"key": "Frank_2015_Nature",
+"paper": "Frank et al. 2015 Nature",
+"group": "3A",
+"prio": "A",
+"doi": "10.1038/nature14284",
+"area": "THERMO",
+"part": "1",
+"expect": "hot/cold receptor -> thermosensory PNs"
+},
+{
+"key": "PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489",
+"paper": "Frank et al. 2017 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2017.06.077",
+"area": "THERMO",
+"part": "1",
+"expect": "temperature + humidity PNs"
+},
+{
+"key": "Suver_2019_Neuron",
+"paper": "Suver et al. 2019 Neuron",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.neuron.2019.03.012",
+"area": "MECH",
+"part": "1",
+"expect": "wind direction: APN, WPN, WED neurons"
+},
+{
+"key": "Mann_2017_Curr_Biol",
+"paper": "Mann et al. 2017 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2017.06.076",
+"area": "WB",
+"part": "2",
+"expect": "whole-brain imaging, functional network"
+},
+{
+"key": "Turner_2021_Curr_Biol",
+"paper": "Turner et al. 2021 Curr Biol",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cub.2021.03.004",
+"area": "WB",
+"part": "2",
+"expect": "connectome vs resting-state FC"
+},
+{
+"key": "Davie_2018_Cell",
+"paper": "Davie et al. 2018 Cell",
+"group": "3A",
+"prio": "A",
+"doi": "10.1016/j.cell.2018.05.057",
+"area": "MOL",
+"part": "2",
+"expect": "adult brain scRNA atlas"
+},
+{
+"key": "Li_H_2022_Science",
+"paper": "Li H et al. 2022 Science",
+"group": "3A",
+"prio": "A",
+"doi": "10.1126/science.abk2432",
+"area": "MOL",
+"part": "2",
+"expect": "Fly Cell Atlas"
+},
+{
+"key": "Gouwens_and_Wilson_2009_J_Neurosci",
+"paper": "Gouwens & Wilson 2009 J Neurosci",
+"group": "3A",
+"prio": "A",
+"doi": "10.1523/JNEUROSCI.0764-09.2009",
+"area": "MEMB",
+"part": "2",
+"expect": "PN membrane properties, cable/spike propagation"
+},
+{
+"key": "Bhandawat_2007_Nat_Neurosci",
+"paper": "Bhandawat et al. 2007 Nat Neurosci",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/nn1976",
+"area": "AL",
+"part": "1",
+"expect": "ORN vs PN odor responses"
+},
+{
+"key": "Hong_and_Wilson_2015_Neuron",
+"paper": "Hong & Wilson 2015 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2014.12.040",
+"area": "AL",
+"part": "1",
+"expect": "glomeruli differ in inhibition"
+},
+{
+"key": "PMCHTML_3B_Hu_2010_PNAS_PMC2890443",
+"paper": "Hu et al. 2010 PNAS",
+"group": "3B",
+"prio": "B",
+"doi": "10.1073/pnas.0914912107",
+"area": "AL",
+"part": "1",
+"expect": "MB feedback to AL"
+},
+{
+"key": "Nagel_and_Wilson_2016_J_Neurosci",
+"paper": "Nagel & Wilson 2016 J Neurosci",
+"group": "3B",
+"prio": "B",
+"doi": "10.1523/JNEUROSCI.3887-15.2016",
+"area": "AL",
+"part": "1",
+"expect": "LN population dynamics"
+},
+{
+"key": "Root_2008_Neuron",
+"paper": "Root et al. 2008 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2008.07.003",
+"area": "AL",
+"part": "1+2",
+"expect": "GABA-B presynaptic gain control"
+},
+{
+"key": "Salman_2026_J_Neurophysiol",
+"paper": "Salman et al. 2026 J Neurophysiol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1152/jn.00571.2025",
+"area": "AL",
+"part": "1",
+"expect": "serotonin neuron inhibitory subnetwork"
+},
+{
+"key": "Shang_2007_Cell",
+"paper": "Shang et al. 2007 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2006.12.034",
+"area": "AL",
+"part": "1",
+"expect": "excitatory local circuits"
+},
+{
+"key": "Suzuki_2020_Curr_Biol",
+"paper": "Suzuki et al. 2020 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2020.01.018",
+"area": "AL",
+"part": "1",
+"expect": "interneurons signal basal serotonin"
+},
+{
+"key": "Wilson_and_Laurent_2005_J_Neurosci",
+"paper": "Wilson & Laurent 2005 J Neurosci",
+"group": "3B",
+"prio": "B",
+"doi": "10.1523/JNEUROSCI.2070-05.2005",
+"area": "AL",
+"part": "1+2",
+"expect": "GABA-A vs GABA-B in AL"
+},
+{
+"key": "Awata_2019_PNAS",
+"paper": "Awata et al. 2019 PNAS",
+"group": "3B",
+"prio": "B",
+"doi": "10.1073/pnas.1901292116",
+"area": "MB",
+"part": "1",
+"expect": "MB parallel circuits linking neuron"
+},
+{
+"key": "Handler_2019_Cell",
+"paper": "Handler et al. 2019 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2019.05.040",
+"area": "MB",
+"part": "1",
+"expect": "dopamine receptor timing"
+},
+{
+"key": "Hattori_2017_Cell",
+"paper": "Hattori et al. 2017 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2017.04.028",
+"area": "MB",
+"part": "1",
+"expect": "novelty, MBON-a'3"
+},
+{
+"key": "Liu_Q_2017_Science",
+"paper": "Liu Q et al. 2017 Science",
+"group": "3B",
+"prio": "B",
+"doi": "10.1126/science.aal3245",
+"area": "MB",
+"part": "1",
+"expect": "DA circuit for protein hunger"
+},
+{
+"key": "Manoim_2022_Curr_Biol",
+"paper": "Manoim et al. 2022 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2022.09.007",
+"area": "MB",
+"part": "1",
+"expect": "lateral axonal modulation in KCs"
+},
+{
+"key": "Otto_2020_Curr_Biol",
+"paper": "Otto et al. 2020 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2020.05.077",
+"area": "MB",
+"part": "1",
+"expect": "DAN input connectivity"
+},
+{
+"key": "Fisher_2019_Nature",
+"paper": "Fisher et al. 2019 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/s41586-019-1772-4",
+"area": "CX",
+"part": "1",
+"expect": "ring neurons -> EPG remapping"
+},
+{
+"key": "Green_2017_Nature",
+"paper": "Green et al. 2017 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/nature22343",
+"area": "CX",
+"part": "1",
+"expect": "angular integration circuit"
+},
+{
+"key": "Ishida_2026_Cell",
+"paper": "Ishida et al. 2026 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2025.11.040",
+"area": "CX",
+"part": "1",
+"expect": "CX vector inversion"
+},
+{
+"key": "Lu_2022_Nature",
+"paper": "Lu et al. 2022 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/s41586-021-04191-x",
+"area": "CX",
+"part": "1",
+"expect": "PFN body- to world-centric"
+},
+{
+"key": "Lyu_2022_Nature",
+"paper": "Lyu et al. 2022 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/s41586-021-04067-0",
+"area": "CX",
+"part": "1",
+"expect": "PFN travelling direction"
+},
+{
+"key": "Okubo_2020_Neuron",
+"paper": "Okubo et al. 2020 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2020.06.022",
+"area": "CX",
+"part": "1",
+"expect": "wind compass network"
+},
+{
+"key": "Omoto_2017_Curr_Biol",
+"paper": "Omoto et al. 2017 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2017.02.063",
+"area": "CX",
+"part": "1",
+"expect": "visual input to CX"
+},
+{
+"key": "Liu_S_2016_Cell",
+"paper": "Liu S et al. 2016 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2016.04.013",
+"area": "SLEEP",
+"part": "1",
+"expect": "R5 sleep drive"
+},
+{
+"key": "Bidaye_2020_Neuron",
+"paper": "Bidaye et al. 2020 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2020.07.032",
+"area": "DN",
+"part": "1",
+"expect": "P9 / BPN walking"
+},
+{
+"key": "Croke_2026_Curr_Biol",
+"paper": "Croke et al. 2026 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2025.11.035",
+"area": "DN",
+"part": "1",
+"expect": "DNp03 saccade hub"
+},
+{
+"key": "Keleş_2020_Cell_Rep",
+"paper": "Keleş et al. 2020 Cell Rep",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.celrep.2020.01.061",
+"area": "VIS",
+"part": "1",
+"expect": "inhibitory interactions onto LC11"
+},
+{
+"key": "Cheriyamkunnel_2021_Curr_Biol",
+"paper": "Cheriyamkunnel et al. 2021 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2021.07.029",
+"area": "TASTE",
+"part": "1",
+"expect": "feeding vs sex choice neuron"
+},
+{
+"key": "Harris_2015_Neuron",
+"paper": "Harris et al. 2015 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2015.05.026",
+"area": "TASTE",
+"part": "1",
+"expect": "taste modality representations in SEZ"
+},
+{
+"key": "Jourjine_2016_Cell",
+"paper": "Jourjine et al. 2016 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2016.06.046",
+"area": "TASTE",
+"part": "1",
+"expect": "ISNs, hunger and thirst"
+},
+{
+"key": "Mann_2013_Neuron",
+"paper": "Mann et al. 2013 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2013.06.018",
+"area": "TASTE",
+"part": "1",
+"expect": "feeding vs locomotion interneurons"
+},
+{
+"key": "Oh_2021_Neuron",
+"paper": "Oh et al. 2021 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2021.04.028",
+"area": "TASTE",
+"part": "1",
+"expect": "stomach stretch -> brain nutrient sensor"
+},
+{
+"key": "Pool_2014_Neuron",
+"paper": "Pool et al. 2014 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2014.05.006",
+"area": "TASTE",
+"part": "1",
+"expect": "GABAergic feeding restraint neurons"
+},
+{
+"key": "Talay_2017_Neuron",
+"paper": "Talay et al. 2017 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2017.10.011",
+"area": "TASTE",
+"part": "1",
+"expect": "trans-Tango second-order taste neurons"
+},
+{
+"key": "Yao_and_Scott_2022_Neuron",
+"paper": "Yao & Scott 2022 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2021.12.028",
+"area": "TASTE",
+"part": "1",
+"expect": "serotonergic neurons and taste"
+},
+{
+"key": "Yapici_2016_Cell",
+"paper": "Yapici et al. 2016 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2016.02.061",
+"area": "TASTE",
+"part": "1",
+"expect": "IN1 ingestion neurons"
+},
+{
+"key": "Chiu_2021_Cell",
+"paper": "Chiu et al. 2021 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2020.11.048",
+"area": "SOCIAL",
+"part": "1",
+"expect": "aggression circuit logic"
+},
+{
+"key": "Deutsch_2019_Curr_Biol",
+"paper": "Deutsch et al. 2019 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2019.08.008",
+"area": "SOCIAL",
+"part": "1",
+"expect": "shared song detector neurons"
+},
+{
+"key": "Hindmarsh_Sten_2025_Cell",
+"paper": "Hindmarsh Sten et al. 2025 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2025.01.008",
+"area": "SOCIAL",
+"part": "1",
+"expect": "male-male interactions"
+},
+{
+"key": "Mabuchi_2023_Curr_Biol",
+"paper": "Mabuchi et al. 2023 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2023.08.034",
+"area": "SOCIAL",
+"part": "1",
+"expect": "GABAergic visual feedback neurons"
+},
+{
+"key": "Watanabe_2017_Neuron",
+"paper": "Watanabe et al. 2017 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2017.08.017",
+"area": "SOCIAL",
+"part": "1",
+"expect": "aggression circuit node"
+},
+{
+"key": "Barber_2021_PNAS",
+"paper": "Barber et al. 2021 PNAS",
+"group": "3B",
+"prio": "B",
+"doi": "10.1073/pnas.2019826118",
+"area": "CLOCK",
+"part": "1",
+"expect": "clock -> IPC signals"
+},
+{
+"key": "Cavanaugh_2014_Cell",
+"paper": "Cavanaugh et al. 2014 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2014.02.024",
+"area": "CLOCK",
+"part": "1",
+"expect": "DN1 -> DH44 output"
+},
+{
+"key": "King_2017_Curr_Biol",
+"paper": "King et al. 2017 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2017.05.089",
+"area": "CLOCK",
+"part": "1",
+"expect": "peptidergic clock output circuit"
+},
+{
+"key": "Liang_2016_Science",
+"paper": "Liang et al. 2016 Science",
+"group": "3B",
+"prio": "B",
+"doi": "10.1126/science.aad3997",
+"area": "CLOCK",
+"part": "1",
+"expect": "clock neuron Ca rhythms"
+},
+{
+"key": "Liang_2023_Curr_Biol",
+"paper": "Liang et al. 2023 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2022.12.025",
+"area": "CLOCK",
+"part": "1",
+"expect": "downstream clock targets"
+},
+{
+"key": "Tabuchi_2018_Cell",
+"paper": "Tabuchi et al. 2018 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2018.09.016",
+"area": "CLOCK",
+"part": "1+2",
+"expect": "DN1p firing patterns"
+},
+{
+"key": "Marin_2020_Curr_Biol",
+"paper": "Marin et al. 2020 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2020.06.028",
+"area": "THERMO",
+"part": "1",
+"expect": "thermo/hygro neurons, connectome + imaging"
+},
+{
+"key": "Azevedo_and_Wilson_2017_Neuron",
+"paper": "Azevedo & Wilson 2017 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2017.09.004",
+"area": "MECH",
+"part": "1+2",
+"expect": "JO -> central mechanosensory neurons"
+},
+{
+"key": "Baker_2022_Curr_Biol",
+"paper": "Baker et al. 2022 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2022.06.019",
+"area": "MECH",
+"part": "1",
+"expect": "song feature detection network"
+},
+{
+"key": "Chang_2016_Neuron",
+"paper": "Chang et al. 2016 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2016.09.059",
+"area": "MECH",
+"part": "1",
+"expect": "opponent mechanosensory channels"
+},
+{
+"key": "Kim_H_2020_J_Comp_Neurol",
+"paper": "Kim H et al. 2020 J Comp Neurol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1002/cne.24877",
+"area": "MECH",
+"part": "1",
+"expect": "JO -> GF and song relay (EM + function)"
+},
+{
+"key": "Lehnert_2013_Neuron",
+"paper": "Lehnert et al. 2013 Neuron",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.neuron.2012.11.030",
+"area": "MECH",
+"part": "1",
+"expect": "JO -> central auditory neurons"
+},
+{
+"key": "Pacheco_2021_Nat_Neurosci",
+"paper": "Pacheco et al. 2021 Nat Neurosci",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/s41593-020-00743-y",
+"area": "MECH",
+"part": "1+2",
+"expect": "brain-wide auditory activity"
+},
+{
+"key": "Patella_and_Wilson_2018_Curr_Biol",
+"paper": "Patella & Wilson 2018 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2018.02.074",
+"area": "MECH",
+"part": "1",
+"expect": "mechanosensory feature maps"
+},
+{
+"key": "Yoshikawa_2024_Curr_Biol",
+"paper": "Yoshikawa et al. 2024 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2024.04.003",
+"area": "MECH",
+"part": "1",
+"expect": "mechanosensory and command grooming"
+},
+{
+"key": "Tadres_2025_Genetics",
+"paper": "Tadres et al. 2025 Genetics",
+"group": "3B",
+"prio": "B",
+"doi": "10.1093/genetics/iyaf174",
+"area": "METHOD",
+"part": "1+2",
+"expect": "no-Gal4 control; caveats for imaging rows"
+},
+{
+"key": "Brezovec_2024_Curr_Biol",
+"paper": "Brezovec et al. 2024 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2023.12.063",
+"area": "WB",
+"part": "2",
+"expect": "brain-wide locomotion dynamics"
+},
+{
+"key": "Mann_2021_Nature",
+"paper": "Mann et al. 2021 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/s41586-021-03497-0",
+"area": "WB",
+"part": "2",
+"expect": "brain-wide activity and behavior"
+},
+{
+"key": "Li_H_2017_Cell",
+"paper": "Li H et al. 2017 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2017.10.019",
+"area": "MOL",
+"part": "2",
+"expect": "PN scRNA"
+},
+{
+"key": "Hamada_2008_Nature",
+"paper": "Hamada et al. 2008 Nature",
+"group": "3B",
+"prio": "B",
+"doi": "10.1038/nature07001",
+"area": "OPTO",
+"part": "2",
+"expect": "TrpA1 temperature activation"
+},
+{
+"key": "Cao_and_Nitabach_2008_J_Neurosci",
+"paper": "Cao & Nitabach 2008 J Neurosci",
+"group": "3B",
+"prio": "B",
+"doi": "10.1523/JNEUROSCI.1503-08.2008",
+"area": "MEMB",
+"part": "2",
+"expect": "l-LNv excitability across day"
+},
+{
+"key": "Flourakis_2015_Cell",
+"paper": "Flourakis et al. 2015 Cell",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cell.2015.07.036",
+"area": "MEMB",
+"part": "2",
+"expect": "DN1p membrane / firing across day"
+},
+{
+"key": "Sheeba_2008_Curr_Biol",
+"paper": "Sheeba et al. 2008 Curr Biol",
+"group": "3B",
+"prio": "B",
+"doi": "10.1016/j.cub.2008.08.033",
+"area": "MEMB",
+"part": "2",
+"expect": "l-LNv firing, membrane"
+},
+{
+"key": "Ahmed_2023_Curr_Biol",
+"paper": "Ahmed et al. 2023 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2023.05.064",
+"area": "MB",
+"part": "1",
+"expect": "KC input density"
+},
+{
+"key": "Nuñez_2026_Curr_Biol",
+"paper": "Nuñez et al. 2026 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2026.09.057",
+"area": "MB",
+"part": "1",
+"expect": "alcohol reward parallel circuit"
+},
+{
+"key": "Zeng_2023_Neuron",
+"paper": "Zeng et al. 2023 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2022.12.034",
+"area": "MB",
+"part": "1",
+"expect": "local 5-HT signaling"
+},
+{
+"key": "Erickson_2026_Curr_Biol",
+"paper": "Erickson et al. 2026 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2026.10.049",
+"area": "DN",
+"part": "1",
+"expect": "altitude control circuit"
+},
+{
+"key": "Ros_2024_Curr_Biol",
+"paper": "Ros et al. 2024 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2023.12.047",
+"area": "DN",
+"part": "1",
+"expect": "spontaneous flight turns"
+},
+{
+"key": "Schnell_2017_Curr_Biol",
+"paper": "Schnell et al. 2017 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2017.03.004",
+"area": "DN",
+"part": "1",
+"expect": "DN for rapid steering"
+},
+{
+"key": "Suver_2016_J_Neurosci",
+"paper": "Suver et al. 2016 J Neurosci",
+"group": "3C",
+"prio": "C",
+"doi": "10.1523/JNEUROSCI.2277-16.2016",
+"area": "DN",
+"part": "1",
+"expect": "descending visual interneurons"
+},
+{
+"key": "Fujiwara_2022_Neuron",
+"paper": "Fujiwara et al. 2022 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2022.04.008",
+"area": "VIS",
+"part": "1",
+"expect": "walking recruits HS cells"
+},
+{
+"key": "Tanaka_and_Clark_2020_Curr_Biol",
+"paper": "Tanaka & Clark 2020 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2020.04.068",
+"area": "VIS",
+"part": "1",
+"expect": "LC11 / freezing"
+},
+{
+"key": "Gordon_and_Scott_2009_Neuron",
+"paper": "Gordon & Scott 2009 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2008.12.033",
+"area": "TASTE",
+"part": "1",
+"expect": "taste motor control"
+},
+{
+"key": "Zhang_SX_2025_Nature",
+"paper": "Zhang SX et al. 2025 Nature",
+"group": "3C",
+"prio": "C",
+"doi": "10.1038/s41586-024-08164-8",
+"area": "TASTE",
+"part": "1",
+"expect": "neuropeptide satiation signals"
+},
+{
+"key": "Alekseyenko_2019_Curr_Biol",
+"paper": "Alekseyenko et al. 2019 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2019.05.070",
+"area": "SOCIAL",
+"part": "1",
+"expect": "serotonergic aggression circuit"
+},
+{
+"key": "Parisky_2008_Neuron",
+"paper": "Parisky et al. 2008 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2008.10.042",
+"area": "CLOCK",
+"part": "1",
+"expect": "PDF cells GABA-responsive"
+},
+{
+"key": "Schlichting_2016_J_Neurosci",
+"paper": "Schlichting et al. 2016 J Neurosci",
+"group": "3C",
+"prio": "C",
+"doi": "10.1523/jneurosci.0992-16.2016",
+"area": "CLOCK",
+"part": "1",
+"expect": "clock network entrainment"
+},
+{
+"key": "Schwarz_2021_PNAS",
+"paper": "Schwarz et al. 2021 PNAS",
+"group": "3C",
+"prio": "C",
+"doi": "10.1073/pnas.2111183118",
+"area": "CLOCK",
+"part": "1",
+"expect": "Hugin neurons, sleep and clock"
+},
+{
+"key": "Shang_2008_PNAS",
+"paper": "Shang et al. 2008 PNAS",
+"group": "3C",
+"prio": "C",
+"doi": "10.1073/pnas.0809577105",
+"area": "CLOCK",
+"part": "1",
+"expect": "light arousal and l-LNvs"
+},
+{
+"key": "Gallio_2011_Cell",
+"paper": "Gallio et al. 2011 Cell",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cell.2011.01.028",
+"area": "THERMO",
+"part": "1",
+"expect": "temperature coding (sensory level)"
+},
+{
+"key": "Liu_J_2023_Curr_Biol",
+"paper": "Liu J et al. 2023 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2023.04.055",
+"area": "THERMO",
+"part": "1",
+"expect": "brain heat-sensitive neurons"
+},
+{
+"key": "Clemens_2015_Neuron",
+"paper": "Clemens et al. 2015 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2015.08.014",
+"area": "MECH",
+"part": "1",
+"expect": "auditory codes"
+},
+{
+"key": "Mamiya_and_Dickinson_2015_J_Neurosci",
+"paper": "Mamiya & Dickinson 2015 J Neurosci",
+"group": "3C",
+"prio": "C",
+"doi": "10.1523/JNEUROSCI.0034-15.2015",
+"area": "MECH",
+"part": "1",
+"expect": "JO -> wing reflexes"
+},
+{
+"key": "Diao_2015_Cell_Rep",
+"paper": "Diao et al. 2015 Cell Rep",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.celrep.2015.01.059",
+"area": "MOL",
+"part": "2",
+"expect": "transmitter-specific drivers"
+},
+{
+"key": "Konstantinides_2018_Cell",
+"paper": "Konstantinides et al. 2018 Cell",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cell.2018.05.021",
+"area": "MOL",
+"part": "2",
+"expect": "optic lobe neuron transcriptomes"
+},
+{
+"key": "Miyashita_2012_Neuron",
+"paper": "Miyashita et al. 2012 Neuron",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.neuron.2012.03.039",
+"area": "MOL",
+"part": "2",
+"expect": "NMDA receptors in MB"
+},
+{
+"key": "Dawydow_2014_PNAS",
+"paper": "Dawydow et al. 2014 PNAS",
+"group": "3C",
+"prio": "C",
+"doi": "10.1073/pnas.1408269111",
+"area": "OPTO",
+"part": "2",
+"expect": "ChR2-XXL"
+},
+{
+"key": "Feng_2018_J_Neurosci",
+"paper": "Feng et al. 2018 J Neurosci",
+"group": "3C",
+"prio": "C",
+"doi": "10.1523/jneurosci.0777-18.2018",
+"area": "MEMB",
+"part": "2",
+"expect": "Shal channels in clock neurons"
+},
+{
+"key": "Fernandez_Chiappe_2021_J_Neurosci",
+"paper": "Fernandez-Chiappe et al. 2021 J Neurosci",
+"group": "3C",
+"prio": "C",
+"doi": "10.1523/jneurosci.2322-20.2020",
+"area": "MEMB",
+"part": "2",
+"expect": "LNv bursting"
+},
+{
+"key": "Palacios_Castillo_2026_Curr_Biol",
+"paper": "Palacios Castillo et al. 2026 Curr Biol",
+"group": "3C",
+"prio": "C",
+"doi": "10.1016/j.cub.2026.07.076",
+"area": "OTHER",
+"part": "1",
+"expect": "octopamine/tyramine system"
+}
+]

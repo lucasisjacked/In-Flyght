@@ -13,3 +13,4 @@
 [fit7] v1_fold_franconville2018 generation 13 (stage 2): 250 s; losses 0.1330-0.2668
 [fit7] v1_fold_franconville2018 generation 14 (stage 2): 253 s; losses 0.1370-10.1470
 [fit7] v1_fold_franconville2018: resuming at generation 14
+[predict] circuits L4: 20/95

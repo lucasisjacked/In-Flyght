@@ -2,7 +2,14 @@
 
 Notes on where the project stands.
 
-Last updated: 2026-11-28 (session 5: Phase 7 version 1 built; fits running; the round-2 PDFs are not reachable yet)
+Last updated: 2026-12-02 (session 6: v1 chain resumed; waiting on the new training rows)
+
+## Session 6 (2026-12-02): resumed the v1 chain, waiting on the new rows
+
+- Branch `loving-euler-tsk439`. Lucas asked for the Phase 7 model to be as good as possible once the new training rows are ready. Those rows are not in the repo yet (`benchmark/round2_rows.csv` still has 18 rows, from the first pass).
+- Container was fresh: needed `pip install -r requirements.txt` (pyarrow was missing, so `get_data.sh` failed the first time) and `bash scripts/get_data.sh`.
+- Resumed `bash scripts/phase7_run_chain.sh` (v1 fold 1 was at generation 14 of 20; about 250 s per generation on 4 cores; the whole chain is roughly 4 more hours). v1 stays the pre-registered baseline from `results/phase7/protocol.md`.
+- Nothing in the model was changed this session. Any v2 change (more knobs, adaptation, bigger fits) needs a new protocol file committed before it is fitted, and a frozen split for the new rows first.
 
 ## Session 5 (2026-11-28): Phase 7 version 1
 

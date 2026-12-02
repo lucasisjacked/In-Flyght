@@ -1,0 +1,34 @@
+paper_key,item,what,result,status
+Root_2008_Neuron,Root_2008_Neuron_002,Fig. 4D-E control PN firing vs light intensity,"sign +1, include yes",resolved
+Fujiwara_2022_Neuron,Fujiwara_2022_Neuron_001,Fig. 7B HS-cell Vm on LAL-PS-ANcontra activation,"sign +1, include yes",resolved
+Kim_HS_2025_Curr_Biol,Kim_HS_2025_Curr_Biol_007,Fig. 5B bottom control LHN2 Vm during methyl acetate,"sign +1, include yes",resolved
+Liang_2019_Neuron,Liang_2019_Neuron_003,Fig. 7A-B EB-R2 after ATP in PPM3-EB>P2X2,"sign +1, include yes",resolved
+Liang_2019_Neuron,Liang_2019_Neuron_F01-F03,clock neurons after PPM3-EB activation (new rows),"sign 0, include check",resolved
+Bidaye_2020_Neuron,Bidaye_2020_Neuron_005,Fig. 3C LC10 -> P9,"sign 0, include yes",resolved
+Bidaye_2020_Neuron,Bidaye_2020_Neuron_003,Fig. 3C two LC11 lines,"sign +1, include check",resolved
+Bidaye_2020_Neuron,Bidaye_2020_Neuron_006,"pooled 'other LC classes' split into LC11-split, LC16, LC17","sign 0, include no",resolved
+Bidaye_2020_Neuron,Bidaye_2020_Neuron_F01-F03,"LC11-split, LC16, LC17 -> P9 (new rows)","sign 0 (F01 check, F02-F03 yes)",resolved
+Li_J_2025_Curr_Biol_preprint,Li_J_2025_Curr_Biol_preprint_011,"Fig. 6H peafowl sucrose response, starved vs refed","sign +1, include yes",resolved
+Yaksi_and_Wilson_2010_Neuron,Yaksi_and_Wilson_2010_Neuron_R06,"Fig. 8D-E fenchone, antennae removed -> VC1 PN","sign +1, include yes",resolved
+Cohn_2015_Cell,Cohn_2015_Cell_011,pooled over gamma-compartment DANs; split,"sign none, include no",resolved
+Cohn_2015_Cell,Cohn_2015_Cell_012,pooled over gamma-compartment DANs; split,"sign none, include no",resolved
+Cohn_2015_Cell,Cohn_2015_Cell_013,pooled over gamma-compartment DANs; split,"sign none, include no",resolved
+Cohn_2015_Cell,Cohn_2015_Cell_014,pooled over gamma-compartment DANs; split,"sign none, include no",resolved
+Cohn_2015_Cell,Cohn_2015_Cell_F01-F16,16 per-compartment rows from Fig. 3B-E (replace pooled rows 011-014),12 yes / 4 check... see rows,resolved
+Siju_2020_Curr_Biol,Siju_2020_Curr_Biol_002,Fig. 4B quinine vs sugar per compartment,"sign none, include no",resolved
+Siju_2020_Curr_Biol,Siju_2020_Curr_Biol_003,Fig. 2C cVA state space,"sign none, include no",resolved
+Pacheco_2021_Nat_Neurosci,Pacheco_2021_Nat_Neurosci_001,Ext. Data Fig. 4 sound -> GH146 PNs,"sign none, include no",resolved
+Pacheco_2021_Nat_Neurosci,Pacheco_2021_Nat_Neurosci_002,Ext. Data Fig. 4 sound -> OK107 KCs,"sign none, include no",resolved
+Tanaka_and_Clark_2020_Curr_Biol,Tanaka_and_Clark_2020_Curr_Biol_001,Fig. S5C is supplement-only,not resolved: needs the supplement (Document S1),needs file
+PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489,PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489_003,Fig. 3J R22C06 trace in humid air,not resolved: needs the PDF of Frank 2017 (PMC5600489),needs file
+PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489,PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489_004,Fig. 3J R24G07 trace in dry air,not resolved: needs the PDF of Frank 2017 (PMC5600489),needs file
+Joesch_2008_Curr_Biol,Joesch_2008_Curr_Biol_p02,lost minus sign in resting potential,confirmed -45 mV (-55 mV corrected),resolved
+Taisz_2023_Cell,Taisz_2023_Cell_p14,"ED50 panel labels F,G,H vs D,E,F","ORN 2.2, lPN 2.4, lvPN 1.5 mm (matched by RSE)",resolved
+Zhang_SX_2025_Nature,paper,wrong paper (mouse),"the candidate list's own DOI (10.1038/s41586-024-08164-8) is this mouse paper, so the list entry was mislabeled as a fly taste paper; nothing is missing unless Lucas knows which fly paper was meant",no fly paper to find
+Turner_Evans_2021_Neuron_correction_notice_only,paper,correction notice only,it corrects Table S1 of Turner-Evans 2020 (PEN2 LexA line is LexA-VT20739); the 2020 paper is on hand and was read; no data in the notice,no data
+Pulver_2009_J_Neurophysiol,paper,PDF never downloaded,"still needed: PMC2694103, PDF J00071-9.pdf",needs file
+Turner_Evans_2020_Neuron,p-values,lost minus signs in extracted p-values,"no row or parameter depends on them (the two p-values stored are decimals, 0.37 and 0.30)",no impact
+Ribeiro_2018_Cell,degree signs,lost degree signs,no row depends on them,no impact
+Marin_2020_Curr_Biol,Table 1 NT column,garbled table text,"not transcribed: lineage-based transmitter predictions for 52 PN types, not measurements; read from PDF Table 1 (pp. 6-8) if wanted",not done
+Clemens_2015_Neuron,"Table 1, Fig. S2",table/supplement missing from text,not read this session (Part 2 only paper),not done
+Yaksi_and_Wilson_2010_Neuron;Huang_2010_Neuron;Liang_2013_Neuron;Hong_and_Wilson_2015_Neuron;Awata_2019_PNAS;Siju_2020_Curr_Biol,supplement-only results,"Figs S1,S3,S4 / S3,S4 / S2,S5,S6 / Suppl. Table 1 / SI S3H,S6G / S5E-F",supplements are not in the PDFs; need the supplement files from Lucas,needs file

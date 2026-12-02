@@ -15,3 +15,7 @@ Access tiers in `candidates_round2.tsv`:
 - `NEED_PAYWALL`: no free copy found.
 
 Checks done: every DOI's first author and year matched OpenAlex (348 of 348; 4 flags were only accent or hyphen characters). Four random PMC AWS PDFs were opened and their first pages matched the article titles.
+
+## Text extraction and screen for row extraction (session 5, 2026-11-30)
+
+`extract_text.py` is copied into Lucas's `FlightCheck_papers` folder and run there (`python3 extract_text.py`; needs only `pdftotext`). For every PDF in `pdfs/` and every PMC `article.html` in `pmc/` it writes `text/<stem>.txt` (full text), `snippets/<stem>.md` (figure legends that mention activation or recording, plus Results sentences that mention both an activation method and a response, with page numbers) and `screen.csv` (keyword counts and an A/B/C category). It uses no model: the categories only set a reading order, and rows are written from the paper's own words, with quotes checked against `text/`. Paper text stays on Lucas's PC; `benchmark/round2_screen.csv` is the committed copy of `screen.csv`.

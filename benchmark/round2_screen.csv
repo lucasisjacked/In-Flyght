@@ -1,0 +1,169 @@
+stem,paper,group,priority,in_manifest,source,pages,chars,results_heading,n_legends,n_relevant_legends,act,rec,inh,null,exc,flywire,larva,adult,larval_flag,hit_sentences,snippet_chars,category
+Mauss_2014_J_Neurosci,Mauss et al. 2014 J Neurosci,3A,A,True,pdf,11,68267,True,1,0,45,8,79,1,65,0,2,0,False,37,12095,A_likely
+Hattori_2017_Cell,Hattori et al. 2017 Cell,3B,B,True,pdf,38,99163,True,7,2,26,9,76,0,7,0,0,1,False,25,13119,A_likely
+Jacobs_2024_Cell_Rep,Jacobs et al. 2024 Cell Rep,1,B,True,pdf,19,73273,True,6,3,6,4,70,3,34,2,0,6,False,26,16867,A_likely
+Inada_2017_Neuron,Inada et al. 2017 Neuron,1,B,True,pdf,17,73832,True,8,7,28,20,67,1,28,0,0,4,False,28,20984,A_likely
+Liang_2013_Neuron,Liang et al. 2013 Neuron,3A,A,True,pdf,28,73127,True,7,4,10,15,63,3,9,0,0,1,False,28,16932,A_likely
+Mohammad_2017_Nat_Methods_preprint,Mohammad et al. 2017 Nat Methods (preprint),1,C,True,pdf,25,71239,True,7,6,41,2,44,12,3,0,16,5,True,16,15535,A_likely
+Hong_and_Wilson_2015_Neuron,Hong & Wilson 2015 Neuron,3B,B,True,pdf,35,79741,True,9,6,13,31,48,2,38,0,1,0,False,18,12624,A_likely
+Root_2008_Neuron,Root et al. 2008 Neuron,3B,B,True,pdf,21,59022,True,7,1,5,16,43,2,0,0,0,1,False,16,9798,A_likely
+Oh_2021_Neuron,Oh et al. 2021 Neuron,3B,B,True,pdf,44,107596,True,8,3,5,24,43,2,38,0,3,21,False,9,8172,A_likely
+Nagel_and_Wilson_2016_J_Neurosci,Nagel & Wilson 2016 J Neurosci,3B,B,True,pdf,15,74300,True,8,7,18,56,42,0,71,0,1,2,False,9,14758,A_likely
+Yaksi_and_Wilson_2010_Neuron,Yaksi & Wilson 2010 Neuron,3A,A,True,pdf,26,73492,True,9,1,10,7,38,2,91,0,1,4,False,8,4286,A_likely
+Liu_and_Wilson_2013_PNAS,Liu & Wilson 2013 PNAS,3A,A,True,pdf,7,42921,True,7,6,18,22,39,1,27,0,1,2,False,5,9422,A_likely
+Huang_2010_Neuron,Huang et al. 2010 Neuron,1,A,True,pdf,14,60932,True,6,6,18,30,33,6,67,0,0,1,False,22,19238,A_likely
+Clowney_2015_Neuron,Clowney et al. 2015 Neuron,3A,A,True,pdf,31,70901,True,7,4,7,7,35,2,49,0,0,0,False,18,12291,A_likely
+Bohra_2018_Curr_Biol,Bohra et al. 2018 Curr Biol,1,A,True,pdf,17,64619,True,7,4,29,16,32,2,3,0,4,13,False,24,17200,A_likely
+Taisz_2023_Cell,Taisz et al. 2023 Cell,3A,A,True,pdf,42,148440,True,14,11,17,33,17,14,15,15,1,7,False,11,31820,A_likely
+Mauss_2015_Cell,Mauss et al. 2015 Cell,1,A,True,pdf,14,58358,True,7,5,10,7,30,1,21,0,0,0,False,5,12970,A_likely
+Sayin_2019_Neuron,Sayin et al. 2019 Neuron,3A,A,True,pdf,23,95845,True,7,5,42,10,29,1,2,1,2,8,False,14,13623,A_likely
+von_Reyn_2017_Neuron,von Reyn et al. 2017 Neuron,1,A,True,pdf,23,98699,True,8,4,27,13,28,2,46,0,2,0,False,8,10959,A_likely
+Cheriyamkunnel_2021_Curr_Biol,Cheriyamkunnel et al. 2021 Curr Biol,3B,B,True,pdf,21,87726,True,5,3,8,25,27,3,5,0,3,16,False,6,5158,A_likely
+Ishida_2026_Cell,Ishida et al. 2026 Cell,3B,B,True,pdf,53,152394,True,7,0,13,14,25,1,16,0,0,4,False,11,6428,A_likely
+Fişek_and_Wilson_2014_Nat_Neurosci,Fişek & Wilson 2014 Nat Neurosci,3A,A,True,pdf,28,72302,True,8,3,13,11,26,0,26,0,1,2,False,8,5104,A_likely
+Keleş_2020_Cell_Rep,Keleş et al. 2020 Cell Rep,3B,B,True,pdf,29,73269,True,4,0,8,8,21,5,19,1,0,1,False,5,3229,A_likely
+Mann_2013_Neuron,Mann et al. 2013 Neuron,3B,B,True,pdf,23,55778,True,7,1,8,5,23,2,2,0,3,8,False,14,8170,A_likely
+Pool_2014_Neuron,Pool et al. 2014 Neuron,3B,B,True,pdf,32,70040,True,8,1,9,11,20,5,9,0,1,3,False,10,6839,A_likely
+Fujiwara_2022_Neuron,Fujiwara et al. 2022 Neuron,3C,C,True,pdf,25,116663,True,8,3,15,10,23,1,23,0,0,1,False,4,7138,A_likely
+Croke_2026_Curr_Biol,Croke et al. 2026 Curr Biol,3B,B,True,pdf,43,108015,True,9,0,7,7,23,0,20,5,2,14,False,10,7155,A_likely
+Jones_2025_bioRxiv,Jones et al. 2025 bioRxiv,1,B,True,pdf,42,97652,True,6,3,38,20,21,0,23,1,47,3,True,22,14785,A_likely
+Salman_2026_J_Neurophysiol,Salman et al. 2026 J Neurophysiol,3B,B,True,pdf,35,99913,True,6,0,2,20,19,0,21,5,5,12,False,15,10420,A_likely
+Wang_F_2020_Nature,Wang F et al. 2020 Nature,3A,A,True,pdf,30,61853,False,4,1,8,8,17,1,13,0,3,3,False,11,6642,A_likely
+Mabuchi_2023_Curr_Biol,Mabuchi et al. 2023 Curr Biol,3B,B,True,pdf,43,96894,True,7,1,9,5,17,1,1,4,0,6,False,7,5038,A_likely
+Jung_2020_Neuron,Jung et al. 2020 Neuron,3A,A,True,pdf,35,85542,True,8,3,22,15,15,2,10,1,1,1,False,21,13377,A_likely
+Frighetto_2026_Curr_Biol,Frighetto et al. 2026 Curr Biol,3A,A,True,pdf,50,145136,True,6,0,14,10,15,2,31,6,3,13,False,13,10308,A_likely
+Falt_2026_bioRxiv,Falt et al. 2026 bioRxiv,1,B,True,pdf,34,119064,False,0,0,11,18,17,0,10,8,0,8,False,7,4567,A_likely
+Liu_J_2023_Curr_Biol,Liu J et al. 2023 Curr Biol,3C,C,True,pdf,35,77516,True,6,0,10,7,17,0,0,0,3,5,False,7,4186,A_likely
+Alpert_2020_Curr_Biol,Alpert et al. 2020 Curr Biol,3A,A,True,pdf,36,94293,True,0,0,4,23,16,1,4,0,1,0,False,5,2947,A_likely
+Awata_2019_PNAS,Awata et al. 2019 PNAS,3B,B,True,pdf,7,41032,True,4,4,20,3,12,5,0,0,0,1,False,4,8348,A_likely
+Harris_2015_Neuron,Harris et al. 2015 Neuron,3B,B,True,pdf,30,63569,True,7,1,5,9,15,1,1,0,1,2,False,23,13207,A_likely
+Watanabe_2017_Neuron,Watanabe et al. 2017 Neuron,3B,B,True,pdf,36,100410,True,7,0,20,5,11,5,9,2,0,2,False,17,10128,A_likely
+Hige_2015_Neuron,Hige et al. 2015 Neuron,3A,A,True,pdf,30,77977,True,7,3,15,27,12,4,20,0,1,1,False,14,9417,A_likely
+Zeng_2023_Neuron,Zeng et al. 2023 Neuron,3C,C,True,pdf,41,95158,True,14,8,26,8,13,3,9,0,2,6,False,6,9796,A_likely
+Flourakis_2015_Cell,Flourakis et al. 2015 Cell,3B,B,True,pdf,29,65381,True,7,4,7,38,15,1,31,0,1,1,False,5,5880,A_likely
+Feng_2018_J_Neurosci,Feng et al. 2018 J Neurosci,3C,C,True,pdf,14,69334,True,7,4,10,18,11,5,16,0,1,2,False,4,10358,A_likely
+Schlichting_2016_J_Neurosci,Schlichting et al. 2016 J Neurosci,3C,C,True,pdf,14,78505,True,6,2,42,17,14,1,55,0,2,5,False,9,13097,A_likely
+Barber_2021_PNAS,Barber et al. 2021 PNAS,3B,B,True,pdf,9,49279,True,5,2,8,42,8,5,7,0,0,1,False,19,15064,A_likely
+Liu_Q_2017_Science,Liu Q et al. 2017 Science,3B,B,True,pdf,14,32111,False,4,0,7,13,12,1,3,0,0,0,False,5,3517,A_likely
+Suver_2019_Neuron,Suver et al. 2019 Neuron,3A,A,True,pdf,43,107589,True,11,0,7,12,9,4,6,0,0,1,False,5,3528,A_likely
+Tanaka_and_Clark_2020_Curr_Biol,Tanaka & Clark 2020 Curr Biol,3C,C,True,pdf,56,149126,True,8,0,8,13,11,2,10,1,1,1,False,3,2686,A_likely
+Cohn_2015_Cell,Cohn et al. 2015 Cell,3A,A,True,pdf,31,68755,True,7,3,8,27,9,3,41,0,0,0,False,22,14483,A_likely
+Guo_2018_Neuron,Guo et al. 2018 Neuron,1,B,True,pdf,18,71545,True,8,6,28,24,12,0,6,0,0,6,False,17,19358,A_likely
+Manoim_2022_Curr_Biol,Manoim et al. 2022 Curr Biol,3B,B,True,pdf,37,86624,True,7,0,10,3,10,2,4,1,2,8,False,5,3512,A_likely
+Jourjine_2016_Cell,Jourjine et al. 2016 Cell,3B,B,True,pdf,25,59154,True,7,0,10,13,9,3,3,0,1,4,False,3,2114,A_likely
+Jeanne_2018_Neuron,Jeanne et al. 2018 Neuron,3A,A,True,pdf,39,112726,True,9,2,16,13,11,0,21,0,2,4,False,15,7109,A_likely
+nihms974276,,,,False,pdf,39,112726,True,9,2,16,13,11,0,21,0,2,4,False,15,7080,A_likely
+Dolan_2018_Neuron,Dolan et al. 2018 Neuron,3A,A,True,pdf,28,118964,True,8,3,11,16,4,7,12,0,1,4,False,7,10717,A_likely
+Zhang_SX_2025_Nature,Zhang SX et al. 2025 Nature,3C,C,True,pdf,57,144867,True,6,0,7,7,9,2,22,0,0,4,False,7,4474,A_likely
+Parisky_2008_Neuron,Parisky et al. 2008 Neuron,3C,C,True,pdf,23,61508,True,6,0,19,5,9,2,8,0,7,12,False,6,3044,A_likely
+Chiu_2021_Cell,Chiu et al. 2021 Cell,3B,B,True,pdf,34,94472,True,7,0,25,7,8,2,16,0,0,1,False,14,8320,A_likely
+3B_Hu_2010_PNAS_PMC2890443,Hu et al. 2010 PNAS,3B,B,True,pmc_html,1,40310,True,4,0,22,5,6,3,27,0,0,2,False,24,11202,A_likely
+Yao_and_Scott_2022_Neuron,Yao & Scott 2022 Neuron,3B,B,True,pdf,40,99115,True,7,1,19,4,6,3,29,0,2,12,False,18,10409,A_likely
+Handler_2019_Cell,Handler et al. 2019 Cell,3B,B,True,pdf,49,130838,True,7,1,5,3,9,0,13,0,0,3,False,10,8280,A_likely
+Ros_2024_Curr_Biol,Ros et al. 2024 Curr Biol,3C,C,True,pdf,28,81506,True,6,1,9,7,9,0,14,10,1,8,False,5,4152,A_likely
+Ho_2022_Curr_Biol,Ho et al. 2022 Curr Biol,3A,A,True,pdf,28,67338,True,4,0,17,22,6,3,27,2,1,6,False,4,2580,A_likely
+Randel_2025_bioRxiv,Randel et al. 2025 bioRxiv,1,B,True,pdf,25,104080,True,7,5,21,8,8,0,8,14,59,5,True,31,18351,A_likely
+Kim_HS_2025_Curr_Biol,Kim HS et al. 2025 Curr Biol,3A,A,True,pdf,48,121759,True,7,0,5,40,5,3,37,0,0,6,False,12,6526,A_likely
+Eschbach_2025_bioRxiv,Eschbach et al. 2025 bioRxiv,1,B,True,pdf,23,65980,True,5,2,8,4,8,0,7,1,77,5,True,11,9890,A_likely
+Gouwens_and_Wilson_2009_J_Neurosci,Gouwens & Wilson 2009 J Neurosci,3A,A,True,pdf,12,70158,True,4,4,6,88,7,0,38,0,3,4,False,5,11308,A_likely
+Liu_S_2016_Cell,Liu S et al. 2016 Cell,3B,B,True,pdf,26,64715,True,7,0,27,14,5,2,6,0,0,2,False,5,3742,A_likely
+Kohatsu_2011_Neuron,Kohatsu et al. 2011 Neuron,1,B,True,pdf,12,60703,True,5,4,23,6,5,2,7,0,0,0,False,4,9061,A_likely
+Joesch_2008_Curr_Biol,Joesch et al. 2008 Curr Biol,1,B,True,pdf,8,42684,True,4,2,3,15,7,0,11,0,0,1,False,3,5437,A_likely
+Liang_2023_Curr_Biol,Liang et al. 2023 Curr Biol,3B,B,True,pdf,29,71019,True,7,0,2,2,7,0,3,0,0,7,False,3,2751,A_likely
+Lewis_2015_Curr_Biol,Lewis et al. 2015 Curr Biol,1,B,True,pdf,14,65536,True,6,5,25,17,5,1,5,0,3,2,False,11,12083,A_likely
+Deutsch_2019_Curr_Biol,Deutsch et al. 2019 Curr Biol,3B,B,True,pdf,41,118222,True,6,0,16,7,4,1,4,0,0,0,False,8,4419,A_likely
+Wang_K_2014_PNAS,Wang K et al. 2014 PNAS,3A,A,True,pdf,7,39399,True,5,4,4,10,5,0,39,0,0,2,False,8,9043,A_likely
+3A_Coates_2017_J_Neurosci_PMC5546105,Coates et al. 2017 J Neurosci,3A,A,True,pmc_html,1,80666,True,7,0,4,11,5,0,10,0,5,11,False,6,3706,A_likely
+Alpert_2022_Curr_Biol,Alpert et al. 2022 Curr Biol,3A,A,True,pdf,25,63671,True,4,0,3,12,5,0,4,5,0,4,False,5,3215,A_likely
+Erickson_2026_Curr_Biol,Erickson et al. 2026 Curr Biol,3C,C,True,pdf,31,78179,True,5,0,13,3,3,2,9,1,0,3,False,3,2858,A_likely
+Tabuchi_2018_Cell,Tabuchi et al. 2018 Cell,3B,B,True,pdf,41,96652,True,7,1,26,26,3,1,10,0,0,0,False,16,9617,A_likely
+Lima_and_Miesenböck_2005_Cell,Lima & Miesenböck 2005 Cell,1,B,True,pdf,13,60921,True,7,7,80,5,4,0,11,0,10,6,False,9,18082,A_likely
+Mann_2021_Nature,Mann et al. 2021 Nature,3B,B,True,pdf,26,54225,False,4,1,9,11,2,2,2,0,4,2,False,7,5360,A_likely
+Liang_2019_Neuron,Liang et al. 2019 Neuron,3A,A,True,pdf,36,85048,True,7,2,7,8,1,3,2,0,0,1,False,6,5038,A_likely
+3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793,Jeanne & Wilson 2015 Neuron,3A,A,True,pmc_html,1,75182,True,8,0,9,52,3,1,76,0,0,0,False,3,2195,A_likely
+Kazama_and_Wilson_2008_Neuron,Kazama & Wilson 2008 Neuron,3A,A,True,pdf,28,74369,True,9,8,4,95,2,1,126,0,1,2,False,13,12113,A_likely
+Gallio_2011_Cell,Gallio et al. 2011 Cell,3C,C,True,pdf,20,56866,True,6,0,5,2,3,0,1,0,1,2,False,9,5616,A_likely
+Tadres_2025_Genetics,Tadres et al. 2025 Genetics,3B,B,True,pdf,16,69779,True,6,6,57,13,0,3,1,1,48,25,False,8,15295,A_likely
+Bidaye_2020_Neuron,Bidaye et al. 2020 Neuron,3B,B,True,pdf,46,114384,True,7,5,26,15,0,3,6,1,2,2,False,4,4885,A_likely
+Yapici_2016_Cell,Yapici et al. 2016 Cell,3B,B,True,pdf,30,62849,True,7,2,23,8,2,1,9,0,0,3,False,3,3624,A_likely
+Feng_2014_Neuron,Feng et al. 2014 Neuron,1,C,True,pdf,15,63088,True,8,3,6,24,1,1,29,0,1,0,False,9,7539,A_likely
+Kain_2015_Neuron,Kain et al. 2015 Neuron,1,A,True,pdf,16,68909,True,8,4,17,52,2,0,10,0,0,8,False,5,9404,A_likely
+Dawydow_2014_PNAS,Dawydow et al. 2014 PNAS,3C,C,True,pdf,7,46446,True,6,6,142,10,1,0,24,0,20,13,False,16,12863,A_likely
+King_2017_Curr_Biol,King et al. 2017 Curr Biol,3B,B,True,pdf,32,78089,True,6,0,7,7,1,0,0,0,4,4,False,8,4502,A_likely
+Hamada_2008_Nature,Hamada et al. 2008 Nature,3B,B,True,pdf,14,36872,False,4,4,100,6,1,0,3,0,10,7,False,6,6657,A_likely
+Green_2017_Nature,Green et al. 2017 Nature,3B,B,True,pdf,36,84031,False,5,1,2,12,1,0,9,1,0,0,False,3,3938,A_likely
+Yao_2012_J_Neurophysiol,Yao et al. 2012 J Neurophysiol,3A,A,True,pdf,14,78743,True,7,7,111,94,0,0,82,0,32,18,False,45,24004,A_likely
+Kohl_2013_Cell,Kohl et al. 2013 Cell,3A,A,True,pdf,15,65639,True,6,4,2,13,0,0,10,0,3,0,False,7,10529,A_likely
+Olsen_and_Wilson_2008_Nature,Olsen & Wilson 2008 Nature,3A,A,True,pdf,17,34637,False,5,4,0,27,88,0,49,0,0,0,False,5,5436,B_maybe
+Chang_2016_Neuron,Chang et al. 2016 Neuron,3B,B,True,pdf,33,73472,True,8,0,2,5,76,1,70,0,1,0,False,2,2063,B_maybe
+Turner_Evans_2020_Neuron,Turner-Evans et al. 2020 Neuron,1,A,True,pdf,33,135125,True,8,2,2,14,49,0,27,8,1,9,False,2,6862,B_maybe
+Ache_2019_Curr_Biol,Ache et al. 2019 Curr Biol,1,A,True,pdf,15,59798,True,5,2,1,11,34,1,29,0,1,3,False,3,4322,B_maybe
+3A_Pavlowsky_2018_Curr_Biol_PMC5988562,Pavlowsky et al. 2018 Curr Biol,3A,A,True,pmc_html,1,78972,True,4,0,3,12,13,13,0,0,1,20,False,0,572,B_maybe
+Fisher_2019_Nature,Fisher et al. 2019 Nature,3B,B,True,pdf,41,91606,True,5,3,4,8,18,1,12,0,0,0,False,1,2716,B_maybe
+Lamaze_2018_Curr_Biol,Lamaze et al. 2018 Curr Biol,1,B,True,pdf,13,44805,True,4,1,6,1,16,2,7,0,0,4,False,2,2893,B_maybe
+Okubo_2020_Neuron,Okubo et al. 2020 Neuron,3B,B,True,pdf,67,166178,True,10,2,2,16,17,1,11,1,0,6,False,2,2664,B_maybe
+Alekseyenko_2019_Curr_Biol,Alekseyenko et al. 2019 Curr Biol,3C,C,True,pdf,31,78100,True,6,0,3,1,14,1,2,0,1,4,False,2,1774,B_maybe
+Suzuki_2020_Curr_Biol,Suzuki et al. 2020 Curr Biol,3B,B,True,pdf,23,55925,True,4,1,3,10,14,1,2,0,1,2,False,2,2132,B_maybe
+Azevedo_and_Wilson_2017_Neuron,Azevedo & Wilson 2017 Neuron,3B,B,True,pdf,49,129951,True,8,0,1,9,14,1,33,0,1,1,False,0,1015,B_maybe
+Vaughan_2014_Curr_Biol,Vaughan et al. 2014 Curr Biol,1,B,True,pdf,12,49708,True,7,3,7,18,6,8,3,0,0,0,False,2,4989,B_maybe
+3A_Olsen_2007_Neuron_PMC2048819,Olsen et al. 2007 Neuron,3A,A,True,pmc_html,1,71492,True,9,0,0,18,6,3,101,0,1,2,False,17,7353,B_maybe
+Ammer_2022_Curr_Biol,Ammer et al. 2022 Curr Biol,1,A,True,pdf,21,85233,True,7,4,1,39,6,1,4,0,0,9,False,3,8599,B_maybe
+Muraro_2015_J_Neurosci,Muraro et al. 2015 J Neurosci,3A,A,True,pdf,14,74894,True,6,5,27,45,4,2,11,0,4,5,False,2,13726,B_maybe
+Lu_2022_Nature,Lu et al. 2022 Nature,3B,B,True,pdf,55,134783,False,4,0,3,11,6,0,0,8,0,6,False,1,1498,B_maybe
+Li_J_2025_Curr_Biol_preprint,Li J et al. 2025 Curr Biol (preprint),1,A,True,pdf,30,82462,True,7,3,1,24,5,0,3,18,0,4,False,8,8394,B_maybe
+Lyu_2022_Nature,Lyu et al. 2022 Nature,3B,B,True,pdf,51,132812,False,5,1,3,9,5,0,1,3,0,1,False,2,2598,B_maybe
+Schnell_2017_Curr_Biol,Schnell et al. 2017 Curr Biol,3C,C,True,pdf,12,30888,True,4,3,5,14,4,1,7,0,1,0,False,2,2467,B_maybe
+Ahmed_2023_Curr_Biol,Ahmed et al. 2023 Curr Biol,3C,C,True,pdf,53,140578,True,7,1,5,2,1,4,1,0,10,13,False,0,1954,B_maybe
+Nuñez_2026_Curr_Biol,Nuñez et al. 2026 Curr Biol,3C,C,True,pdf,35,102582,True,4,0,7,2,1,4,2,9,1,10,False,0,853,B_maybe
+Fernandez_Chiappe_2021_J_Neurosci,Fernandez-Chiappe et al. 2021 J Neurosci,3C,C,True,pdf,23,115943,True,7,2,1,17,4,0,4,0,1,11,False,5,6700,B_maybe
+Hindmarsh_Sten_2021_Nature,Hindmarsh Sten et al. 2021 Nature,3A,A,True,pdf,52,126652,False,4,2,3,7,3,0,6,2,0,4,False,2,3246,B_maybe
+Ribeiro_2018_Cell,Ribeiro et al. 2018 Cell,1,B,True,pdf,35,117669,True,14,6,20,8,1,2,10,0,6,1,False,2,11185,B_maybe
+Frank_2015_Nature,Frank et al. 2015 Nature,3A,A,True,pdf,29,56811,False,5,0,0,9,2,0,2,0,0,3,False,11,6493,B_maybe
+Sheeba_2008_Curr_Biol,Sheeba et al. 2008 Curr Biol,3B,B,True,pdf,21,50075,True,6,1,1,15,1,1,86,0,1,5,False,4,4532,B_maybe
+Raccuglia_2019_Curr_Biol,Raccuglia et al. 2019 Curr Biol,1,B,True,pdf,16,58529,True,6,3,8,8,2,0,6,0,0,1,False,1,5859,B_maybe
+Suver_2016_J_Neurosci,Suver et al. 2016 J Neurosci,3C,C,True,pdf,14,78455,True,6,3,4,30,1,1,1,0,0,2,False,0,6986,B_maybe
+Snell_2022_Curr_Biol,Snell et al. 2022 Curr Biol,3A,A,True,pdf,35,84236,True,7,0,0,8,0,1,10,0,0,2,False,4,3193,B_maybe
+Huoviala_2018_bioRxiv,Huoviala et al. 2018 bioRxiv,1,B,True,pdf,17,90676,False,4,2,7,5,0,0,5,10,0,6,False,1,4535,B_maybe
+Wilson_and_Laurent_2005_J_Neurosci,Wilson & Laurent 2005 J Neurosci,3B,B,True,pdf,12,66818,True,5,1,0,12,66,6,25,0,5,9,False,1,2410,C_unlikely
+Shang_2007_Cell,Shang et al. 2007 Cell,3B,B,True,pdf,25,64369,True,7,1,0,3,20,0,38,0,4,5,False,2,3155,C_unlikely
+Hindmarsh_Sten_2025_Cell,Hindmarsh Sten et al. 2025 Cell,3B,B,True,pdf,54,157013,False,7,0,6,0,17,2,13,0,0,2,False,5,4441,C_unlikely
+Yoshikawa_2024_Curr_Biol,Yoshikawa et al. 2024 Curr Biol,3B,B,True,pdf,29,62970,True,6,2,20,0,16,1,10,4,0,9,False,6,4232,C_unlikely
+Deng_2019_Neuron,Deng et al. 2019 Neuron,1,A,True,pdf,24,97899,True,8,1,0,0,16,0,5,0,0,7,False,3,3743,C_unlikely
+Klapoetke_2022_Neuron,Klapoetke et al. 2022 Neuron,1,C,True,pdf,20,84724,True,4,1,0,2,15,0,4,8,0,2,False,0,2064,C_unlikely
+Miyashita_2012_Neuron,Miyashita et al. 2012 Neuron,3C,C,True,pdf,23,64523,True,8,2,0,5,10,2,0,0,3,2,False,2,4216,C_unlikely
+Baker_2022_Curr_Biol,Baker et al. 2022 Curr Biol,3B,B,True,pdf,43,115012,True,7,0,0,2,11,1,6,9,0,4,False,0,1079,C_unlikely
+3A_Liang_2017_Neuron_PMC5502710,Liang et al. 2017 Neuron,3A,A,True,pmc_html,1,85146,True,8,0,0,6,10,2,0,0,0,0,False,0,1217,C_unlikely
+Schwarz_2021_PNAS,Schwarz et al. 2021 PNAS,3C,C,True,pdf,11,63247,True,7,2,22,0,10,1,0,0,1,2,False,3,4626,C_unlikely
+Palacios_Castillo_2026_Curr_Biol,Palacios Castillo et al. 2026 Curr Biol,3C,C,True,pdf,45,120698,True,7,0,10,0,10,0,3,4,0,5,False,6,3780,C_unlikely
+Cao_and_Nitabach_2008_J_Neurosci,Cao & Nitabach 2008 J Neurosci,3B,B,True,pdf,10,49037,True,7,5,0,23,9,1,30,0,1,2,False,0,3846,C_unlikely
+Shang_2008_PNAS,Shang et al. 2008 PNAS,3C,C,True,pdf,9,48068,True,6,4,12,0,6,1,9,0,3,5,False,4,7796,C_unlikely
+Mamiya_and_Dickinson_2015_J_Neurosci,Mamiya & Dickinson 2015 J Neurosci,3C,C,True,pdf,16,106032,True,7,2,0,30,1,5,1,0,0,0,False,1,6925,C_unlikely
+Omoto_2017_Curr_Biol,Omoto et al. 2017 Curr Biol,3B,B,True,pdf,28,73477,True,7,1,0,6,4,1,5,0,4,5,False,2,4450,C_unlikely
+Cavanaugh_2014_Cell,Cavanaugh et al. 2014 Cell,3B,B,True,pdf,26,66113,True,6,0,15,0,0,4,2,0,3,4,False,3,2578,C_unlikely
+Janssens_2022_Nature_preprint,Janssens et al. 2022 Nature (preprint),1,B,True,pdf,57,137319,False,4,0,0,0,2,2,1,2,24,75,False,0,942,C_unlikely
+Wu_CL_2011_Curr_Biol,Wu CL et al. 2011 Curr Biol,1,A,True,pdf,8,37618,True,4,1,0,4,3,1,0,0,0,1,False,0,2009,C_unlikely
+Gordon_and_Scott_2009_Neuron,Gordon & Scott 2009 Neuron,3C,C,True,pdf,25,69492,True,8,0,10,0,3,0,5,0,1,3,False,5,3342,C_unlikely
+Kurmangaliyev_2020_Neuron,Kurmangaliyev et al. 2020 Neuron,1,B,True,pdf,21,90902,True,7,0,0,0,2,1,5,4,1,11,False,0,1282,C_unlikely
+Patella_and_Wilson_2018_Curr_Biol,Patella & Wilson 2018 Curr Biol,3B,B,True,pdf,36,96712,True,7,0,0,6,1,1,6,0,1,0,False,1,1265,C_unlikely
+Talay_2017_Neuron,Talay et al. 2017 Neuron,3B,B,True,pdf,28,86117,True,5,0,0,0,2,0,0,0,17,4,True,1,1530,C_unlikely
+Bilz_2020_Neuron,Bilz et al. 2020 Neuron,1,C,True,pdf,20,84884,True,7,4,0,14,0,2,29,1,3,4,False,0,5671,C_unlikely
+Li_H_2017_Cell,Li H et al. 2017 Cell,3B,B,True,pdf,46,117569,True,7,0,0,0,2,0,2,0,1,31,False,0,1012,C_unlikely
+Liang_2016_Science,Liang et al. 2016 Science,3B,B,True,pdf,15,30108,False,4,0,0,7,0,2,0,0,1,0,False,0,870,C_unlikely
+Pacheco_2021_Nat_Neurosci,Pacheco et al. 2021 Nat Neurosci,3B,B,True,pdf,53,123770,True,6,1,0,3,2,0,3,2,2,4,False,0,1769,C_unlikely
+3A_Frank_2017_Curr_Biol_PMC5600489,Frank et al. 2017 Curr Biol,3A,A,True,pmc_html,1,52547,True,4,0,0,1,1,0,0,0,0,0,False,2,2152,C_unlikely
+Clemens_2015_Neuron,Clemens et al. 2015 Neuron,3C,C,True,pdf,28,65599,True,5,0,0,4,0,1,2,0,0,0,False,0,820,C_unlikely
+Diao_2015_Cell_Rep,Diao et al. 2015 Cell Rep,3C,C,True,pdf,25,64399,True,5,0,0,0,1,0,0,0,28,13,True,0,988,C_unlikely
+Lehnert_2013_Neuron,Lehnert et al. 2013 Neuron,3B,B,True,pdf,34,81347,True,9,0,0,12,1,0,22,0,2,3,False,0,1455,C_unlikely
+Otto_2020_Curr_Biol,Otto et al. 2020 Curr Biol,3B,B,True,pdf,22,84474,True,4,1,5,0,0,1,0,0,1,8,False,0,1373,C_unlikely
+Bhandawat_2007_Nat_Neurosci,Bhandawat et al. 2007 Nat Neurosci,3B,B,True,pdf,27,61329,True,9,0,0,7,0,0,7,0,0,1,False,1,1766,C_unlikely
+Davie_2018_Cell,Davie et al. 2018 Cell,3A,A,True,pdf,39,127692,True,14,0,0,0,0,0,0,0,2,23,False,1,2861,C_unlikely
+Konstantinides_2018_Cell,Konstantinides et al. 2018 Cell,3C,C,True,pdf,36,85469,True,7,0,0,0,0,0,1,0,0,29,False,1,2003,C_unlikely
+Marin_2020_Curr_Biol,Marin et al. 2020 Curr Biol,3B,B,True,pdf,22,81782,True,6,0,0,0,0,0,1,0,1,12,False,1,1723,C_unlikely
+Siju_2020_Curr_Biol,Siju et al. 2020 Curr Biol,1,B,True,pdf,18,72799,True,6,1,0,6,0,0,1,2,1,6,False,1,2522,C_unlikely
+Brezovec_2024_Curr_Biol,Brezovec et al. 2024 Curr Biol,3B,B,True,pdf,38,101005,True,7,1,0,2,0,0,1,9,4,3,False,0,1895,C_unlikely
+Kim_H_2020_J_Comp_Neurol,Kim H et al. 2020 J Comp Neurol,3B,B,True,pdf,58,102411,True,14,0,0,0,0,0,0,0,1,10,False,0,1534,C_unlikely
+Kondo_2020_Cell_Rep,Kondo et al. 2020 Cell Rep,1,A,True,pdf,21,94816,True,7,0,0,0,0,0,0,0,3,7,False,0,1212,C_unlikely
+Li_H_2022_Science,Li H et al. 2022 Science,3A,A,True,pdf,26,57848,False,6,0,0,0,0,0,0,0,1,20,False,0,908,C_unlikely
+Mann_2017_Curr_Biol,Mann et al. 2017 Curr Biol,3A,A,True,pdf,23,56594,True,4,0,0,1,0,0,0,0,2,3,False,0,767,C_unlikely
+Turner_2021_Curr_Biol,Turner et al. 2021 Curr Biol,3A,A,True,pdf,22,55820,True,5,0,0,1,0,0,0,17,0,4,False,0,916,C_unlikely
+Turner_Evans_2021_Neuron_correction_notice_only,,,,False,pdf,2,900,False,0,0,0,0,0,0,0,0,0,0,False,0,464,X_no_text

@@ -24,3 +24,4 @@
 [predict] circuits L4: 60/95
 [predict] circuits L4: 80/95
 [fit7] v1_fold_franconville2018 generation 16 (stage 2): 92 s; losses 0.1319-0.2584
+[fit7] v1_fold_franconville2018 generation 17 (stage 2): 247 s; losses 0.1414-0.2815

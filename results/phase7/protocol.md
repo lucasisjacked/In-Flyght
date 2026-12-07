@@ -63,3 +63,21 @@ Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Sh
 2. Final fit and train score: `v1_final`.
 3. `src/cv7.py` → `results/phase7/cv_summary.json`.
 4. `results/phase7/README.md` reports whatever the result is.
+
+## Amendments
+
+### Amendment 1 (2026-12-07, during the fold-1 fit at generation 17 of 20; PROPOSED, Lucas to confirm the list; no test score exists)
+
+**Change:** adds secondary metrics (`src/metrics7.py`), reported next to balanced accuracy for every model on the same rows. Unchanged: the primary score, the readout rule, the fit, and the improvement rule (bootstrap interval above 0 and sign test p < 0.05, on balanced accuracy).
+
+**Why:** balanced accuracy keeps only whether the thresholded call is right. It ignores false calls inside a class, treats +1 vs −1 the same as +1 vs 0, depends on the 2 Hz and p < 0.01 cutoffs, and with 4 held-out −1 rows one row moves it by about 8 points. This was asked for to make the comparison more informative, not because of any result.
+
+**Added:** plain accuracy and per-class recall; macro-F1 and multiclass MCC (a model that calls −1 too often loses here); quadratic weighted kappa (ordinal: +1 vs −1 costs four times +1 vs 0); count of opposite-sign errors; one-vs-rest ROC AUC and their mean, computed from the mean change in Hz so they do not depend on the 2 Hz or p cutoffs; Spearman correlation of the mean change with the true sign; within-paper Spearman correlation of the mean change with the measured effect size (papers with at least 8 sized rows and 3 distinct sizes).
+
+**How they are used:** descriptive. Each gets a value per model and, for model minus Shiu, a 95% interval from resampling split groups (10,000 resamples, seed 0). They are not corrected for multiplicity and none of them can turn "no improvement shown in cross-validation" into an improvement; only the primary rule does that.
+
+**The −1 rule on behavior-only rows (open question, still Lucas's decision):** the Fig. 2 screen rows (72 of the 133 train rows, 106 of 200 overall) record only whether the fly extended its proboscis, so they can show +1 or 0 but not −1. Until he decides, both versions are reported: the primary as it stands (a −1 call on a screen row is a miss) and the alternative (a −1 call on a screen row counts as 0, as `balanced_accuracy_alt_minus1_rule`). The other four behavior-only rows (Ir94e and bitter with sucrose, PER) measure a drop from a baseline, so the alternative does not apply to them. Which version is primary has to be recorded as a further amendment before any test call, and decided by what the behavior can show, not by which scores higher. On the train rows the alternative changes balanced accuracy by +0.025 for `shiu` (0.829 to 0.854), +0.011 for `fit5` and +0.003 for `fit5_low`.
+
+**What was known when this was written:** the Phase 5 per-row train outputs (`shiu`, `fit5`, `fit5_low`), on which the module was checked (`results/phase7/secondary_metrics_train.csv`, train rows only). No Phase 7 fold result had been seen, and no model has been scored on any test row.
+
+**Test:** `src/metrics7.py` refuses any test-side row. Producing these metrics on the test set means adding them to the test path of `src/score.py` by a further amendment, and the test call itself still needs Lucas's explicit permission.

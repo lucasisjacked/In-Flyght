@@ -69,3 +69,17 @@
 [chain7 21:31:02] v1_fold_shiu2022 done
 [fit7] v1_fold_shiu2024 generation 1 (stage 1): 139 s; losses 0.2848-0.5138
 [fit7] v1_fold_shiu2024 generation 2 (stage 1): 203 s; losses 0.2522-0.4606
+[fit7] v1_fold_shiu2024 generation 3 (stage 1): 212 s; losses 0.2864-0.4489
+[fit7] v1_fold_shiu2024 generation 4 (stage 1): 206 s; losses 0.2928-0.4982
+[chain7 22:25:38] v1_fold_franconville2018 already done
+[chain7 22:25:38] v1_fold_franconville2018 already done
+[chain7 22:25:38] v1_fold_shiu2022 already done
+[chain7 22:25:38] v1_fold_shiu2022 already done
+[fit7] v1_fold_shiu2024: resuming at generation 4
+[fit7] v1_fold_shiu2024 generation 5 (stage 1): 133 s; losses 0.2975-0.5395
+[fit7] v1_fold_shiu2024 generation 6 (stage 1): 247 s; losses 0.2668-10.3964
+[fit7] v1_fold_shiu2024 generation 7 (stage 1): 236 s; losses 0.2841-0.5171
+[fit7] v1_fold_shiu2024 generation 8 (stage 1): 242 s; losses 0.2870-0.4417
+[fit7] v1_fold_shiu2024 generation 9 (stage 1): 248 s; losses 0.2513-0.3973
+[fit7] v1_fold_shiu2024 generation 10 (stage 1): 233 s; losses 0.2729-0.4547
+[fit7] v1_fold_shiu2024 generation 11 (stage 2): 283 s; losses 0.2679-0.4595

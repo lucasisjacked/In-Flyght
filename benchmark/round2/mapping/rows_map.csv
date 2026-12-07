@@ -1,0 +1,254 @@
+row_id,stim_entity,readout_entity,usable,confidence,note
+Liu_and_Wilson_2013_PNAS_001,ALLN_glu,ALPN_ach,yes,,OK371 labels glutamatergic cells; set is every ALLN with predicted glutamate
+Liu_and_Wilson_2013_PNAS_002,ALLN_gaba,ALPN_ach,yes,,NP3056 labels a subset of GABA LNs; set is every ALLN with predicted GABA
+Liu_and_Wilson_2013_PNAS_003,ALLN_glu,ALLN_gaba,yes,,
+Liu_and_Wilson_2013_PNAS_005,NONE,NONE,no,,paired recordings from single unidentified LNs
+Liu_and_Wilson_2013_PNAS_006,NONE,NONE,no,,paired recordings from single unidentified LNs
+Liu_and_Wilson_2013_PNAS_007,NONE,NONE,no,,paired recordings from single unidentified LNs
+Liu_and_Wilson_2013_PNAS_008,NONE,NONE,no,,paired recordings from single unidentified LNs
+Liu_and_Wilson_2013_PNAS_009,NONE,NONE,no,,paired recordings from single unidentified LNs
+Liu_and_Wilson_2013_PNAS_010,NONE,NONE,no,,paired recordings from single unidentified LNs
+Yaksi_and_Wilson_2010_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yaksi_and_Wilson_2010_Neuron_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yaksi_and_Wilson_2010_Neuron_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_009,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huang_2010_Neuron_010,ORN_ALL,ALPN_adPN,yes,,electrical stimulation of the antennal nerve
+Kazama_and_Wilson_2008_Neuron_001,ORN:DM6,PN:DM6,yes,,
+Kazama_and_Wilson_2008_Neuron_002,ORN:VM2,PN:VM2,yes,,
+Kazama_and_Wilson_2008_Neuron_003,ORN:DL5,PN:DL5,yes,,
+Kazama_and_Wilson_2008_Neuron_004,ORN:DM4,PN:DM4,yes,,
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_001,ORN:VA7l,PN:VC4,yes,,lateral excitation between glomeruli
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_002,ORN:VA7l,PN:VA1v,yes,,lateral excitation between glomeruli; VA1v PN (paper says VA1v)
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_003,ORN_VM7,PN:DL5,yes,,
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_004,ORN_VM7,PN:VM2,yes,,
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_005,ORN_VM7,PN:DM6,yes,,
+Suzuki_2020_Curr_Biol_001,ALLN_gaba,PN:DA1,yes,,R70A09 labels 5-HT7R GABAergic LNs; set is every GABAergic ALLN
+Nagel_and_Wilson_2016_J_Neurosci_001,ORN_ALL,ALLN_gaba,yes,,
+Liang_2013_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Liang_2013_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_005,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_006,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_007,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_008,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_009,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_010,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fişek_and_Wilson_2014_Nat_Neurosci_011,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_005,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_006,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_007,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_008,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_009,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_010,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_011,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_012,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_013,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_014,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_015,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_016,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_017,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_018,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_019,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_020,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_021,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_022,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_023,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_024,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_025,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_026,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_027,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_028,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_029,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_030,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_031,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_032,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_033,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_034,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_035,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_036,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_037,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_038,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_039,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_040,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_041,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jeanne_2018_Neuron_042,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jacobs_2024_Cell_Rep_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jacobs_2024_Cell_Rep_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jacobs_2024_Cell_Rep_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Inada_2017_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Inada_2017_Neuron_004,APL,KC_ab,yes,,
+Inada_2017_Neuron_005,APL,KC_apbp,yes,,
+Inada_2017_Neuron_006,APL,KC_g,yes,,
+Hong_and_Wilson_2015_Neuron_001,ORN_VM7,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_002,ORN:VA6,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_003,ORN:DL1,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_004,ORN:DL5,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_005,ORN:DA2,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_006,ORN:VL2a,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_007,ORN:V,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_008,ORN:DM4,ALLN_gaba,yes,,readout is the NP3056 GABAergic LN population; set is every GABAergic ALLN
+Hong_and_Wilson_2015_Neuron_009,ALLN_gaba,ALPN_ach,yes,,shakB mutant; readout is PNs of many glomeruli
+Hong_and_Wilson_2015_Neuron_010,ALLN_gaba,PN:VA3,yes,,shakB mutant
+Bohra_2018_Curr_Biol_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Bohra_2018_Curr_Biol_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Bohra_2018_Curr_Biol_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Clowney_2015_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Clowney_2015_Neuron_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Clowney_2015_Neuron_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Clowney_2015_Neuron_006,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Clowney_2015_Neuron_011,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Mauss_2015_Cell_001,LPi34,VS,yes,,LPi3-4 taken as LPi03 + LPi04
+Oh_2021_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Root_2008_Neuron_002,ORN:VA1v,PN:VA1v,yes,medium,paper's VA1lm taken as annotation VA1v (Or47b)
+Root_2008_Neuron_004,ORN:DA1,PN:DA1,yes,,
+Root_2008_Neuron_005,ORN:V,PN:V,yes,,
+Taisz_2023_Cell_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Taisz_2023_Cell_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Fujiwara_2022_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Keleş_2020_Cell_Rep_001,T3,LC11,yes,,
+Keleş_2020_Cell_Rep_002,T2,LC11,yes,,
+Keleş_2020_Cell_Rep_003,T4T5,LC11,yes,,
+Mabuchi_2023_Curr_Biol_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Pool_2014_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Pool_2014_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Pool_2014_Neuron_011,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Sayin_2019_Neuron_001,OA_VPM4,MBON11,yes,,
+Sayin_2019_Neuron_002,NONE,NONE,no,,"same pair as row 001, measured with an odor present (interaction)"
+Wang_F_2020_Nature_001,SAG,pC1a,yes,,
+Wang_F_2020_Nature_002,SAG,pC1b,yes,,
+Wang_F_2020_Nature_003,SAG,pC1c,yes,,
+Wang_F_2020_Nature_004,SAG,pC1d,yes,,
+Wang_F_2020_Nature_005,SAG,pC1e,yes,,
+Wang_F_2020_Nature_006,pC1_ace,oviDNa,yes,,"pC1-SS1 labels pC1a, c, e"
+Wang_F_2020_Nature_007,pC1_ace,oviDNb,yes,,"pC1-SS1 labels pC1a, c, e"
+Wang_F_2020_Nature_008,NONE,NONE,no,,"oviEN: annotation has vpoEN, not matched by name"
+Wang_F_2020_Nature_009,oviIN,oviDN,yes,,
+Wang_F_2020_Nature_010,pC1_ace,oviIN,yes,,pC1-SS1 or SS2
+von_Reyn_2017_Neuron_001,LC4,GF,yes,,
+von_Reyn_2017_Neuron_002,LC11,GF,yes,,
+Alpert_2020_Curr_Biol_001,LNv_all,DN1a,yes,,PDF-LexA labels s-LNv and l-LNv
+Alpert_2020_Curr_Biol_002,LNv_all,DN1a,yes,,PDF-LexA labels s-LNv and l-LNv
+Frighetto_2026_Curr_Biol_001,T3,LC17,yes,,
+Harris_2015_Neuron_001,GRN_sugar,MN9_E49,yes,,sugar GRN to MN9 type row; Phase 4 had no such rows (Shiu calibrated W_syn on this relation)
+Harris_2015_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jung_2020_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Barber_2021_PNAS_001,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_002,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_003,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_004,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_005,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_006,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Barber_2021_PNAS_007,NONE,NONE,no,,same cell pair appears at two times of day with different signs; the model has no clock state
+Guo_2018_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jourjine_2016_Cell_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jourjine_2016_Cell_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Jourjine_2016_Cell_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Liu_Q_2017_Science_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Chiu_2021_Cell_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Chiu_2021_Cell_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Ho_2022_Curr_Biol_001,ER5,EPG,yes,,"single R5 cell stimulated, single EPG cell recorded; sets are the whole types"
+Kim_HS_2025_Curr_Biol_001,PN:DM1,LHN_PD2a1,yes,,single DM1 PN stimulated; set is all DM1 PNs
+Kim_HS_2025_Curr_Biol_002,PN:DM1,LHN_PV5a1,yes,,single DM1 PN stimulated; set is all DM1 PNs
+Kim_HS_2025_Curr_Biol_003,ORN:DM1,LHN_PD2a1,yes,,"ethyl acetate at 1e-6, taken as DM1 ORNs"
+Kim_HS_2025_Curr_Biol_004,ORN:DM1,LHN_PV5a1,yes,,"ethyl acetate at 1e-6, taken as DM1 ORNs"
+Kim_HS_2025_Curr_Biol_007,ORN:DM4,LHN_PV5a1,yes,,"methyl acetate at 1e-6, taken as DM4 ORNs"
+Yao_and_Scott_2022_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_005,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_006,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_007,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_008,GRN_sugar,IPC,yes,,natural sucrose on the proboscis
+Yao_and_Scott_2022_Neuron_010,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_012,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yao_and_Scott_2022_Neuron_013,GRN_bitter,DNg28,yes,,natural bitter mix on the proboscis
+Yao_and_Scott_2022_Neuron_014,GRN_bitter,DNg28,yes,,Gr66a CsChrimson
+Yao_and_Scott_2022_Neuron_015,GRN_sugar,DNg28,yes,,Gr64c CsChrimson
+Yao_and_Scott_2022_Neuron_016,GRN_bitter,DNg28,yes,,bitter on proboscis and legs; set is Shiu's labellar bitter GRNs
+Alpert_2022_Curr_Biol_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Liang_2019_Neuron_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Liu_S_2016_Cell_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+PMCHTML_3A_Coates_2017_J_Neurosci_PMC5546105_001,PN_Mz19,CSD,yes,,Mz19 glomeruli are not stated in the paper
+PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793_001,ORN:DA1,PN:DA1,yes,,
+PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Wang_K_2014_PNAS_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Wang_K_2014_PNAS_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Wang_K_2014_PNAS_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Bidaye_2020_Neuron_001,LC9,DNp09,yes,,
+Bidaye_2020_Neuron_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Bidaye_2020_Neuron_005,LC10,DNp09,yes,,
+Green_2017_Nature_001,PEN1,EPG,yes,,
+Green_2017_Nature_002,PEN2,EPG,yes,,
+Kohl_2013_Cell_001,ORN:DA1,LHN_aSP_f,no,,male animals; FlyWire is a female brain
+Kohl_2013_Cell_002,ORN:DA1,LHN_aSP_f,yes,,female; aSP-f1 to f4 taken as the paper's aSP-f
+Kohl_2013_Cell_003,ORN:DA1,LHN_aSP_g,yes,,female; aSP-g types taken as the paper's aSP-g
+Kohl_2013_Cell_004,ORN:DA1,LHN_aSP_g,no,,male animals; FlyWire is a female brain
+Kohl_2013_Cell_005,NONE,NONE,no,,male animals; aSP-h not annotated under that name
+Yao_2012_J_Neurophysiol_001,LNv_all,LNd,yes,,
+Fisher_2019_Nature_001,ER2,EPG,yes,,
+Fisher_2019_Nature_002,ER4d,EPG,yes,,
+Hindmarsh_Sten_2021_Nature_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_005,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_007,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_008,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Li_J_2025_Curr_Biol_preprint_011,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Lu_2022_Nature_001,SpsP,PFNd,yes,,
+Muraro_2015_J_Neurosci_001,L2,lLNv,yes,,
+Okubo_2020_Neuron_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Frank_2015_Nature_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Frank_2015_Nature_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Frank_2015_Nature_003,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Frank_2015_Nature_004,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Frank_2015_Nature_005,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Huoviala_2018_bioRxiv_001,ORN:DA2,PN:DA2,yes,,
+Huoviala_2018_bioRxiv_002,ORN:DA2,LHN_LHAV1a1,yes,,
+Inada_2017_Neuron_R01,NONE,NONE,no,,second read of rows 004-006 (same pair); not counted twice
+Inada_2017_Neuron_R02,NONE,NONE,no,,second read of rows 004-006 (same pair); not counted twice
+Inada_2017_Neuron_R03,NONE,NONE,no,,second read of rows 004-006 (same pair); not counted twice
+Kazama_and_Wilson_2008_Neuron_R01,ORN_ALL,ALPN_ach,yes,,GH146 PNs taken as cholinergic ALPNs
+Kazama_and_Wilson_2008_Neuron_R02,ORN_4gl,PN_4gl,yes,,"minimal stimulation of one ORN axon, pooled over four glomeruli; set is all ORNs of those glomeruli"
+Kazama_and_Wilson_2008_Neuron_R03,NONE,NONE,no,,needs the list of palp-only glomeruli; the antennal-nerve stimulus must exclude palp ORNs
+Mauss_2014_J_Neurosci_R01,NONE,NONE,no,,T4/T5 to LPTCs: rows disagree by response phase (R03 and R04 have the same pair and opposite signs); resolve at the spot check
+Mauss_2014_J_Neurosci_R02,NONE,NONE,no,,T4/T5 to LPTCs: rows disagree by response phase (R03 and R04 have the same pair and opposite signs); resolve at the spot check
+Mauss_2014_J_Neurosci_R03,NONE,NONE,no,,T4/T5 to LPTCs: rows disagree by response phase (R03 and R04 have the same pair and opposite signs); resolve at the spot check
+Mauss_2014_J_Neurosci_R04,NONE,NONE,no,,T4/T5 to LPTCs: rows disagree by response phase (R03 and R04 have the same pair and opposite signs); resolve at the spot check
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_R01,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_R03,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_R05,ORN_VM7_VA7l,PN_DL5_DM6_VM2,yes,,
+Suzuki_2020_Curr_Biol_R01,ALLN_gaba,ALPN_ach,yes,,readout is a random PN sample; set is every cholinergic ALPN
+Suzuki_2020_Curr_Biol_R02,ORN:DA1,PN:DA1,yes,,
+Suzuki_2020_Curr_Biol_R03,ORN:DA1,ALLN_gaba,yes,,readout is 11-12 5-HT7R LNs; set is every GABAergic ALLN
+Yaksi_and_Wilson_2010_Neuron_R03,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Yaksi_and_Wilson_2010_Neuron_R05,ORN:DA1,PN:DA1,yes,,cVA is the only DA1 odor; Mz19 PNs
+Yaksi_and_Wilson_2010_Neuron_R06,ORN:VC1,PN:VC1,yes,,"fenchone, antennae removed (palp ORNs)"
+Gordon_and_Scott_2009_Neuron_001,GRN_sugar,MN9_E49,yes,,sugar GRN to MN9 type row; Phase 4 had no such rows (Shiu calibrated W_syn on this relation)
+PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489_001,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489_002,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Bidaye_2020_Neuron_F02,LC16,DNp09,yes,,
+Bidaye_2020_Neuron_F03,LC17,DNp09,yes,,
+Cohn_2015_Cell_F02,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F03,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F04,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F07,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F08,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F09,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F11,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F12,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F13,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F14,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F15,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"
+Cohn_2015_Cell_F16,NONE,NONE,no,,"not mapped: the stimulus or readout is a driver-line population, a cell the paper names by morphology, or a type that is not in the annotation under this name"

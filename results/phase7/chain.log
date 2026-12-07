@@ -65,3 +65,5 @@
 [fit7] v1_fold_shiu2022: resuming at generation 20
 [fit7] v1_fold_shiu2022 fitted: {"global": 1.13178, "ach": 1.08183, "gaba": 0.82066, "glu": 1.23164, "da": 1.38539, "ser": 1.00606, "oct": 1.1678, "count_exp": 0.72629, "weak": 1.74412, "conf_gamma": 0.56911, "sign_update": 0.25105, "f_opto_imaging": 0.95844, "f_opto_behavior": 0.97641, "f_taste": 0.86171}
 [fit7] scored 23 heldout rows of v1_fold_shiu2022 in 282 s -> results/phase7/v1_fold_shiu2022_heldout.csv
+[chain7 21:31:02] v1_fold_shiu2022 done
+[chain7 21:31:02] v1_fold_shiu2022 done

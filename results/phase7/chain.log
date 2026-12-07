@@ -69,3 +69,27 @@
 [chain7 21:31:02] v1_fold_shiu2022 done
 [fit7] v1_fold_shiu2024 generation 1 (stage 1): 139 s; losses 0.2848-0.5138
 [fit7] v1_fold_shiu2024 generation 2 (stage 1): 203 s; losses 0.2522-0.4606
+[fit7] v1_fold_shiu2024 generation 3 (stage 1): 212 s; losses 0.2864-0.4489
+[fit7] v1_fold_shiu2024 generation 4 (stage 1): 206 s; losses 0.2928-0.4982
+[chain7 22:25:38] v1_fold_franconville2018 already done
+[chain7 22:25:38] v1_fold_franconville2018 already done
+[chain7 22:25:38] v1_fold_shiu2022 already done
+[chain7 22:25:38] v1_fold_shiu2022 already done
+[fit7] v1_fold_shiu2024: resuming at generation 4
+[fit7] v1_fold_shiu2024 generation 5 (stage 1): 133 s; losses 0.2975-0.5395
+[fit7] v1_fold_shiu2024 generation 6 (stage 1): 247 s; losses 0.2668-10.3964
+[fit7] v1_fold_shiu2024 generation 7 (stage 1): 236 s; losses 0.2841-0.5171
+[fit7] v1_fold_shiu2024 generation 8 (stage 1): 242 s; losses 0.2870-0.4417
+[fit7] v1_fold_shiu2024 generation 9 (stage 1): 248 s; losses 0.2513-0.3973
+[fit7] v1_fold_shiu2024 generation 10 (stage 1): 233 s; losses 0.2729-0.4547
+[fit7] v1_fold_shiu2024 generation 11 (stage 2): 283 s; losses 0.2679-0.4595
+[fit7] v1_fold_shiu2024 generation 12 (stage 2): 282 s; losses 0.2240-0.4877
+[fit7] v1_fold_shiu2024 generation 13 (stage 2): 260 s; losses 0.2782-0.4278
+[fit7] v1_fold_shiu2024 generation 14 (stage 2): 255 s; losses 0.2750-0.4671
+[fit7] v1_fold_shiu2024 generation 15 (stage 2): 265 s; losses 0.2271-0.3188
+[fit7] v1_fold_shiu2024 generation 16 (stage 2): 264 s; losses 0.2555-0.3285
+[fit7] v1_fold_shiu2024 generation 17 (stage 2): 276 s; losses 0.2499-0.4248
+[fit7] v1_fold_shiu2024 generation 18 (stage 2): 285 s; losses 0.2569-0.4264
+[fit7] v1_fold_shiu2024 generation 19 (stage 2): 288 s; losses 0.2430-0.4386
+[fit7] v1_fold_shiu2024 generation 20 (stage 2): 283 s; losses 0.2505-0.3136
+[fit7] v1_fold_shiu2024 fitted: {"global": 0.8921, "ach": 1.45183, "gaba": 0.67496, "glu": 1.16473, "da": 0.856, "ser": 1.57425, "oct": 1.25752, "count_exp": 1.24532, "weak": 0.7733, "conf_gamma": 0.00177, "sign_update": 0.28916, "f_opto_imaging": 1.02754, "f_opto_behavior": 1.27808, "f_taste": 1.32869}

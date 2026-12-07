@@ -31,3 +31,5 @@
 [fit7] v1_fold_franconville2018 fitted: {"global": 1.06736, "ach": 0.78238, "gaba": 0.94222, "glu": 0.82015, "da": 0.90634, "ser": 1.06552, "oct": 0.88546, "count_exp": 1.15652, "weak": 0.7904, "conf_gamma": 0.12999, "sign_update": 0.01633, "f_opto_imaging": 1.36155, "f_opto_behavior": 0.85063, "f_taste": 0.69306}
 [fit7] scored 32 heldout rows of v1_fold_franconville2018 in 1336 s -> results/phase7/v1_fold_franconville2018_heldout.csv
 [chain7 16:39:42] v1_fold_franconville2018 done
+[predict] circuits L4: 20/32
+[fit7] v1_fold_shiu2022 generation 1 (stage 1): 125 s; losses 0.3004-10.3130

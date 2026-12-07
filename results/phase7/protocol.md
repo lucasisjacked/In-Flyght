@@ -63,3 +63,29 @@ Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Sh
 2. Final fit and train score: `v1_final`.
 3. `src/cv7.py` → `results/phase7/cv_summary.json`.
 4. `results/phase7/README.md` reports whatever the result is.
+
+## Amendments
+
+### Amendment 1 (2026-12-07, during the fold-1 fit at generation 19 of 20; metrics list CONFIRMED by Lucas the same day, −1 rule decided below; no test score exists)
+
+**Change:** adds secondary metrics (`src/metrics7.py`), reported next to balanced accuracy for every model on the same rows. Unchanged: the primary score, the readout rule, the fit, and the improvement rule (bootstrap interval above 0 and sign test p < 0.05, on balanced accuracy).
+
+**Why:** balanced accuracy keeps only whether the thresholded call is right. It ignores false calls inside a class, treats +1 vs −1 the same as +1 vs 0, depends on the 2 Hz and p < 0.01 cutoffs, and with 4 held-out −1 rows one row moves it by about 8 points. This was asked for to make the comparison more informative, not because of any result.
+
+**Added:** plain accuracy and per-class recall; macro-F1 and multiclass MCC (a model that calls −1 too often loses here); quadratic weighted kappa (ordinal: +1 vs −1 costs four times +1 vs 0); count of opposite-sign errors; one-vs-rest ROC AUC and their mean, computed from the mean change in Hz so they do not depend on the 2 Hz or p cutoffs; Spearman correlation of the mean change with the true sign; within-paper Spearman correlation of the mean change with the measured effect size (papers with at least 8 sized rows and 3 distinct sizes).
+
+**How they are used:** descriptive. Each gets a value per model and, for model minus Shiu, a 95% interval from resampling split groups (10,000 resamples, seed 0). They are not corrected for multiplicity and none of them can turn "no improvement shown in cross-validation" into an improvement; only the primary rule does that.
+
+**The −1 rule on behavior-only rows (open question, still Lucas's decision):** the Fig. 2 screen rows (72 of the 133 train rows, 106 of 200 overall) record only whether the fly extended its proboscis, so they can show +1 or 0 but not −1. Until he decides, both versions are reported: the primary as it stands (a −1 call on a screen row is a miss) and the alternative (a −1 call on a screen row counts as 0, as `balanced_accuracy_alt_minus1_rule`). The other four behavior-only rows (Ir94e and bitter with sucrose, PER) measure a drop from a baseline, so the alternative does not apply to them. **Decision (Lucas, 2026-12-07, before any fold result was seen): the primary score keeps the Phase 5 rule, so a −1 call on a screen row stays a miss.** He did not want to adopt the version that raises Shiu's score. The alternative is still reported next to it for every model, so a reader can see how much the choice matters. Keeping the rule from Phase 5 is also the pre-existing, unchanged setting, not a switch made after seeing results. On the train rows the alternative changes balanced accuracy by +0.025 for `shiu` (0.829 to 0.854), +0.011 for `fit5` and +0.003 for `fit5_low`.
+
+**What was known when this was written:** the Phase 5 per-row train outputs (`shiu`, `fit5`, `fit5_low`), on which the module was checked (`results/phase7/secondary_metrics_train.csv`, train rows only). No Phase 7 fold result had been seen, and no model has been scored on any test row.
+
+**Test:** `src/metrics7.py` refuses any test-side row. Producing these metrics on the test set means adding them to the test path of `src/score.py` by a further amendment, and the test call itself still needs Lucas's explicit permission.
+
+### Amendment 2 (2026-12-07, during the fold-1 held-out scoring; no test score exists)
+
+**Change:** none to the version 1 plan. This records that the round-2 split is frozen (`benchmark/split_round2.csv`, rule version 2 in `src/split6.py`; 88 usable rows, 61 train / 27 test). Lucas had said to freeze it if I judged it optimal; the version-1 proposal was not (twin rows across papers and one repeat of a Phase 4 test row), so rule version 2 was written and applied before any model saw these rows. Details are in STATUS.md, Session 7.
+
+**Version 1 does not use round-2 rows.** The fits and scores in this protocol are on the 133 Phase 4 train rows. Round-2 train rows (61) may enter a later version only after a protocol for that version is written and committed before fitting. Round-2 test rows (27) are never scored by any model until Lucas gives explicit typed permission, and they would join the one final test of all models together with the Phase 4 test rows. `src/score.py` does not read the round-2 split.
+
+**Known limit:** the round-2 train rows include two calibration rows (sugar GRNs to MN9). Shiu chose W_syn using that relation, so Shiu's calls on them are not independent of the benchmark; any version that trains on round-2 rows must say how those two rows are treated in the score.

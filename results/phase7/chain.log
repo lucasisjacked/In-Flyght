@@ -24,3 +24,27 @@
 [predict] circuits L4: 60/95
 [predict] circuits L4: 80/95
 [fit7] v1_fold_franconville2018 generation 16 (stage 2): 92 s; losses 0.1319-0.2584
+[fit7] v1_fold_franconville2018 generation 17 (stage 2): 247 s; losses 0.1414-0.2815
+[fit7] v1_fold_franconville2018 generation 18 (stage 2): 247 s; losses 0.1363-0.2133
+[fit7] v1_fold_franconville2018 generation 19 (stage 2): 240 s; losses 0.1363-0.2978
+[fit7] v1_fold_franconville2018 generation 20 (stage 2): 236 s; losses 0.1383-0.2878
+[fit7] v1_fold_franconville2018 fitted: {"global": 1.06736, "ach": 0.78238, "gaba": 0.94222, "glu": 0.82015, "da": 0.90634, "ser": 1.06552, "oct": 0.88546, "count_exp": 1.15652, "weak": 0.7904, "conf_gamma": 0.12999, "sign_update": 0.01633, "f_opto_imaging": 1.36155, "f_opto_behavior": 0.85063, "f_taste": 0.69306}
+[fit7] scored 32 heldout rows of v1_fold_franconville2018 in 1336 s -> results/phase7/v1_fold_franconville2018_heldout.csv
+[chain7 16:39:42] v1_fold_franconville2018 done
+[predict] circuits L4: 20/32
+[fit7] v1_fold_shiu2022 generation 1 (stage 1): 125 s; losses 0.3004-10.3130
+[chain7 17:35:04] v1_fold_franconville2018 already done
+[fit7] v1_fold_shiu2022: resuming at generation 1
+[fit7] v1_fold_shiu2022 generation 2 (stage 1): 135 s; losses 0.2734-10.4846
+[chain7 19:39:51] v1_fold_franconville2018 already done
+[fit7] v1_fold_shiu2022: resuming at generation 2
+[fit7] v1_fold_shiu2022 generation 3 (stage 1): 146 s; losses 0.3001-10.4003
+[fit7] v1_fold_shiu2022 generation 4 (stage 1): 323 s; losses 0.2590-0.4486
+[fit7] v1_fold_shiu2022 generation 5 (stage 1): 327 s; losses 0.2628-0.4301
+[fit7] v1_fold_shiu2022 generation 6 (stage 1): 340 s; losses 0.2720-10.3083
+[fit7] v1_fold_shiu2022 generation 7 (stage 1): 379 s; losses 0.3151-10.3964
+[fit7] v1_fold_shiu2022 generation 8 (stage 1): 368 s; losses 0.2871-10.4896
+[fit7] v1_fold_shiu2022 generation 9 (stage 1): 359 s; losses 0.2749-0.4187
+[fit7] v1_fold_shiu2022 generation 10 (stage 1): 352 s; losses 0.2755-0.3661
+[fit7] v1_fold_shiu2022 generation 11 (stage 2): 331 s; losses 0.2819-10.4158
+[fit7] v1_fold_shiu2022 generation 12 (stage 2): 316 s; losses 0.2886-0.4149

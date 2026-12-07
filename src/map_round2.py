@@ -160,7 +160,7 @@ def main():
             "method": f"{r.stim_method}; readout: {r.readout_method}",
             "outcome_sign": int(r.outcome_sign), "outcome_size": "", "effect_size": r.effect_size,
             "mapping_confidence": conf, "notes": r.evidence, "mapping_note": " | ".join(note),
-            "usable": usable, "calibration": False,
+            "usable": usable, "calibration": (m.stim_entity, m.readout_entity) == ("GRN_sugar", "MN9_E49"),
             "interaction": str(r.interaction).lower() == "yes", "group": r.paper_key,
             "source_key": f"{r.paper_key}:{m.stim_entity} -> {m.readout_entity}",
             "stim_n": len(s_ids), "readout_n": len(t_ids),

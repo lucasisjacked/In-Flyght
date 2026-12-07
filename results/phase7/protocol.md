@@ -66,7 +66,7 @@ Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Sh
 
 ## Amendments
 
-### Amendment 1 (2026-12-07, during the fold-1 fit at generation 17 of 20; PROPOSED, Lucas to confirm the list; no test score exists)
+### Amendment 1 (2026-12-07, during the fold-1 fit at generation 19 of 20; metrics list CONFIRMED by Lucas the same day, −1 rule decided below; no test score exists)
 
 **Change:** adds secondary metrics (`src/metrics7.py`), reported next to balanced accuracy for every model on the same rows. Unchanged: the primary score, the readout rule, the fit, and the improvement rule (bootstrap interval above 0 and sign test p < 0.05, on balanced accuracy).
 
@@ -76,7 +76,7 @@ Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Sh
 
 **How they are used:** descriptive. Each gets a value per model and, for model minus Shiu, a 95% interval from resampling split groups (10,000 resamples, seed 0). They are not corrected for multiplicity and none of them can turn "no improvement shown in cross-validation" into an improvement; only the primary rule does that.
 
-**The −1 rule on behavior-only rows (open question, still Lucas's decision):** the Fig. 2 screen rows (72 of the 133 train rows, 106 of 200 overall) record only whether the fly extended its proboscis, so they can show +1 or 0 but not −1. Until he decides, both versions are reported: the primary as it stands (a −1 call on a screen row is a miss) and the alternative (a −1 call on a screen row counts as 0, as `balanced_accuracy_alt_minus1_rule`). The other four behavior-only rows (Ir94e and bitter with sucrose, PER) measure a drop from a baseline, so the alternative does not apply to them. Which version is primary has to be recorded as a further amendment before any test call, and decided by what the behavior can show, not by which scores higher. On the train rows the alternative changes balanced accuracy by +0.025 for `shiu` (0.829 to 0.854), +0.011 for `fit5` and +0.003 for `fit5_low`.
+**The −1 rule on behavior-only rows (open question, still Lucas's decision):** the Fig. 2 screen rows (72 of the 133 train rows, 106 of 200 overall) record only whether the fly extended its proboscis, so they can show +1 or 0 but not −1. Until he decides, both versions are reported: the primary as it stands (a −1 call on a screen row is a miss) and the alternative (a −1 call on a screen row counts as 0, as `balanced_accuracy_alt_minus1_rule`). The other four behavior-only rows (Ir94e and bitter with sucrose, PER) measure a drop from a baseline, so the alternative does not apply to them. **Decision (Lucas, 2026-12-07, before any fold result was seen): the primary score keeps the Phase 5 rule, so a −1 call on a screen row stays a miss.** He did not want to adopt the version that raises Shiu's score. The alternative is still reported next to it for every model, so a reader can see how much the choice matters. Keeping the rule from Phase 5 is also the pre-existing, unchanged setting, not a switch made after seeing results. On the train rows the alternative changes balanced accuracy by +0.025 for `shiu` (0.829 to 0.854), +0.011 for `fit5` and +0.003 for `fit5_low`.
 
 **What was known when this was written:** the Phase 5 per-row train outputs (`shiu`, `fit5`, `fit5_low`), on which the module was checked (`results/phase7/secondary_metrics_train.csv`, train rows only). No Phase 7 fold result had been seen, and no model has been scored on any test row.
 

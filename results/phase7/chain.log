@@ -67,3 +67,4 @@
 [fit7] scored 23 heldout rows of v1_fold_shiu2022 in 282 s -> results/phase7/v1_fold_shiu2022_heldout.csv
 [chain7 21:31:02] v1_fold_shiu2022 done
 [chain7 21:31:02] v1_fold_shiu2022 done
+[fit7] v1_fold_shiu2024 generation 1 (stage 1): 139 s; losses 0.2848-0.5138

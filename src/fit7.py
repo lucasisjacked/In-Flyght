@@ -20,6 +20,7 @@ generation and the fit resumes from it.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import pickle
@@ -48,6 +49,7 @@ MAX_GEN = 20
 SIGMA0 = 0.15
 CMA_SEED = 1
 N_FIT_TRIALS = 5
+SCORE_CHUNK = 8   # rows per scoring chunk; each finished chunk is saved so a restart loses at most one
 STAGES = ((0.75, 0.5), (0.35, 0.25))        # (T_hz, T_t) for the first and second half of the generations
 
 
@@ -151,8 +153,25 @@ def fit(name: str, exclude: str | None, workers: int, max_gen: int = MAX_GEN):
 def score_rows(name: str, theta: dict, rows: pd.DataFrame, side: str, workers: int):
     """Real rule, whole brain, 30 scoring trials; writes results/phase7/<name>_<side>.csv."""
     t0 = time.time()
-    with Predictor7(rows, "whole", workers) as p:
-        res = p.run([theta], SCORE_SEEDS)[0]
+    # Scoring takes up to ~90 min and the machine can restart: score in chunks of SCORE_CHUNK rows and
+    # keep each finished chunk (results/phase7/score_partial/), keyed by theta and the row ids. A run
+    # is defined by (circuit, seeds, theta), so chunking does not change any row's result.
+    part_dir = P7 / "score_partial"
+    part_dir.mkdir(exist_ok=True)
+    tag = hashlib.md5((json.dumps(theta, sort_keys=True) + ",".join(rows.exp_id)).encode()).hexdigest()[:10]
+    pieces = []
+    for k, i in enumerate(range(0, len(rows), SCORE_CHUNK)):
+        f = part_dir / f"{name}_{side}_{tag}_{k:03d}.pkl"
+        if f.exists():
+            pieces.append(pd.read_pickle(f))
+            print(f"[fit7] {name}: scoring chunk {k} already done", flush=True)
+            continue
+        with Predictor7(rows.iloc[i:i + SCORE_CHUNK].reset_index(drop=True), "whole", workers) as p:
+            piece = p.run([theta], SCORE_SEEDS)[0]
+        piece.to_pickle(f)
+        pieces.append(piece)
+        print(f"[fit7] {name}: scored chunk {k} ({len(piece)} rows), {time.time() - t0:.0f} s so far", flush=True)
+    res = pd.concat(pieces, ignore_index=True)
     out = rows[["exp_id", "group", "split_group", "outcome_sign", "stim_cell_type", "readout_cell_type"]].merge(res, on="exp_id")
     cls = [classify(x) for x in out.delta_hz]
     out["pred_sign"] = [c[0] for c in cls]

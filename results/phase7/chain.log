@@ -84,3 +84,8 @@
 [fit7] v1_fold_shiu2024 generation 10 (stage 1): 233 s; losses 0.2729-0.4547
 [fit7] v1_fold_shiu2024 generation 11 (stage 2): 283 s; losses 0.2679-0.4595
 [fit7] v1_fold_shiu2024 generation 12 (stage 2): 282 s; losses 0.2240-0.4877
+[fit7] v1_fold_shiu2024 generation 13 (stage 2): 260 s; losses 0.2782-0.4278
+[fit7] v1_fold_shiu2024 generation 14 (stage 2): 255 s; losses 0.2750-0.4671
+[fit7] v1_fold_shiu2024 generation 15 (stage 2): 265 s; losses 0.2271-0.3188
+[fit7] v1_fold_shiu2024 generation 16 (stage 2): 264 s; losses 0.2555-0.3285
+[fit7] v1_fold_shiu2024 generation 17 (stage 2): 276 s; losses 0.2499-0.4248

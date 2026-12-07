@@ -1,0 +1,71 @@
+entity,field,pattern,field2,pattern2,ids_from,side,confidence,note
+ORN_ALL,cell_class,olfactory,,,,both,medium,"all ORNs, including maxillary palp glomeruli (an antennal-nerve stimulus reaches antennal ORNs only)"
+ORN_VM7,cell_type,ORN_VM7[dv],,,,both,high,VM7d + VM7v ORNs (VM7 in the older naming)
+ORN_VM7_VA7l,cell_type,ORN_VM7[dv]|ORN_VA7l,,,,both,high,VM7 and VA7l ORNs together
+ORN_4gl,cell_type,ORN_(DM6|VM2|DL5|DM4),,,,both,medium,"ORNs of glomeruli DM6, VM2, DL5, DM4 (pooled)"
+PN_4gl,cell_type,(DM6|VM2|DL5|DM4)_\w*PN,cell_class,ALPN,,both,medium,"PNs of glomeruli DM6, VM2, DL5, DM4 (pooled)"
+PN_DL5_DM6_VM2,cell_type,(DL5|DM6|VM2)_\w*PN,cell_class,ALPN,,both,medium,"PNs of glomeruli DL5, DM6, VM2 (pooled)"
+PN_VM7,cell_type,VM7[dv]_adPN,cell_class,ALPN,,both,high,VM7d + VM7v PNs
+PN_Mz19,cell_type,(DA1|VA1d|DC3)_\w*PN,cell_class,ALPN,,both,medium,"Mz19 PNs taken as DA1, VA1d and DC3 PNs (the paper does not say which glomeruli; this is the usual Mz19 pattern)"
+ALPN_all,cell_class,ALPN,,,,both,medium,"all antennal lobe PNs (uni- and multiglomerular, ACh and GABA)"
+ALPN_ach,cell_class,ALPN,top_nt,acetylcholine,,both,medium,"cholinergic antennal lobe PNs (excitatory PNs, uni- and multiglomerular)"
+ALPN_adPN,cell_class,ALPN,cell_type,.*_adPN,,both,medium,antennal lobe PNs whose type name ends in adPN (anterior-dorsal cluster)
+ALLN_glu,cell_class,ALLN,top_nt,glutamate,,both,medium,glutamatergic antennal lobe local neurons (by predicted transmitter)
+ALLN_gaba,cell_class,ALLN,top_nt,gaba,,both,medium,GABAergic antennal lobe local neurons (by predicted transmitter)
+LHN_PD2a1,hemibrain_type,LHPD2a1,,,,both,high,"hemibrain LHPD2a1 (paper's LHN1, PD2a1 subtype)"
+LHN_PV5a1,hemibrain_type,LHPV5a1,,,,both,high,hemibrain LHPV5a1 (paper's LHN2)
+LHN_aSP_f,cell_type,aSP-f.*,,,,both,medium,aSP-f1 to aSP-f4 (fru+ aSP-f cluster)
+LHN_aSP_g,cell_type,aSP-g.*,,,,both,medium,aSP-g types (fru+ aSP-g cluster)
+LHN_LHAV1a1,hemibrain_type,LHAV1a1,,,,both,high,hemibrain LHAV1a1
+CSD,hemibrain_type,CSD,,,,both,high,"serotonergic deutocerebral neurons (CSD, one per hemisphere)"
+GRN_sugar,,,,,shiu2022_001:stim,both,high,"Shiu's sugar GRN set (Gr5a), the set Phase 4 used for sugar rows"
+GRN_bitter,,,,,shiu2022_002:stim,both,high,"Shiu's bitter GRN set (Gr66a), the set Phase 4 used for bitter rows"
+GRN_water,,,,,shiu2022_008:stim,both,high,"Shiu's water GRN set, the set Phase 4 used for water rows"
+MN9_E49,cell_type,CB0701,,,,both,medium,"FlyWire CB0701 = MN9 (rostrum protraction). E49-Gal4 taken as MN9 (Gordon & Scott 2009's motor neuron 1, Schwarz 2017 numbering); not confirmed from the papers' own text"
+DNg28,cell_type,DNg28,,,,both,high,DNg28 (bitter-SEL descending neurons)
+IPC,cell_type,IPC,,,,both,high,insulin-producing cells
+DH44,cell_type,DH44,,,,both,high,DH44 pars intercerebralis neurons
+EPG,cell_type,EPG,,,,both,high,E-PG
+PEN1,cell_type,PEN_a.PEN1.,,,,both,high,P-EN1 (PEN_a)
+PEN2,cell_type,PEN_b.PEN2.,,,,both,high,P-EN2 (PEN_b)
+ER2,cell_type,ER2,,,,both,medium,R2 ring neurons taken as ER2
+ER4d,cell_type,ER4d,,,,both,medium,R4d ring neurons taken as ER4d
+ER5,cell_type,ER5,,,,both,medium,R5 ring neurons taken as ER5
+SpsP,cell_type,SpsP,,,,both,high,SpsP (S-P)
+PFNd,cell_type,PFNd,,,,both,high,PFNd
+LC4,cell_type,LC4,,,,both,high,LC4
+LC9,cell_type,LC9,,,,both,high,LC9
+LC10,cell_type,LC10.*,,,,both,medium,LC10 (all LC10a-f; the paper does not say which subtype)
+LC10a,cell_type,LC10a,,,,both,high,LC10a
+LC11,cell_type,LC11,,,,both,high,LC11
+LC16,cell_type,LC16,,,,both,high,LC16
+LC17,cell_type,LC17,,,,both,high,LC17
+T2,cell_type,T2,,,,both,high,T2 (not T2a)
+T3,cell_type,T3,,,,both,high,T3
+T4T5,cell_type,T[45][a-d],,,,both,high,T4 and T5 (all subtypes)
+L2,cell_type,L2,,,,both,high,L2 lamina monopolar cells
+LPi34,cell_type,LPi0[34],,,,both,medium,LPi3-4 taken as LPi03 + LPi04
+VS,cell_type,VS\d,,,,both,high,VS cells (VS1-VS8)
+DNp09,hemibrain_type,DNp09,,,,both,high,P9 (DNp09)
+GF,cell_type,DNp01,,,,both,high,giant fiber (DNp01; hemibrain_type is Giant Fiber)
+LNv_all,cell_sub_class,LNv,,,,both,medium,all PDF LNv (s-LNv + l-LNv); PDF drivers label both
+lLNv,cell_type,l-LNv,,,,both,high,l-LNv
+LNd,cell_type,LNd_.*,,,,both,high,LNd
+DN1a,cell_type,DN1a,,,,both,high,DN1a
+SAG,hemibrain_type,SAG,,,,both,high,SAG ascending neurons
+pC1a,cell_type,pC1a,,,,both,high,pC1a
+pC1b,cell_type,pC1b,,,,both,high,pC1b
+pC1c,cell_type,pC1c,,,,both,high,pC1c
+pC1d,cell_type,pC1d,,,,both,high,pC1d
+pC1e,cell_type,pC1e,,,,both,high,pC1e
+pC1_ace,cell_type,pC1[ace],,,,both,medium,"pC1a, pC1c, pC1e (the pC1-SS1 line)"
+oviDN,cell_type,oviDN.*,,,,both,high,oviDNa (a and b) and oviDNb
+oviDNa,cell_type,oviDNa.*,,,,both,high,oviDNa
+oviDNb,cell_type,oviDNb,,,,both,high,oviDNb
+oviIN,cell_type,oviIN,,,,both,high,oviIN
+APL,cell_type,APL,,,,both,high,APL
+KC_ab,cell_type,KCab.*,,,,both,high,"alpha/beta Kenyon cells (KCab, KCab-p)"
+KC_apbp,cell_type,KCapbp-.*|KCa'b'.*,,,,both,high,alpha'/beta' Kenyon cells
+KC_g,cell_type,KCg-.*,,,,both,high,gamma Kenyon cells
+MBON11,cell_type,MBON11,,,,both,high,MBON-gamma1pedc>alpha/beta (MVP2) = MBON11
+OA_VPM4,hemibrain_type,OA-VPM4,,,,both,high,OA-VPM4

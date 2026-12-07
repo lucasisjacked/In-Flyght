@@ -33,3 +33,5 @@
 [chain7 16:39:42] v1_fold_franconville2018 done
 [predict] circuits L4: 20/32
 [fit7] v1_fold_shiu2022 generation 1 (stage 1): 125 s; losses 0.3004-10.3130
+[chain7 17:35:04] v1_fold_franconville2018 already done
+[fit7] v1_fold_shiu2022: resuming at generation 1

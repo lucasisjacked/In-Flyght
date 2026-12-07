@@ -81,3 +81,11 @@ Unchanged from `results/phase5/protocol.md` sections 2–4: v783 whole brain, Sh
 **What was known when this was written:** the Phase 5 per-row train outputs (`shiu`, `fit5`, `fit5_low`), on which the module was checked (`results/phase7/secondary_metrics_train.csv`, train rows only). No Phase 7 fold result had been seen, and no model has been scored on any test row.
 
 **Test:** `src/metrics7.py` refuses any test-side row. Producing these metrics on the test set means adding them to the test path of `src/score.py` by a further amendment, and the test call itself still needs Lucas's explicit permission.
+
+### Amendment 2 (2026-12-07, during the fold-1 held-out scoring; no test score exists)
+
+**Change:** none to the version 1 plan. This records that the round-2 split is frozen (`benchmark/split_round2.csv`, rule version 2 in `src/split6.py`; 88 usable rows, 61 train / 27 test). Lucas had said to freeze it if I judged it optimal; the version-1 proposal was not (twin rows across papers and one repeat of a Phase 4 test row), so rule version 2 was written and applied before any model saw these rows. Details are in STATUS.md, Session 7.
+
+**Version 1 does not use round-2 rows.** The fits and scores in this protocol are on the 133 Phase 4 train rows. Round-2 train rows (61) may enter a later version only after a protocol for that version is written and committed before fitting. Round-2 test rows (27) are never scored by any model until Lucas gives explicit typed permission, and they would join the one final test of all models together with the Phase 4 test rows. `src/score.py` does not read the round-2 split.
+
+**Known limit:** the round-2 train rows include two calibration rows (sugar GRNs to MN9). Shiu chose W_syn using that relation, so Shiu's calls on them are not independent of the benchmark; any version that trains on round-2 rows must say how those two rows are treated in the score.

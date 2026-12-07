@@ -18,7 +18,7 @@ What this project does **not** do: it does not measure real synaptic strength. A
 | 3 | Sensitivity analysis of the weight assumptions | done (`results/phase3/`) |
 | 4 | Benchmark table of published experiments, frozen train/test split | done (`benchmark/`) |
 | 5 | Five global weight corrections (CMA-ES), protocol committed before scoring | `fit5` done on train: lower fit loss, but lower balanced accuracy than Shiu (0.73 vs 0.83); `fit5_low` (global down to 0.6) done on train: 0.70; not tested (`results/phase5/`) |
-| 6 | More benchmark data: new papers, new rows (−1 rows first, effect sizes recorded), their own frozen split (the search brief) | extraction done (749 rows, 166 papers); FlyWire mapping drafted for the `yes` rows (88 usable, `benchmark/round2/mapping/`); no split frozen |
+| 6 | More benchmark data: new papers, new rows (−1 rows first, effect sizes recorded), their own frozen split (the search brief) | extraction done (749 rows, 166 papers); FlyWire mapping drafted for the `yes` rows (88 usable, `benchmark/round2/mapping/`); split frozen 2026-12-07 (61 train / 27 test, `benchmark/split_round2.csv`) |
 | 7 | Model v2 (`results/phase7/plan.md`): reach analysis first; knobs in tiers (transmitter incl. signed modulators, transmitter confidence, receptor identity, pooled pathway scales, stimulus strength per method, adaptation); a smooth loss equal to the score in the limit; leave-one-paper-out nested cross-validation; surrogate rate model to fit many knobs, checked on the spiking model; optional ensemble. Ends with one test of every model at once (`shiu`, `fit5`, `fit5_low`, `phase7`) | version 1: cross-validation chain running (`results/phase7/chain.log`); not tested |
 | 8 | Write-up, walkthrough, Colab notebook | not started |
 

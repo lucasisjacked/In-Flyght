@@ -10,7 +10,7 @@ Nothing here has been fitted, split or scored, and no model has seen these rows.
 
 ## Result
 
-88 of 253 rows are usable (50 high, 38 medium; +1: 57, 0: 13, -1: 18; 32 papers). 165 are not: 26 set aside on purpose, with the reason written in `rows_map.csv` (Barber 7, Liu & Wilson 6, Mauss 2014 4, Kohl 3, Inada 3, Sayin 1, Wang 1, Kazama 1), and 139 left unmapped by default because the stimulus or readout could not be matched to an annotated type (Jeanne 2018 alone is 40).
+88 of 253 rows are usable (52 high, 36 medium; +1: 57, 0: 13, -1: 18; 32 papers). 165 are not: 26 set aside on purpose, with the reason written in `rows_map.csv` (Barber 7, Liu & Wilson 6, Mauss 2014 4, Kohl 3, Inada 3, Sayin 1, Wang 1, Kazama 1), and 139 left unmapped by default because the stimulus or readout could not be matched to an annotated type (Jeanne 2018 alone is 40).
 
 Confidence follows Phase 4: **high** = the paper's cell type is one annotated type (or the ORNs / PNs of one glomerulus); **medium** = a class or lineage that contains the paper's cells plus others, or a type I had to assume.
 
@@ -18,7 +18,7 @@ Confidence follows Phase 4: **high** = the paper's cell type is one annotated ty
 
 1. **Pooled sets.** Rows with "GABAergic LNs", "PNs" or "ORNs" as a population use every annotated neuron of that class and transmitter (`ALLN_gaba` 147, `ALPN_ach` 474, `ORN_ALL` 2,279). The paper's driver labels a subset. All are medium.
 2. **Root 2008 row 002:** the paper's glomerulus VA1lm is taken as annotation VA1v (Or47b). Capped at medium.
-3. **E49 = MN9.** Gordon & Scott 2009 row 001 and Harris 2015 row 001 (sugar GRNs to the E49 motor neuron) map E49 to FlyWire `CB0701` (MN9). Neither paper says MN9; the identification is from memory of Schwarz 2017 and is not checked. These are the two sugar-GRN-to-MN9 rows that Phase 4 lacked (Shiu calibrated W_syn on that relation), so they decide whether any calibration row exists. Medium.
+3. **E49 = MN9 (checked).** Gordon & Scott 2009 row 001 and Harris 2015 row 001 (sugar GRNs to the E49 motor neuron) map E49 to FlyWire `CB0701` (MN9). Neither paper says MN9, but `data/benchmark_sources/fbbt.obo` lists "E49 motor neuron" (FlyBase FBrf0206709) and "proboscis motor neuron mn9" as exact synonyms of the term whose synonym is CB0701 (checked 2026-12-07). High. These are the sugar-GRN-to-MN9 rows that Phase 4 lacked (Shiu calibrated W_syn on that relation), so they are flagged `calibration = True` and are train-only.
 4. **Mz19 PNs** (Coates 2017) are taken as DA1, VA1d and DC3 PNs. The paper does not say which glomeruli. Medium.
 5. **Ring neurons** R2, R4d, R5 are taken as ER2, ER4d, ER5. LC10 (Bidaye 2020 row 005) uses all LC10a-f. LPi3-4 (Mauss 2015) is LPi03 + LPi04. Medium.
 6. **Taste stimuli** reuse Shiu's own GRN sets from Phase 4 (sugar 21, bitter 21, water 18; labellar). Yao & Scott row 016 stimulates proboscis and legs; the leg GRNs are not in the set.

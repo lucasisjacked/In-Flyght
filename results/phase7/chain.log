@@ -27,3 +27,5 @@
 [fit7] v1_fold_franconville2018 generation 17 (stage 2): 247 s; losses 0.1414-0.2815
 [fit7] v1_fold_franconville2018 generation 18 (stage 2): 247 s; losses 0.1363-0.2133
 [fit7] v1_fold_franconville2018 generation 19 (stage 2): 240 s; losses 0.1363-0.2978
+[fit7] v1_fold_franconville2018 generation 20 (stage 2): 236 s; losses 0.1383-0.2878
+[fit7] v1_fold_franconville2018 fitted: {"global": 1.06736, "ach": 0.78238, "gaba": 0.94222, "glu": 0.82015, "da": 0.90634, "ser": 1.06552, "oct": 0.88546, "count_exp": 1.15652, "weak": 0.7904, "conf_gamma": 0.12999, "sign_update": 0.01633, "f_opto_imaging": 1.36155, "f_opto_behavior": 0.85063, "f_taste": 0.69306}

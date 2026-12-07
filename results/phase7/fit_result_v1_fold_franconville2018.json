@@ -1,0 +1,107 @@
+{
+ "name": "v1_fold_franconville2018",
+ "exclude": "franconville2018",
+ "theta": {
+  "global": 1.06736,
+  "ach": 0.78238,
+  "gaba": 0.94222,
+  "glu": 0.82015,
+  "da": 0.90634,
+  "ser": 1.06552,
+  "oct": 0.88546,
+  "count_exp": 1.15652,
+  "weak": 0.7904,
+  "conf_gamma": 0.12999,
+  "sign_update": 0.01633,
+  "f_opto_imaging": 1.36155,
+  "f_opto_behavior": 0.85063,
+  "f_taste": 0.69306
+ },
+ "loss_stage2": 0.13033,
+ "from_generation": 11,
+ "start_loss_stage1": 0.214,
+ "generations": 20,
+ "evaluations": 200,
+ "lambda": 0.01,
+ "cap": 0.5,
+ "popsize": 10,
+ "sigma0": 0.15,
+ "cma_seed": 1,
+ "n_fit_trials": 5,
+ "fit_seeds": [
+  6000000,
+  6000001,
+  6000002,
+  6000003,
+  6000004
+ ],
+ "stages": [
+  [
+   0.75,
+   0.5
+  ],
+  [
+   0.35,
+   0.25
+  ]
+ ],
+ "n_fit_rows": 101,
+ "bounds": {
+  "global": [
+   0.6,
+   1.25
+  ],
+  "ach": [
+   0.5,
+   2.0
+  ],
+  "gaba": [
+   0.25,
+   4.0
+  ],
+  "glu": [
+   0.25,
+   4.0
+  ],
+  "da": [
+   -1.0,
+   2.0
+  ],
+  "ser": [
+   -1.0,
+   2.0
+  ],
+  "oct": [
+   -1.0,
+   2.0
+  ],
+  "count_exp": [
+   0.5,
+   1.25
+  ],
+  "weak": [
+   0.0,
+   2.0
+  ],
+  "conf_gamma": [
+   0.0,
+   2.0
+  ],
+  "sign_update": [
+   0.0,
+   1.0
+  ],
+  "f_opto_imaging": [
+   0.25,
+   2.0
+  ],
+  "f_opto_behavior": [
+   0.25,
+   2.0
+  ],
+  "f_taste": [
+   0.25,
+   2.0
+  ]
+ }
+}

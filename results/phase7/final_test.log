@@ -1,0 +1,10 @@
+[final_test_chain 20:17:57] final fits done and committed; starting the one-time test of every model (no scores are printed)
+[final_test] shiu: chunk 1 of 12 done, 64 s
+[final_test] shiu: chunk 2 of 12 done, 249 s
+[final_test] shiu: chunk 3 of 12 done, 295 s
+[final_test] shiu: chunk 4 of 12 done, 325 s
+[final_test] shiu: chunk 5 of 12 done, 426 s
+[final_test] shiu: chunk 6 of 12 done, 566 s
+[final_test] shiu: chunk 7 of 12 done, 568 s
+[final_test] shiu: chunk 8 of 12 done, 662 s
+[final_test] shiu: chunk 9 of 12 done, 1359 s

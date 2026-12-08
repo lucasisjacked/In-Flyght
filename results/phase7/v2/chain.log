@@ -85,3 +85,11 @@
 [fit8] v2g_fold3 chosen (a fitted candidate): {"global": 0.96993, "ach": 0.95717, "gaba": 1.03488, "glu": 0.95228, "da": 0.97076, "ser": 0.99988, "oct": 1.04191, "count_exp": 1.07819, "weak": 0.81848, "conf_gamma": 0.00092, "sign_update": 0.04321, "pre_sensory": 1.1673, "pre_central": 0.91094, "pre_ascdesc": 1.02718, "pre_visual": 0.98703, "f_opto_imaging": 1.06445, "f_opto_behavior": 0.97326, "f_taste": 0.93249, "f_other": 1.10526}
 [fit8] v2g_fold3: scored chunk 0 (8 rows), 245 s so far
 [fit8] v2g_fold3: scored chunk 1 (8 rows), 759 s so far
+[fit8] v2g_fold3: scored chunk 2 (8 rows), 1011 s so far
+[fit8] v2g_fold3: scored chunk 3 (8 rows), 1054 s so far
+[fit8] v2g_fold3: scored chunk 4 (8 rows), 1065 s so far
+[fit8] v2g_fold3: scored chunk 5 (8 rows), 1225 s so far
+[fit8] v2g_fold3: scored chunk 6 (8 rows), 1622 s so far
+[fit8] v2g_fold3: scored chunk 7 (8 rows), 2355 s so far
+[fit8] v2g_fold3: scored chunk 8 (1 rows), 2395 s so far
+[fit8] scored 65 heldout rows of v2g_fold3 in 2395 s -> results/phase7/v2/v2g_fold3_heldout.csv

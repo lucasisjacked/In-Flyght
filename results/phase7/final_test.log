@@ -21,3 +21,17 @@
 [final_test] fit5: chunk 7 of 12 done, 72 s
 [final_test] fit5: chunk 8 of 12 done, 85 s
 [final_test] fit5: chunk 9 of 12 done, 352 s
+[final_test] fit5: chunk 10 of 12 done, 813 s
+[final_test] fit5: chunk 11 of 12 done, 1037 s
+[final_test] fit5: chunk 12 of 12 done, 1288 s
+[final_test] fit5 scored on 94 test rows (no score printed; use src/final_report.py after all five)
+[final_test] fit5_low: chunk 1 of 12 done, 5 s
+[final_test] fit5_low: chunk 2 of 12 done, 16 s
+[final_test] fit5_low: chunk 3 of 12 done, 24 s
+[final_test] fit5_low: chunk 4 of 12 done, 31 s
+[final_test] fit5_low: chunk 5 of 12 done, 35 s
+[final_test] fit5_low: chunk 6 of 12 done, 61 s
+[final_test] fit5_low: chunk 7 of 12 done, 63 s
+[final_test] fit5_low: chunk 8 of 12 done, 74 s
+[final_test] fit5_low: chunk 9 of 12 done, 342 s
+[final_test] fit5_low: chunk 10 of 12 done, 841 s

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Phase 7 version 2: folds 1-3, the cross-validation summary, then the final fit, one after another
+# Phase 7 version 2: group-level folds 1-3 (paper-level fold 1 was run by hand), the cross-validation summary, then the final fit, one after another
 # (results/phase7/protocol_v2.md), committing and pushing after each step. Train rows only.
 #   nohup setsid bash scripts/phase8_run_chain.sh > /tmp/chain8_stdout.log 2>&1 < /dev/null & disown
 set -uo pipefail
@@ -32,9 +32,9 @@ run_fit () {   # name, fold-arg...
   say "$name done"
   commit "Phase 7 v2: $name finished"
 }
-for k in 1 2 3; do run_fit "v2_fold$k" --fold "$k" || exit 1; done
-python3 src/cv8.py >> "$LOGF" 2>&1 || { say "cv summary failed"; exit 1; }
-say "CV: $(python3 -c "import json; d=json.load(open('results/phase7/v2/cv_summary_v2.json')); print('v2', d['v2_cv_balanced_accuracy'], 'shiu', d['shiu_balanced_accuracy'], 'improvement', d['improvement_in_cv'])")"
+for k in 1 2 3; do run_fit "v2g_fold$k" --fold "$k" --scheme group || exit 1; done
+python3 src/cv8.py --prefix v2g >> "$LOGF" 2>&1 || { say "cv summary failed"; exit 1; }
+say "CV (group-level): $(python3 -c "import json; d=json.load(open('results/phase7/v2/cv_summary_v2g.json')); print('v2', d['v2_cv_balanced_accuracy'], 'shiu', d['shiu_balanced_accuracy'], 'improvement', d['improvement_in_cv'])")"
 commit "Phase 7 v2: cross-validation summary"
 run_fit v2_final || exit 1
 say "chain finished; test set not touched"

@@ -1,6 +1,7 @@
 """Phase 7 version 2: fit the version 2 knobs on train rows (Phase 4 train + round-2 train).
 
-  python3 src/fit8.py --name v2_fold1 --fold 1     # fold 1's rows held out, scored after the fit
+  python3 src/fit8.py --name v2_fold1 --fold 1     # paper-level fold 1's rows held out, scored after the fit
+  python3 src/fit8.py --name v2g_fold1 --fold 1 --scheme group   # group-level fold 1 (results/phase7/v2/folds_group.csv)
   python3 src/fit8.py --name v2_final              # all 194 train rows
 
 Rules: results/phase7/protocol_v2.md (committed before any fit). Train rows only: src/data8.py
@@ -88,9 +89,9 @@ def stage_of(gen: int, max_gen: int) -> int:
     return 0 if gen <= max_gen // 2 else 1
 
 
-def setup(exclude_fold: int | None):
+def setup(exclude_fold: int | None, scheme: str = "paper"):
     rows = load_rows8("train", "all")
-    folds = pd.read_csv(V2 / "folds.csv")[["exp_id", "fold"]]
+    folds = pd.read_csv(V2 / ("folds.csv" if scheme == "paper" else "folds_group.csv"))[["exp_id", "fold"]]
     rows = rows.merge(folds, on="exp_id", how="left")
     assert rows.fold.notna().all()
     held = rows[rows.fold == exclude_fold].reset_index(drop=True) if exclude_fold else None
@@ -124,9 +125,9 @@ def evaluate(p, pc, thetas, seeds, can_seeds, limits, can_lim, outcomes, weights
     return out
 
 
-def fit(name: str, fold: int | None, workers: int, max_gen: int = MAX_GEN):
+def fit(name: str, fold: int | None, workers: int, max_gen: int = MAX_GEN, scheme: str = "paper"):
     import cma
-    rows, fit_rows, held, fit_circ, lim_repr, can_rows, can_lim = setup(fold)
+    rows, fit_rows, held, fit_circ, lim_repr, can_rows, can_lim = setup(fold, scheme)
     outcomes = fit_rows.set_index("exp_id").outcome_sign
     weights = row_weights(outcomes.to_numpy(), fit_rows.set_index("exp_id").group.to_numpy(), CAP)
     state = V2 / "fit_state" / name
@@ -175,7 +176,7 @@ def fit(name: str, fold: int | None, workers: int, max_gen: int = MAX_GEN):
             best = int(re.loss.iloc[1:].idxmin()) if len(re) > 1 else 0
             collapse = best == 0 or re.loss.iloc[best] > re.loss.iloc[0] - MARGIN
             theta = dict(SHIU) if collapse else cands[best - 1]
-            out = {"name": name, "fold": fold, "theta": theta, "collapsed_to_shiu": bool(collapse), "margin": MARGIN,
+            out = {"name": name, "fold": fold, "scheme": scheme, "theta": theta, "collapsed_to_shiu": bool(collapse), "margin": MARGIN,
                    "reeval_loss": {r.candidate: round(r.loss, 5) for r in re.itertuples()},
                    "generations": int(es.countiter), "lambda": LAM, "cap": CAP, "popsize": POPSIZE, "sigma0": SIGMA0,
                    "cma_seed": CMA_SEED, "n_fit_trials": N_FIT_TRIALS, "n_canaries": N_CANARIES, "canaries": list(can_rows.exp_id),
@@ -232,8 +233,9 @@ def main():
     ap.add_argument("--fold", type=int, default=None, choices=[None, 1, 2, 3])
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--max-gen", type=int, default=MAX_GEN)
+    ap.add_argument("--scheme", default="paper", choices=["paper", "group"])
     a = ap.parse_args()
-    fit(a.name, a.fold, a.workers, a.max_gen)
+    fit(a.name, a.fold, a.workers, a.max_gen, a.scheme)
 
 
 if __name__ == "__main__":

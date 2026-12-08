@@ -93,3 +93,4 @@
 [fit8] v2g_fold3: scored chunk 7 (8 rows), 2355 s so far
 [fit8] v2g_fold3: scored chunk 8 (1 rows), 2395 s so far
 [fit8] scored 65 heldout rows of v2g_fold3 in 2395 s -> results/phase7/v2/v2g_fold3_heldout.csv
+[chain8 15:16:59] v2g_fold3 done

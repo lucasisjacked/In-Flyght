@@ -82,7 +82,7 @@ def stage_of(gen: int, max_gen: int) -> int:
     return 0 if gen <= max_gen // 2 else 1
 
 
-def fit(name: str, exclude: str | None, workers: int, max_gen: int = MAX_GEN):
+def fit(name: str, exclude: str | None, workers: int, max_gen: int = MAX_GEN, score: bool = True):
     import cma
     rows_all = load_rows("train")
     fit_rows = rows_all[rows_all.group != exclude].reset_index(drop=True) if exclude else rows_all
@@ -147,7 +147,10 @@ def fit(name: str, exclude: str | None, workers: int, max_gen: int = MAX_GEN):
            "n_fit_rows": int(len(fit_rows)), "bounds": {k: list(v) for k, v in BOUNDS.items()}}
     json.dump(out, open(res_path, "w"), indent=1)
     print(f"[fit7] {name} fitted: {json.dumps(theta)}", flush=True)
-    score_rows(name, theta, held if exclude else rows_all, "heldout" if exclude else "train", workers)
+    if score:
+        score_rows(name, theta, held if exclude else rows_all, "heldout" if exclude else "train", workers)
+    else:
+        print(f"[fit7] {name}: fit finished, in-sample train scoring skipped (--no-score)", flush=True)
 
 
 def score_rows(name: str, theta: dict, rows: pd.DataFrame, side: str, workers: int):
@@ -190,8 +193,9 @@ def main():
     ap.add_argument("--exclude", default=None, choices=[None, "franconville2018", "shiu2022", "shiu2024", "hampel2015"])
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--max-gen", type=int, default=MAX_GEN)
+    ap.add_argument("--no-score", action="store_true", help="skip the in-sample train scoring after a final fit")
     a = ap.parse_args()
-    fit(a.name, a.exclude, a.workers, a.max_gen)
+    fit(a.name, a.exclude, a.workers, a.max_gen, score=not a.no_score)
 
 
 if __name__ == "__main__":

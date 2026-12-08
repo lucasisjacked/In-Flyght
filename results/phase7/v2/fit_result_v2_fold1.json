@@ -1,0 +1,129 @@
+{
+ "name": "v2_fold1",
+ "fold": 1,
+ "theta": {
+  "global": 0.97177,
+  "ach": 0.93735,
+  "gaba": 0.94616,
+  "glu": 1.04487,
+  "da": 0.83133,
+  "ser": 0.857,
+  "oct": 0.75931,
+  "count_exp": 0.87136,
+  "weak": 1.13071,
+  "conf_gamma": 0.0048,
+  "sign_update": 0.04547,
+  "pre_sensory": 0.97825,
+  "pre_central": 0.82656,
+  "pre_ascdesc": 0.87212,
+  "pre_visual": 0.9115,
+  "f_opto_imaging": 1.45083,
+  "f_opto_behavior": 1.06091,
+  "f_taste": 0.76149,
+  "f_other": 1.271
+ },
+ "collapsed_to_shiu": false,
+ "margin": 0.005,
+ "reeval_loss": {
+  "shiu": 0.42293,
+  "top1": 0.39861,
+  "top2": 0.39218,
+  "top3": 0.3976,
+  "top4": 0.38426
+ },
+ "generations": 14,
+ "lambda": 0.1,
+ "cap": 0.5,
+ "popsize": 10,
+ "sigma0": 0.1,
+ "cma_seed": 1,
+ "n_fit_trials": 5,
+ "n_canaries": 6,
+ "canaries": [
+  "franconville2018_026",
+  "Kim_HS_2025_Curr_Biol_001",
+  "franconville2018_003",
+  "Hong_and_Wilson_2015_Neuron_008",
+  "franconville2018_049",
+  "Wang_F_2020_Nature_004"
+ ],
+ "n_fit_rows": 111,
+ "bounds": {
+  "global": [
+   0.7,
+   1.15
+  ],
+  "ach": [
+   0.6,
+   1.6
+  ],
+  "gaba": [
+   0.25,
+   4.0
+  ],
+  "glu": [
+   0.25,
+   4.0
+  ],
+  "da": [
+   -1.0,
+   2.0
+  ],
+  "ser": [
+   -1.0,
+   2.0
+  ],
+  "oct": [
+   -1.0,
+   2.0
+  ],
+  "count_exp": [
+   0.5,
+   1.25
+  ],
+  "weak": [
+   0.0,
+   2.0
+  ],
+  "conf_gamma": [
+   0.0,
+   2.0
+  ],
+  "sign_update": [
+   0.0,
+   1.0
+  ],
+  "f_opto_imaging": [
+   0.25,
+   2.0
+  ],
+  "f_opto_behavior": [
+   0.25,
+   2.0
+  ],
+  "f_taste": [
+   0.25,
+   2.0
+  ],
+  "f_other": [
+   0.25,
+   2.0
+  ],
+  "pre_sensory": [
+   0.5,
+   2.0
+  ],
+  "pre_central": [
+   0.5,
+   2.0
+  ],
+  "pre_ascdesc": [
+   0.5,
+   2.0
+  ],
+  "pre_visual": [
+   0.5,
+   2.0
+  ]
+ }
+}

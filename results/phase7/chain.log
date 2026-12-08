@@ -193,3 +193,5 @@
 }
 [chain7 01:19:53] CV: v1 0.7354 shiu 0.8291 improvement False
 [chain7 01:19:53] CV: v1 0.7354 shiu 0.8291 improvement False
+[fit7] v1_final generation 1 (stage 1): 177 s; losses 0.2522-10.2708
+[fit7] v1_final generation 2 (stage 1): 434 s; losses 0.2814-10.2953

@@ -1,0 +1,12 @@
+[baseline8] chunk 0: 6 rows, 1138 s
+[baseline8] chunk 1: 6 rows, 1930 s
+[baseline8] chunk 2: 6 rows, 2511 s
+[baseline8] chunk 3: 6 rows, 3312 s
+[baseline8] chunk 4: 6 rows, 3701 s
+[baseline8] chunk 5: 6 rows, 3887 s
+[baseline8] chunk 6: 6 rows, 4707 s
+[baseline8] chunk 7: 6 rows, 5128 s
+[baseline8] chunk 8: 6 rows, 5922 s
+[baseline8] chunk 9: 6 rows, 6687 s
+[baseline8] chunk 10: 1 rows, 6988 s
+[baseline8] Shiu on round-2 train: balanced accuracy 0.547; recalls {1: 0.9487179487179487, 0: 0.0, -1: 0.6923076923076923}; 6988 s

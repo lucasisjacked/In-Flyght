@@ -1,0 +1,71 @@
+{
+ "rows": 194,
+ "v2_cv_balanced_accuracy": 0.6717,
+ "shiu_balanced_accuracy": 0.775,
+ "per_fold": {
+  "1": {
+   "n": 65,
+   "v2": 0.6444,
+   "shiu": 0.6444,
+   "calls_changed": 0
+  },
+  "2": {
+   "n": 64,
+   "v2": 0.6486,
+   "shiu": 0.7993,
+   "calls_changed": 8
+  },
+  "3": {
+   "n": 65,
+   "v2": 0.6929,
+   "shiu": 0.8225,
+   "calls_changed": 3
+  }
+ },
+ "recall_+1": {
+  "v2_cv": 0.8382,
+  "shiu": 0.8971,
+  "n": 68
+ },
+ "recall_+0": {
+  "v2_cv": 0.6117,
+  "shiu": 0.6019,
+  "n": 103
+ },
+ "recall_-1": {
+  "v2_cv": 0.5652,
+  "shiu": 0.8261,
+  "n": 23
+ },
+ "confusion_v2_cv": {
+  "1": {
+   "1": 57,
+   "0": 20,
+   "-1": 2
+  },
+  "0": {
+   "1": 8,
+   "0": 63,
+   "-1": 8
+  },
+  "-1": {
+   "1": 3,
+   "0": 20,
+   "-1": 13
+  }
+ },
+ "bootstrap_v2_minus_shiu": {
+  "difference": -0.1033,
+  "ci95_low": -0.1719,
+  "ci95_high": -0.0409,
+  "n_boot": 10000,
+  "n_groups": 109
+ },
+ "sign_test": {
+  "rows_predictions_differ": 11,
+  "only_a_right": 1,
+  "only_b_right": 10,
+  "p_two_sided": 0.0117
+ },
+ "improvement_in_cv": false
+}

@@ -1,0 +1,39 @@
+[fit7] v1_final: resuming at generation 2
+[fit7] v1_final generation 3 (stage 1): 162 s; losses 0.2608-10.3579
+[fit7] v1_final generation 4 (stage 1): 510 s; losses 0.2733-10.2855
+[fit7] v1_final generation 5 (stage 1): 381 s; losses 0.2659-0.3442
+[fit7] v1_final generation 6 (stage 1): 397 s; losses 0.2639-0.3691
+[fit7] v1_final generation 7 (stage 1): 449 s; losses 0.2686-10.3613
+[fit7] v1_final generation 8 (stage 1): 424 s; losses 0.2616-10.2949
+[fit7] v1_final generation 9 (stage 1): 423 s; losses 0.2549-10.2946
+[fit7] v1_final generation 10 (stage 1): 386 s; losses 0.2560-0.3683
+[fit7] v1_final generation 11 (stage 2): 382 s; losses 0.2468-0.3489
+[fit7] v1_final generation 12 (stage 2): 411 s; losses 0.2225-0.3179
+[fit7] v1_final generation 13 (stage 2): 379 s; losses 0.2378-0.3500
+[fit7] v1_final generation 14 (stage 2): 409 s; losses 0.2287-0.3416
+[fit7] v1_final generation 15 (stage 2): 387 s; losses 0.2343-0.3779
+[fit7] v1_final generation 16 (stage 2): 379 s; losses 0.2453-0.3421
+[fit7] v1_final generation 17 (stage 2): 389 s; losses 0.2314-0.3295
+[fit7] v1_final generation 18 (stage 2): 415 s; losses 0.2327-0.3164
+[fit7] v1_final generation 19 (stage 2): 434 s; losses 0.2245-0.4227
+[fit7] v1_final generation 20 (stage 2): 386 s; losses 0.2311-10.3437
+[fit7] v1_final fitted: {"global": 1.18988, "ach": 0.85625, "gaba": 0.446, "glu": 1.06285, "da": 0.33235, "ser": 1.15944, "oct": 1.10133, "count_exp": 0.90936, "weak": 1.05899, "conf_gamma": 0.33409, "sign_update": 0.00046, "f_opto_imaging": 1.42716, "f_opto_behavior": 0.89187, "f_taste": 0.5121}
+[fit7] v1_final: fit finished, in-sample train scoring skipped (--no-score)
+[final_fits 17:27:28] v1_final done
+[fit8] v2_final generation 1 (stage 1): 400 s; losses 0.3038-0.4254; 0 of 10 members had a canary run away
+[fit8] v2_final generation 2 (stage 1): 753 s; losses 0.3108-1.1978; 1 of 10 members had a canary run away
+[fit8] v2_final generation 3 (stage 1): 714 s; losses 0.3224-0.3953; 0 of 10 members had a canary run away
+[fit8] v2_final generation 4 (stage 1): 748 s; losses 0.3218-1.2418; 4 of 10 members had a canary run away
+[fit8] v2_final generation 5 (stage 1): 719 s; losses 0.3038-0.3991; 0 of 10 members had a canary run away
+[fit8] v2_final generation 6 (stage 1): 680 s; losses 0.3115-0.3995; 0 of 10 members had a canary run away
+[fit8] v2_final generation 7 (stage 1): 680 s; losses 0.3106-0.3927; 0 of 10 members had a canary run away
+[fit8] v2_final generation 8 (stage 2): 727 s; losses 0.3138-2.1262; 1 of 10 members had a canary run away
+[fit8] v2_final generation 9 (stage 2): 707 s; losses 0.3167-0.3946; 0 of 10 members had a canary run away
+[fit8] v2_final generation 10 (stage 2): 715 s; losses 0.3144-1.1569; 1 of 10 members had a canary run away
+[fit8] v2_final generation 11 (stage 2): 706 s; losses 0.2949-1.2546; 2 of 10 members had a canary run away
+[fit8] v2_final generation 12 (stage 2): 764 s; losses 0.2943-0.3712; 0 of 10 members had a canary run away
+[fit8] v2_final generation 13 (stage 2): 740 s; losses 0.3052-1.1953; 2 of 10 members had a canary run away
+[fit8] v2_final generation 14 (stage 2): 750 s; losses 0.2999-0.3715; 0 of 10 members had a canary run away
+[fit8] v2_final chosen (a fitted candidate): {"global": 0.97731, "ach": 1.12145, "gaba": 0.8758, "glu": 1.11139, "da": 0.71299, "ser": 0.88104, "oct": 1.3809, "count_exp": 0.99846, "weak": 1.10419, "conf_gamma": 0.19077, "sign_update": 0.19491, "pre_sensory": 1.29398, "pre_central": 1.00054, "pre_ascdesc": 0.8896, "pre_visual": 1.03201, "f_opto_imaging": 1.16451, "f_opto_behavior": 1.05471, "f_taste": 0.79441, "f_other": 0.9428}
+[final_fits 20:17:26] v2_final done
+[final_fits 20:17:28] all final fits done

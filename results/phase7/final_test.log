@@ -90,3 +90,10 @@ ValueError: global = 1.18988 outside [0.7, 1.15]
 [final_test] v1: chunk 9 of 12 done, 2066 s
 [final_test] v1: chunk 10 of 12 done, 2856 s
 [final_test] v1: chunk 11 of 12 done, 3352 s
+[final_test_chain 23:00:36] final fits done and committed; starting the one-time test of every model (no scores are printed)
+[final_test] shiu already scored, skipped
+[final_test] fit5 already scored, skipped
+[final_test] fit5_low already scored, skipped
+[final_test] v1: chunk 12 of 12 done, 848 s
+[final_test] v1 scored on 94 test rows (no score printed; use src/final_report.py after all five)
+[final_test] v2: chunk 1 of 12 done, 362 s

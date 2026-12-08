@@ -46,3 +46,6 @@
 [fit8] v2g_fold2 generation 1 (stage 1): 385 s; losses 0.3288-0.4229; 0 of 10 members had a canary run away
 [fit8] v2g_fold2 generation 2 (stage 1): 652 s; losses 0.3160-13.8023; 3 of 10 members had a canary run away
 [fit8] v2g_fold2 generation 3 (stage 1): 593 s; losses 0.3273-0.4585; 0 of 10 members had a canary run away
+[fit8] v2g_fold2 generation 4 (stage 1): 611 s; losses 0.2950-1.2340; 1 of 10 members had a canary run away
+[fit8] v2g_fold2 generation 5 (stage 1): 624 s; losses 0.2888-1.1781; 1 of 10 members had a canary run away
+[fit8] v2g_fold2 generation 6 (stage 1): 613 s; losses 0.3112-2.0758; 1 of 10 members had a canary run away

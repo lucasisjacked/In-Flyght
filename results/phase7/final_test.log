@@ -87,3 +87,6 @@ ValueError: global = 1.18988 outside [0.7, 1.15]
 [final_test] v1: chunk 6 of 12 done, 1178 s
 [final_test] v1: chunk 7 of 12 done, 1184 s
 [final_test] v1: chunk 8 of 12 done, 1342 s
+[final_test] v1: chunk 9 of 12 done, 2066 s
+[final_test] v1: chunk 10 of 12 done, 2856 s
+[final_test] v1: chunk 11 of 12 done, 3352 s

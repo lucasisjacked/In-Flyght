@@ -91,6 +91,9 @@ def setup(exclude_fold: int | None):
     held = rows[rows.fold == exclude_fold].reset_index(drop=True) if exclude_fold else None
     fit_rows = rows[rows.fold != exclude_fold].reset_index(drop=True) if exclude_fold else rows
     circ = {**dict(pd.read_csv(P5 / "fit_circuits.csv").values), **dict(pd.read_csv(V2 / "fit_circuits_round2.csv").values)}
+    # a row whose only faithful circuit is the whole brain costs about 12 times a subcircuit row per evaluation:
+    # it stays a train row (scored when held out) but is left out of the fit loss (protocol_v2.md, Deviations)
+    fit_rows = fit_rows[fit_rows.exp_id.map(circ) != "whole"].reset_index(drop=True)
     lim_repr = {**dict(pd.read_csv(P5 / "fit_runaway_limits.csv")[["run", "limit"]].values),
                 **dict(pd.read_csv(V2 / "fit_runaway_limits_round2.csv")[["run", "limit"]].values)}
     can = pd.read_csv(V2 / "canaries.csv")

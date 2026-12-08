@@ -1,6 +1,7 @@
-[predict] circuits L4: 20/56
-[predict] circuits L4: 40/56
-[prep8] circuit check L4: 61 rows in 727 s; 61 match
-[prep8] fit circuits: {'L4': 61}
-[prep8] runaway limits: 53 of 112 runs above 5000 (166 s)
+[prep8] circuit check L2: 61 rows in 58 s; 37 usable
+[prep8] circuit check L3: 24 rows in 59 s; 13 usable
+[prep8] circuit check L4: 11 rows in 130 s; 10 usable
+[prep8] circuit check L5: 1 rows in 47 s; 0 usable
+[prep8] fit circuits: {'L2': 37, 'L3': 13, 'L4': 10, 'whole': 1}
+[prep8] runaway limits: 4 of 112 runs above 5000 (76 s)
 [prep8] canaries: ['shiu2024_014', 'franconville2018_026', 'Kim_HS_2025_Curr_Biol_001', 'shiu2024_051', 'franconville2018_003', 'Hong_and_Wilson_2015_Neuron_008', 'shiu2024_013', 'franconville2018_049', 'Wang_F_2020_Nature_004', 'shiu2024_088', 'franconville2018_045', 'Suzuki_2020_Curr_Biol_R01', 'Fisher_2019_Nature_002', 'Yao_and_Scott_2022_Neuron_013', 'Kazama_and_Wilson_2008_Neuron_R02', 'PMCHTML_3A_Olsen_2007_Neuron_PMC2048819_002']

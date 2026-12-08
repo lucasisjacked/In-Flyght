@@ -1,0 +1,5 @@
+[fit7] v1_final: resuming at generation 2
+[fit7] v1_final generation 3 (stage 1): 162 s; losses 0.2608-10.3579
+[fit7] v1_final generation 4 (stage 1): 510 s; losses 0.2733-10.2855
+[fit7] v1_final generation 5 (stage 1): 381 s; losses 0.2659-0.3442
+[fit7] v1_final generation 6 (stage 1): 397 s; losses 0.2639-0.3691

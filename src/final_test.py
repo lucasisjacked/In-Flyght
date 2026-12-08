@@ -168,6 +168,12 @@ def score_model(model: str, rows: pd.DataFrame, workers: int) -> None:
                 piece = p.run([theta], SCORE_SEEDS)[0]
         else:
             from predict8 import Predictor8
+            if model == "v1":
+                # version 1 was fit under its own, wider bounds (e.g. global up to 1.25); weights8 only validates against
+                # the tighter v2 bounds. The weight formula is the same, so widen the validity range to v1's before the fork.
+                import weights7
+                import weights8
+                weights8.BOUNDS.update({k: weights7.BOUNDS[k] for k in weights7.BOUNDS})
             with Predictor8(sub, "whole", workers) as p:
                 piece = p.run([theta], SCORE_SEEDS)[0]
         piece.to_pickle(f)

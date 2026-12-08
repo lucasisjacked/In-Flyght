@@ -12,3 +12,15 @@
 [fit8] v2_fold1 generation 12 (stage 2): 489 s; losses 0.3746-0.4473; 0 of 10 members had a canary run away
 [fit8] v2_fold1 generation 13 (stage 2): 495 s; losses 0.3776-0.4281; 0 of 10 members had a canary run away
 [fit8] v2_fold1 generation 14 (stage 2): 486 s; losses 0.3770-0.4218; 0 of 10 members had a canary run away
+[fit8] v2_fold1 chosen (a fitted candidate): {"global": 0.97177, "ach": 0.93735, "gaba": 0.94616, "glu": 1.04487, "da": 0.83133, "ser": 0.857, "oct": 0.75931, "count_exp": 0.87136, "weak": 1.13071, "conf_gamma": 0.0048, "sign_update": 0.04547, "pre_sensory": 0.97825, "pre_central": 0.82656, "pre_ascdesc": 0.87212, "pre_visual": 0.9115, "f_opto_imaging": 1.45083, "f_opto_behavior": 1.06091, "f_taste": 0.76149, "f_other": 1.271}
+[fit8] v2_fold1: scored chunk 0 (8 rows), 41 s so far
+[fit8] v2_fold1: scored chunk 1 (8 rows), 51 s so far
+[fit8] v2_fold1: scored chunk 2 (8 rows), 64 s so far
+[fit8] v2_fold1: scored chunk 3 (8 rows), 81 s so far
+[fit8] v2_fold1: scored chunk 4 (8 rows), 101 s so far
+[fit8] v2_fold1: scored chunk 5 (8 rows), 124 s so far
+[fit8] v2_fold1: scored chunk 6 (8 rows), 134 s so far
+[fit8] v2_fold1: scored chunk 7 (8 rows), 157 s so far
+[fit8] v2_fold1: scored chunk 8 (8 rows), 255 s so far
+[fit8] v2_fold1: scored chunk 9 (6 rows), 264 s so far
+[fit8] scored 78 heldout rows of v2_fold1 in 264 s -> results/phase7/v2/v2_fold1_heldout.csv

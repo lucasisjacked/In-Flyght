@@ -8,3 +8,16 @@
 [final_test] shiu: chunk 7 of 12 done, 568 s
 [final_test] shiu: chunk 8 of 12 done, 662 s
 [final_test] shiu: chunk 9 of 12 done, 1359 s
+[final_test] shiu: chunk 10 of 12 done, 2022 s
+[final_test] shiu: chunk 11 of 12 done, 2434 s
+[final_test] shiu: chunk 12 of 12 done, 3109 s
+[final_test] shiu scored on 94 test rows (no score printed; use src/final_report.py after all five)
+[final_test] fit5: chunk 1 of 12 done, 5 s
+[final_test] fit5: chunk 2 of 12 done, 17 s
+[final_test] fit5: chunk 3 of 12 done, 26 s
+[final_test] fit5: chunk 4 of 12 done, 34 s
+[final_test] fit5: chunk 5 of 12 done, 39 s
+[final_test] fit5: chunk 6 of 12 done, 71 s
+[final_test] fit5: chunk 7 of 12 done, 72 s
+[final_test] fit5: chunk 8 of 12 done, 85 s
+[final_test] fit5: chunk 9 of 12 done, 352 s

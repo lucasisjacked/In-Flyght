@@ -176,7 +176,16 @@ def fit(name: str, fold: int | None, workers: int, max_gen: int = MAX_GEN):
             print(f"[fit8] {name} chosen ({'Shiu: no candidate beat it' if collapse else 'a fitted candidate'}): {json.dumps(theta)}", flush=True)
     res = json.load(open(res_path))
     if held is not None:
-        score_rows(name, res["theta"], held, "heldout", workers)
+        if res["collapsed_to_shiu"]:
+            # the model is Shiu's weights: its held-out predictions are Shiu's whole-brain scores already made
+            # (same seeds, same rule), so copy them instead of running the same simulations again
+            shiu = pd.concat([pd.read_csv(P5 / "baseline_train.csv"), pd.read_csv(V2 / "baseline_round2_train.csv")], ignore_index=True)
+            cols = ["exp_id", "group", "split_group", "outcome_sign", "stim_cell_type", "readout_cell_type", "stim_hz", "ctrl_hz",
+                    "delta_hz", "n_active_max", "aborted", "pred_sign", "mean_delta_hz", "p"]
+            shiu[shiu.exp_id.isin(held.exp_id)][cols].to_csv(V2 / f"{name}_heldout.csv", index=False)
+            print(f"[fit8] {name}: collapsed to Shiu, copied {len(held)} held-out rows from Shiu's baseline scores", flush=True)
+        else:
+            score_rows(name, res["theta"], held, "heldout", workers)
 
 
 def score_rows(name: str, theta: dict, rows: pd.DataFrame, side: str, workers: int):

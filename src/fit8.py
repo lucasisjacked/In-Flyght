@@ -45,16 +45,21 @@ LAM = 0.1
 RUNAWAY_PENALTY = 10.0       # a fit-circuit run past its limit (as in v1)
 CANARY_PENALTY = 5.0         # times the share of canaries past their limit
 CAP = 0.5
-POPSIZE = 12
-MAX_GEN = 16
-SIGMA0 = 0.15
+POPSIZE = 10
+MAX_GEN = 14
+SIGMA0 = 0.10
 CMA_SEED = 1
 N_FIT_TRIALS = 5
-N_CANARIES = 8
+N_CANARIES = 6
 N_TOP = 4
 MARGIN = 0.005
 SCORE_CHUNK = 8
 STAGES = ((0.75, 0.5), (0.35, 0.25))
+# train rows left out of the fit loss only (they stay train rows, scored when held out): the four most expensive
+# fit rows (each 2-4 core-seconds per trial at Shiu's weights, 31% of the total) and the one row whose only
+# faithful circuit is the whole brain
+LEFT_OUT_OF_FIT = ("Bidaye_2020_Neuron_005", "Bidaye_2020_Neuron_F02", "Bidaye_2020_Neuron_F03",
+                   "PMCHTML_3A_Coates_2017_J_Neurosci_PMC5546105_001", "Inada_2017_Neuron_004")
 
 
 def to_unit(theta: dict) -> np.ndarray:
@@ -93,7 +98,7 @@ def setup(exclude_fold: int | None):
     circ = {**dict(pd.read_csv(P5 / "fit_circuits.csv").values), **dict(pd.read_csv(V2 / "fit_circuits_round2.csv").values)}
     # a row whose only faithful circuit is the whole brain costs about 12 times a subcircuit row per evaluation:
     # it stays a train row (scored when held out) but is left out of the fit loss (protocol_v2.md, Deviations)
-    fit_rows = fit_rows[fit_rows.exp_id.map(circ) != "whole"].reset_index(drop=True)
+    fit_rows = fit_rows[(fit_rows.exp_id.map(circ) != "whole") & ~fit_rows.exp_id.isin(LEFT_OUT_OF_FIT)].reset_index(drop=True)
     lim_repr = {**dict(pd.read_csv(P5 / "fit_runaway_limits.csv")[["run", "limit"]].values),
                 **dict(pd.read_csv(V2 / "fit_runaway_limits_round2.csv")[["run", "limit"]].values)}
     can = pd.read_csv(V2 / "canaries.csv")

@@ -100,3 +100,7 @@
 [fit7] v1_fold_shiu2024: scored chunk 4 (8 rows), 3821 s so far
 [fit7] v1_fold_shiu2024: scored chunk 5 (8 rows), 4312 s so far
 [fit7] v1_fold_shiu2024: scored chunk 6 (8 rows), 4794 s so far
+[fit7] v1_fold_shiu2024: scored chunk 7 (8 rows), 5299 s so far
+[fit7] v1_fold_shiu2024: scored chunk 8 (8 rows), 5827 s so far
+[fit7] v1_fold_shiu2024: scored chunk 9 (6 rows), 6354 s so far
+[fit7] scored 78 heldout rows of v1_fold_shiu2024 in 6354 s -> results/phase7/v1_fold_shiu2024_heldout.csv

@@ -68,3 +68,6 @@
 [fit8] v2g_fold2: scored chunk 7 (8 rows), 1717 s so far
 [fit8] scored 64 heldout rows of v2g_fold2 in 1717 s -> results/phase7/v2/v2g_fold2_heldout.csv
 [chain8 12:22:01] v2g_fold2 done
+[fit8] v2g_fold3 generation 1 (stage 1): 310 s; losses 0.3170-0.4572; 0 of 10 members had a canary run away
+[fit8] v2g_fold3 generation 2 (stage 1): 616 s; losses 0.3236-1.2727; 2 of 10 members had a canary run away
+[fit8] v2g_fold3 generation 3 (stage 1): 546 s; losses 0.3550-0.4390; 0 of 10 members had a canary run away

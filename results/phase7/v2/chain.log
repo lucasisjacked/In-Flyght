@@ -42,3 +42,4 @@
 [fit8] v2g_fold1 generation 14 (stage 2): 555 s; losses 0.2478-1.0998; 1 of 10 members had a canary run away
 [fit8] v2g_fold1 chosen (Shiu: no candidate beat it): {"global": 1.0, "ach": 1.0, "gaba": 1.0, "glu": 1.0, "da": 1.0, "ser": 1.0, "oct": 1.0, "count_exp": 1.0, "weak": 1.0, "conf_gamma": 0.0, "sign_update": 0.0, "f_opto_imaging": 1.0, "f_opto_behavior": 1.0, "f_taste": 1.0, "pre_sensory": 1.0, "pre_central": 1.0, "pre_ascdesc": 1.0, "pre_visual": 1.0, "f_other": 1.0}
 [fit8] v2g_fold1: collapsed to Shiu, copied 65 held-out rows from Shiu's baseline scores
+[chain8 09:33:03] v2g_fold1 done

@@ -93,3 +93,6 @@
 [fit7] v1_fold_shiu2024 generation 19 (stage 2): 288 s; losses 0.2430-0.4386
 [fit7] v1_fold_shiu2024 generation 20 (stage 2): 283 s; losses 0.2505-0.3136
 [fit7] v1_fold_shiu2024 fitted: {"global": 0.8921, "ach": 1.45183, "gaba": 0.67496, "glu": 1.16473, "da": 0.856, "ser": 1.57425, "oct": 1.25752, "count_exp": 1.24532, "weak": 0.7733, "conf_gamma": 0.00177, "sign_update": 0.28916, "f_opto_imaging": 1.02754, "f_opto_behavior": 1.27808, "f_taste": 1.32869}
+[fit7] v1_fold_shiu2024: scored chunk 0 (8 rows), 1414 s so far
+[fit7] v1_fold_shiu2024: scored chunk 1 (8 rows), 2334 s so far
+[fit7] v1_fold_shiu2024: scored chunk 2 (8 rows), 2823 s so far

@@ -12,3 +12,10 @@
 [fit7] v1_final generation 13 (stage 2): 379 s; losses 0.2378-0.3500
 [fit7] v1_final generation 14 (stage 2): 409 s; losses 0.2287-0.3416
 [fit7] v1_final generation 15 (stage 2): 387 s; losses 0.2343-0.3779
+[fit7] v1_final generation 16 (stage 2): 379 s; losses 0.2453-0.3421
+[fit7] v1_final generation 17 (stage 2): 389 s; losses 0.2314-0.3295
+[fit7] v1_final generation 18 (stage 2): 415 s; losses 0.2327-0.3164
+[fit7] v1_final generation 19 (stage 2): 434 s; losses 0.2245-0.4227
+[fit7] v1_final generation 20 (stage 2): 386 s; losses 0.2311-10.3437
+[fit7] v1_final fitted: {"global": 1.18988, "ach": 0.85625, "gaba": 0.446, "glu": 1.06285, "da": 0.33235, "ser": 1.15944, "oct": 1.10133, "count_exp": 0.90936, "weak": 1.05899, "conf_gamma": 0.33409, "sign_update": 0.00046, "f_opto_imaging": 1.42716, "f_opto_behavior": 0.89187, "f_taste": 0.5121}
+[fit7] v1_final: fit finished, in-sample train scoring skipped (--no-score)

@@ -35,3 +35,65 @@
 [final_test] fit5_low: chunk 8 of 12 done, 74 s
 [final_test] fit5_low: chunk 9 of 12 done, 342 s
 [final_test] fit5_low: chunk 10 of 12 done, 841 s
+[final_test] fit5_low: chunk 11 of 12 done, 1111 s
+[final_test] fit5_low: chunk 12 of 12 done, 1399 s
+[final_test] fit5_low scored on 94 test rows (no score printed; use src/final_report.py after all five)
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/user/In-Flyght/src/predict.py", line 210, in _task
+    net = _network(theta, circuit, unit)
+  File "/home/user/In-Flyght/src/predict.py", line 197, in _network
+    w = _weights(theta)
+  File "/home/user/In-Flyght/src/predict.py", line 188, in _weights
+    w = _G["net"].weight if theta is None else _G["wm"].weights(th)
+                                               ~~~~~~~~~~~~~~~~^^^^
+  File "/home/user/In-Flyght/src/weights8.py", line 59, in weights
+    raise ValueError(f"{k} = {v} outside [{lo}, {hi}]")
+ValueError: global = 1.18988 outside [0.7, 1.15]
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/In-Flyght/src/final_test.py", line 214, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/In-Flyght/src/final_test.py", line 205, in main
+    score_model(m, rows, a.workers)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/In-Flyght/src/final_test.py", line 172, in score_model
+    piece = p.run([theta], SCORE_SEEDS)[0]
+            ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/In-Flyght/src/predict8.py", line 145, in run
+    for key, w, rates, n_active, aborted, sec in it:
+                                                 ^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+ValueError: global = 1.18988 outside [0.7, 1.15]
+[final_test_chain 21:54:47] final_test failed
+[final_test_chain 21:55:19] final fits done and committed; starting the one-time test of every model (no scores are printed)
+[final_test] shiu already scored, skipped
+[final_test] fit5 already scored, skipped
+[final_test] fit5_low already scored, skipped
+[final_test] v1: chunk 1 of 12 done, 301 s
+[final_test] v1: chunk 2 of 12 done, 637 s
+[final_test] v1: chunk 3 of 12 done, 794 s
+[final_test] v1: chunk 4 of 12 done, 901 s
+[final_test] v1: chunk 5 of 12 done, 1011 s
+[final_test] v1: chunk 6 of 12 done, 1178 s
+[final_test] v1: chunk 7 of 12 done, 1184 s
+[final_test] v1: chunk 8 of 12 done, 1342 s
+[final_test] v1: chunk 9 of 12 done, 2066 s
+[final_test] v1: chunk 10 of 12 done, 2856 s
+[final_test] v1: chunk 11 of 12 done, 3352 s
+[final_test_chain 23:00:36] final fits done and committed; starting the one-time test of every model (no scores are printed)
+[final_test] shiu already scored, skipped
+[final_test] fit5 already scored, skipped
+[final_test] fit5_low already scored, skipped
+[final_test] v1: chunk 12 of 12 done, 848 s
+[final_test] v1 scored on 94 test rows (no score printed; use src/final_report.py after all five)
+[final_test] v2: chunk 1 of 12 done, 362 s

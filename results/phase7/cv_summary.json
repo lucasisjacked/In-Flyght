@@ -1,0 +1,85 @@
+{
+ "rows": 133,
+ "v1_cv_balanced_accuracy": 0.7354,
+ "shiu_balanced_accuracy": 0.8291,
+ "v1_cv_per_paper": {
+  "franconville2018": {
+   "n": 32,
+   "balanced_accuracy": 0.5528,
+   "accuracy": 0.4375
+  },
+  "shiu2022": {
+   "n": 23,
+   "balanced_accuracy": 0.7436,
+   "accuracy": 0.5652
+  },
+  "shiu2024": {
+   "n": 78,
+   "balanced_accuracy": 0.8051,
+   "accuracy": 0.6538
+  }
+ },
+ "shiu_per_paper": {
+  "franconville2018": {
+   "n": 32,
+   "balanced_accuracy": 0.6292,
+   "accuracy": 0.5
+  },
+  "shiu2022": {
+   "n": 23,
+   "balanced_accuracy": 0.7692,
+   "accuracy": 0.6087
+  },
+  "shiu2024": {
+   "n": 78,
+   "balanced_accuracy": 0.8821,
+   "accuracy": 0.8462
+  }
+ },
+ "recall_+1": {
+  "v1_cv": 0.8276,
+  "shiu": 0.8276,
+  "n": 29
+ },
+ "recall_+0": {
+  "v1_cv": 0.4787,
+  "shiu": 0.6596,
+  "n": 94
+ },
+ "recall_-1": {
+  "v1_cv": 0.9,
+  "shiu": 1.0,
+  "n": 10
+ },
+ "confusion_v1_cv": {
+  "1": {
+   "1": 24,
+   "0": 15,
+   "-1": 0
+  },
+  "0": {
+   "1": 2,
+   "0": 45,
+   "-1": 1
+  },
+  "-1": {
+   "1": 3,
+   "0": 34,
+   "-1": 9
+  }
+ },
+ "bootstrap_v1_minus_shiu": {
+  "difference": -0.0936,
+  "ci95_low": -0.1694,
+  "ci95_high": -0.0402,
+  "n_boot": 10000,
+  "n_groups": 90
+ },
+ "sign_test": {
+  "rows_predictions_differ": 23,
+  "only_a_right": 2,
+  "only_b_right": 20,
+  "p_two_sided": 0.0001
+ },
+ "improvement_in_cv": false
+}

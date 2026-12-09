@@ -15,5 +15,5 @@ for f in sys.argv[1:]:
     for fig in r.iter("fig"):
         lab=fig.find("label"); cap=fig.find("caption")
         parts.append(f"{txt(lab) if lab is not None else 'Figure'}. {txt(cap) if cap is not None else ''}")
-    out="/home/user/work/txt2/"+os.path.splitext(os.path.basename(f))[0]+".txt"
+    out="work/txt2/"+os.path.splitext(os.path.basename(f))[0]+".txt"
     open(out,"w").write("\n\n".join(parts))

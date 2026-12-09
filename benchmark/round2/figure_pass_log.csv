@@ -30,5 +30,5 @@ Pulver_2009_J_Neurophysiol,paper,PDF never downloaded,"still needed: PMC2694103,
 Turner_Evans_2020_Neuron,p-values,lost minus signs in extracted p-values,"no row or parameter depends on them (the two p-values stored are decimals, 0.37 and 0.30)",no impact
 Ribeiro_2018_Cell,degree signs,lost degree signs,no row depends on them,no impact
 Marin_2020_Curr_Biol,Table 1 NT column,garbled table text,"not transcribed: lineage-based transmitter predictions for 52 PN types, not measurements; read from PDF Table 1 (pp. 6-8) if wanted",not done
-Clemens_2015_Neuron,"Table 1, Fig. S2",table/supplement missing from text,not read this session (Part 2 only paper),not done
+Clemens_2015_Neuron,"Table 1, Fig. S2",table/supplement missing from text,not read (Part 2 only paper),not done
 Yaksi_and_Wilson_2010_Neuron;Huang_2010_Neuron;Liang_2013_Neuron;Hong_and_Wilson_2015_Neuron;Awata_2019_PNAS;Siju_2020_Curr_Biol,supplement-only results,"Figs S1,S3,S4 / S3,S4 / S2,S5,S6 / Suppl. Table 1 / SI S3H,S6G / S5E-F",supplements are not in the PDFs; need the supplement files from Lucas,needs file

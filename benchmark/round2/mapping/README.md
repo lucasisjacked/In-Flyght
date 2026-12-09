@@ -14,7 +14,7 @@ When this mapping was written, nothing had been fitted, split or scored on these
 
 Confidence follows Phase 4: **high** = the paper's cell type is one annotated type (or the ORNs / PNs of one glomerulus); **medium** = a class or lineage that contains the paper's cells plus others, or a type that had to be assumed.
 
-## Judgment calls (check these first)
+## Judgment calls
 
 1. **Pooled sets.** Rows with "GABAergic LNs", "PNs" or "ORNs" as a population use every annotated neuron of that class and transmitter (`ALLN_gaba` 147, `ALPN_ach` 474, `ORN_ALL` 2,279). The paper's driver labels a subset. All are medium.
 2. **Root 2008 row 002:** the paper's glomerulus VA1lm is taken as annotation VA1v (Or47b). Capped at medium.

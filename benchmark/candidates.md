@@ -1,6 +1,6 @@
 # Benchmark candidate papers (Phase 4, step 1)
 
-Started 2026-11-24. Status of each candidate paper for `benchmark/experiments.csv`. A row only goes into the benchmark with a source DOI and figure, from data or text actually read; nothing from memory.
+Started 2026-11-24. Status of each candidate paper for `benchmark/experiments.csv`. A row only goes into the benchmark with a source DOI and figure, from data or text that was actually read.
 
 | # | Paper | DOI | What it measured | Rows (est.) | Data access | Status |
 |---|---|---|---|---|---|---|

@@ -24,7 +24,7 @@ What was checked:
 2. **Model code and data.** `model.py` has had only comment changes since 2023-05-09, and the v630 data files haven't changed since 2023-04-30. The reference file was saved on 2023-06-08. Not the cause.
 3. **Input rate.** At 200 Hz the model matches `sugarR.parquet` neuron by neuron (row 1). At 100 Hz it matches `sugarR_100Hz.parquet` (row 2). Shiu's notebook output at commit 3fcc161 shows the 150 Hz run with 410,933 spikes over 30 trials and 433 active neurons, which matches our 150 Hz run (row 4).
 
-Best guess at the cause: `example.ipynb` edits the shared `default_params` dict in place (`params['r_poi'] = 200 * Hz` in an earlier version of the notebook), so a rerun of the sugar cell in the same session would have used 200 Hz while still being labeled `sugarR`. This is a guess about how the file was made; the measured part is that the file matches a 200 Hz run.
+Likely cause: `example.ipynb` edits the shared `default_params` dict in place (`params['r_poi'] = 200 * Hz` in an earlier version of the notebook), so a rerun of the sugar cell in the same session would have used 200 Hz while still being labeled `sugarR`. The cause is inferred; what was measured is that the file matches a 200 Hz run.
 
 Consequences for this project:
 

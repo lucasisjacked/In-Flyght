@@ -2,7 +2,7 @@
 # Phase 7: restarts scripts/phase7_run_chain.sh if it exits before the final fit is
 # scored (a crashed fit, an out-of-memory kill). The chain resumes from
 # results/phase7/fit_state/, so a restart loses at most one generation. Gives up
-# after 5 restarts so a bug that fails every time cannot loop forever. Never
+# after 5 restarts. Never
 # touches the test set.
 #
 #   nohup setsid bash scripts/phase7_watchdog.sh > /dev/null 2>&1 < /dev/null & disown

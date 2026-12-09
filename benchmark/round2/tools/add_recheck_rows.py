@@ -29,7 +29,7 @@ def main():
     by_key = {}
     for r in rows:
         by_key.setdefault(r["paper_key"], []).append(r)
-    ix = {o["key"]: o for o in json.load(open("/home/user/work/index.json"))}
+    ix = {o["key"]: o for o in json.load(open("work/index.json"))}
     total = 0
     for fn in sorted(os.listdir(folder)):
         if not fn.endswith(".json") or fn.endswith("_p2.json"):
@@ -68,7 +68,7 @@ def main():
             n_add += 1
             r["row_id"] = f"{key}_R{n_add:02d}"
             r["paper_key"], r["source_doi"] = key, doi
-            r["notes"] = "RECHECK: second read of the trimmed text. " + (r.get("notes") or "")
+            r["notes"] = "RECHECK: second read. " + (r.get("notes") or "")
             rows.append({c: r.get(c, "") for c in P1})
         if n_add:
             print(f"{key}: +{n_add} rows")

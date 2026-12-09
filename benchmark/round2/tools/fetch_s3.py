@@ -1,7 +1,7 @@
 import json,os,re,sys,urllib.request,unicodedata,csv,time
-idx=json.load(open("/home/user/work/index.json"))
-cand={c["doi"].lower():c for c in csv.DictReader(open("/home/user/flightcheck/benchmark/candidates_round2.tsv"),delimiter="\t")}
-have=set(unicodedata.normalize("NFC",os.path.splitext(f)[0]) for f in os.listdir("/home/user/work/txt2"))
+idx=json.load(open("work/index.json"))
+cand={c["doi"].lower():c for c in csv.DictReader(open("flightcheck/benchmark/candidates_round2.tsv"),delimiter="\t")}
+have=set(unicodedata.normalize("NFC",os.path.splitext(f)[0]) for f in os.listdir("work/txt2"))
 out={}
 for o in idx:
     k=unicodedata.normalize("NFC",o["key"])

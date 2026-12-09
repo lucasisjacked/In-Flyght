@@ -8,10 +8,13 @@ This is not a measurement of real synaptic strength. Any "correction" here is ju
 
 ## What was tested
 
-- **The benchmark.** 288 usable experiments from 36 published papers: someone stimulated one group of neurons and recorded another, and the paper reports excitation (+1), inhibition (−1) or no response (0). Each row gives its paper, figure and the FlyWire neurons on each side. Sources are in [SOURCES.md](SOURCES.md).
-- **The split.** 194 rows for fitting, 94 held out. The split was frozen and committed before any model was fitted (Phase 4 rows on 2026-11-26, round-2 rows on 2026-12-07). Rows that repeat the same stimulus and readout are kept together on one side (rules in `src/split.py` and `src/split6.py`).
-- **The models.** Shiu's raw weights as the baseline, then four fitted versions: `fit5` (five global scale factors), `fit5_low` (same, with a lower bound on the global scale), and two richer versions, `v1` and `v2`, with separate knobs for transmitter type, presynaptic class and a few other things. All were fitted with CMA-ES on the training rows only.
-- **The test.** Every model was scored once on the 94 held-out rows. The rule for "better" was written down beforehand: the 95% interval of the balanced-accuracy difference has to sit above 0, and an exact sign test has to give p < 0.05.
+The benchmark has 288 usable experiments from 36 published papers. In each one someone stimulated a group of neurons and recorded another, and the paper reports excitation (+1), inhibition (−1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides. Sources are in [SOURCES.md](SOURCES.md).
+
+194 rows were used for fitting and 94 were held out. The split was frozen and committed before any model was fitted (first-benchmark rows on 2026-11-26, round-2 rows on 2026-12-07). Rows that repeat the same stimulus and readout are kept together on one side (rules in `src/split.py` and `src/split6.py`).
+
+Shiu's raw weights were the baseline. Four fitted versions were compared against them: `fit5` (five global scale factors), `fit5_low` (the same with a lower bound on the global scale), and two richer versions, `v1` and `v2`, with separate knobs for transmitter type, presynaptic class and a few other things. All were fitted with CMA-ES on the training rows only.
+
+Every model was scored once on the 94 held-out rows. The rule for "better" was written down beforehand: the 95% interval of the balanced-accuracy difference has to sit above 0, and an exact sign test has to give p < 0.05.
 
 ## Result
 

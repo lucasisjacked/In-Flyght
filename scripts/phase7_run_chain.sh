@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Phase 7: runs the cross-validation folds and the final fit one after another
 # (results/phase7/protocol.md section 6), committing and pushing after each
-# step so nothing is lost if the session's machine goes away. Never touches the
+# step so nothing is lost if the machine goes away. Never touches the
 # test set (src/fit7.py loads train rows only).
 #
 #   bash scripts/phase7_run_chain.sh

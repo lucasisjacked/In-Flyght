@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Phase 5: runs the remaining train-side steps one after another (protocol
 # section 9, steps 1-4), committing and pushing after each so nothing is lost
-# if the session's machine goes away. Stops before the test set: the one-shot
+# if the machine goes away. Stops before the test set: the one-shot
 # test calls are made by hand after the fit has been looked at.
 #
 #   bash scripts/phase5_run_chain.sh [PID_TO_WAIT_FOR]

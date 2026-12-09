@@ -19,7 +19,7 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 R2 = os.path.dirname(HERE)
-INDEX = "/home/user/work/index.json"
+INDEX = "work/index.json"
 P1 = ["row_id", "paper_key", "source_doi", "figure_panel", "stim_cell_type", "stim_driver_or_ids",
       "readout_cell_type", "readout_driver_or_ids", "stim_method", "stim_details", "readout_method",
       "outcome_sign", "effect_size", "effect_units", "evidence", "n_animals", "stats_reported",

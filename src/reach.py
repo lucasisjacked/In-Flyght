@@ -12,7 +12,7 @@ simulation and no model prediction:
   syn_direct_inh  of those, synapses from inhibitory neurons (Shiu's sign)
   n_stim, n_readout
 
-Flags from the row's own method and notes (nothing read from memory):
+Flags from the row's own method and notes:
   behavior_only   readout is a behavior (rostrum or proboscis extension), so
                   inhibition below baseline can't be observed
   natural_stim    taste on the proboscis, modeled as all GRNs of a modality

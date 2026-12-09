@@ -1,6 +1,6 @@
 """Verify candidate papers in PubMed: key<TAB>query -> top hit metadata."""
 import json, sys, time, urllib.request, urllib.parse
-sys.path.insert(0, "/home/user/lit/scripts")
+sys.path.insert(0, "lit/scripts")
 from pubmed_search import esearch, efetch
 infile, outfile = sys.argv[1], sys.argv[2]
 try: db = json.load(open(outfile))

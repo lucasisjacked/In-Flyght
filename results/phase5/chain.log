@@ -64,10 +64,10 @@ figures written
 [tests 01:18:16] waiting for process 1821 (fit5 chain: fit5 on train)
 [tests 01:18:16] test: shiu (one call, ever)
 [fit] fit5_low generation 1: 315 s; losses 1.401-2.703; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
-[manual 01:23:39] shiu test call stopped by hand before it produced a score (Lucas is planning a new model; test set kept unseen until he decides)
+[manual 01:23:39] shiu test call stopped by hand before it produced a score (a new model is planned; test set kept unseen until that is decided)
 [fit] fit5_low generation 2: 180 s; losses 1.500-2.005; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
 [fit] fit5_low generation 3: 162 s; losses 1.483-1.881; best so far 1.4010 at global 0.751, gaba 1.128, glutamate 0.911, count_exp 0.800, weak 0.928
-[manual 18:24:06] session 4: fit5_low resumed from generation 3 (Lucas: train all models, test none until all are trained)
+[manual 18:24:06] fit5_low resumed from generation 3 (plan: train all models, test none until all are trained)
 [fit] fit5_low: resuming at generation 3
 [predict] circuits L4: 20/127
 [predict] circuits L4: 40/127

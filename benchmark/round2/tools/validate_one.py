@@ -1,6 +1,6 @@
 # Check one paper JSON (Part 1 or Part 2) without touching the combined CSVs.
 import json,sys,unicodedata
-ix={unicodedata.normalize("NFC",o["key"]) for o in json.load(open("/home/user/work/index.json"))}
+ix={unicodedata.normalize("NFC",o["key"]) for o in json.load(open("work/index.json"))}
 P1=["figure_panel","stim_cell_type","stim_driver_or_ids","readout_cell_type","readout_driver_or_ids","stim_method","stim_details","readout_method","outcome_sign","effect_size","effect_units","evidence","n_animals","stats_reported","flywire_names_given","include","exclude_reason","interaction","notes"]
 P2=["figure_or_table","cell_types","category","quantity","value","units","method","n","notes"]
 CATS={"synaptic strength","membrane properties","transmitter/receptor identity","gap junctions","opto drive","activity dataset"}

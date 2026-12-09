@@ -42,7 +42,6 @@ Data files are never committed to this repo.
 - The connectome is FlyWire: Dorkenwald, S. et al. (2024). Neuronal wiring diagram of an adult brain. *Nature*.
 - Neuron annotations: Schlegel, P. et al. (2024). Whole-brain annotation and multi-connectome cell typing of Drosophila. *Nature*, plus later updates in the flywire_annotations repo.
 
-
 ## License
 
 MIT (see `LICENSE`).

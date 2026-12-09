@@ -5,8 +5,8 @@ Amendment 1: macro-F1, MCC, quadratic weighted kappa, opposite-sign errors, thre
 rank correlation of the change in Hz with the true sign, within-paper correlation with measured
 effect size). Computed here from the saved test predictions (results/phase7/final_test/*_test.csv);
 no model is run on any test row. Nothing here is a decision rule: the primary result
-(Amendment 2) stands whatever these show. Lucas asked for a measure that uses how large the
-change is, on 2026-12-09.
+(Amendment 2) stands whatever these show. A measure that uses how large the
+change is was added on 2026-12-09.
 
   python3 src/final_secondary.py
 """

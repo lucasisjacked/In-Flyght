@@ -19,7 +19,7 @@ with a 95% interval from resampling split groups (the same scheme as
 src/score.py bootstrap_difference).
 
 This tool refuses test-side rows. A test result is produced only by src/score.py
-after Lucas gives explicit permission; adding these metrics to that path is a
+after explicit permission is given; adding these metrics to that path is a
 separate, later step.
 
 Metrics
@@ -161,7 +161,7 @@ def refuse_test_rows(frames: dict):
         hit = sorted(set(d.exp_id) & test_ids)
         if hit:
             sys.exit(f"{name} contains {len(hit)} test-side rows (e.g. {hit[:3]}). This tool does not score the test set: "
-                     "a test result comes only from src/score.py after Lucas's explicit permission.")
+                     "a test result comes only from src/score.py after explicit permission.")
 
 
 # --- paired comparison --------------------------------------------------------------

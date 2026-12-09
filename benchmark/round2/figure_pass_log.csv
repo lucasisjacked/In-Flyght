@@ -24,7 +24,7 @@ PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489,PMCHTML_3A_Frank_2017_Curr_Biol_PMC56
 PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489,PMCHTML_3A_Frank_2017_Curr_Biol_PMC5600489_004,Fig. 3J R24G07 trace in dry air,not resolved: needs the PDF of Frank 2017 (PMC5600489),needs file
 Joesch_2008_Curr_Biol,Joesch_2008_Curr_Biol_p02,lost minus sign in resting potential,confirmed -45 mV (-55 mV corrected),resolved
 Taisz_2023_Cell,Taisz_2023_Cell_p14,"ED50 panel labels F,G,H vs D,E,F","ORN 2.2, lPN 2.4, lvPN 1.5 mm (matched by RSE)",resolved
-Zhang_SX_2025_Nature,paper,wrong paper (mouse),"the candidate list's own DOI (10.1038/s41586-024-08164-8) is this mouse paper, so the list entry was mislabeled as a fly taste paper; nothing is missing unless Lucas knows which fly paper was meant",no fly paper to find
+Zhang_SX_2025_Nature,paper,wrong paper (mouse),"the candidate list's own DOI (10.1038/s41586-024-08164-8) is this mouse paper, so the list entry was mislabeled as a fly taste paper; nothing is missing unless it is known which fly paper was meant",no fly paper to find
 Turner_Evans_2021_Neuron_correction_notice_only,paper,correction notice only,it corrects Table S1 of Turner-Evans 2020 (PEN2 LexA line is LexA-VT20739); the 2020 paper is on hand and was read; no data in the notice,no data
 Pulver_2009_J_Neurophysiol,paper,PDF never downloaded,"still needed: PMC2694103, PDF J00071-9.pdf",needs file
 Turner_Evans_2020_Neuron,p-values,lost minus signs in extracted p-values,"no row or parameter depends on them (the two p-values stored are decimals, 0.37 and 0.30)",no impact

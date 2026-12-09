@@ -4,7 +4,7 @@ Columns follow the plan (exp_id, source_doi, figure, stim_cell_type,
 stim_flywire_ids, readout_cell_type, readout_flywire_ids, method,
 outcome_sign, outcome_size, mapping_confidence, notes) plus:
   usable        yes / no / check  (no = excluded with a reason in notes;
-                check = needs Lucas's figure check before use)
+                check = needs a figure check before use)
   calibration   True if the row is the kind of result Shiu et al. used to pick
                 w_syn (sugar GRN activation -> MN9 firing; bioRxiv
                 10.1101/2023.05.02.539144, Methods). Never allowed in the test set.

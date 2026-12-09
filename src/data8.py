@@ -2,7 +2,7 @@
 
 Train rows only. This module refuses to load any test row, of Phase 4 or of
 round 2 (benchmark/split.csv and benchmark/split_round2.csv); a test call
-needs Lucas's explicit permission and a dated protocol amendment first.
+needs explicit permission and a dated protocol amendment first.
 
 Round-2 rows are run like Phase 4 rows: 150 Hz Poisson input on the row's
 stimulated neurons, background drive on the readout neurons, control = the same

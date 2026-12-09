@@ -212,7 +212,7 @@ write(P2, cols2, rows2)
 
 # ---------------------------------------------------------------- items checked but not fixable here
 log += [
-    dict(paper_key="Zhang_SX_2025_Nature", item="paper", what="wrong paper (mouse)", result="the candidate list's own DOI (10.1038/s41586-024-08164-8) is this mouse paper, so the list entry was mislabeled as a fly taste paper; nothing is missing unless Lucas knows which fly paper was meant", status="no fly paper to find"),
+    dict(paper_key="Zhang_SX_2025_Nature", item="paper", what="wrong paper (mouse)", result="the candidate list's own DOI (10.1038/s41586-024-08164-8) is this mouse paper, so the list entry was mislabeled as a fly taste paper; nothing is missing unless it is known which fly paper was meant", status="no fly paper to find"),
     dict(paper_key="Turner_Evans_2021_Neuron_correction_notice_only", item="paper", what="correction notice only", result="it corrects Table S1 of Turner-Evans 2020 (PEN2 LexA line is LexA-VT20739); the 2020 paper is on hand and was read; no data in the notice", status="no data"),
     dict(paper_key="Pulver_2009_J_Neurophysiol", item="paper", what="PDF never downloaded", result="still needed: PMC2694103, PDF J00071-9.pdf", status="needs file"),
     dict(paper_key="Turner_Evans_2020_Neuron", item="p-values", what="lost minus signs in extracted p-values", result="no row or parameter depends on them (the two p-values stored are decimals, 0.37 and 0.30)", status="no impact"),

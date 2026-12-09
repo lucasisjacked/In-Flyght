@@ -1,0 +1,79 @@
+== combined ==
+                                    shiu   fit5  fit5_low     v1     v2
+balanced_accuracy                  0.554  0.593     0.591  0.594  0.594
+balanced_accuracy_alt_minus1_rule  0.595  0.627     0.618  0.641  0.634
+accuracy                           0.617  0.638     0.638  0.628  0.628
+recall_+1                          0.778  0.722     0.694  0.806  0.806
+recall_+0                          0.551  0.612     0.633  0.531  0.531
+recall_-1                          0.333  0.444     0.444  0.444  0.444
+macro_f1                           0.533  0.568     0.569  0.557  0.557
+mcc                                0.377  0.404     0.396  0.409  0.409
+quadratic_weighted_kappa           0.516  0.457     0.444  0.509  0.509
+opposite_sign_errors               2.000  4.000     4.000  3.000  3.000
+auc_macro                          0.777  0.782     0.780  0.790  0.787
+auc_+1_vs_rest                     0.879  0.866     0.863  0.873  0.891
+auc_-1_vs_rest                     0.665  0.658     0.660  0.671  0.655
+auc_0_vs_rest                      0.786  0.822     0.816  0.827  0.815
+spearman_delta_vs_sign             0.605  0.586     0.583  0.599  0.618
+
+== phase4 ==
+                                    shiu   fit5  fit5_low     v1     v2
+balanced_accuracy                  0.644  0.611     0.619  0.637  0.637
+balanced_accuracy_alt_minus1_rule  0.689  0.648     0.648  0.689  0.681
+accuracy                           0.657  0.657     0.672  0.642  0.642
+recall_+1                          0.833  0.667     0.667  0.833  0.833
+recall_+0                          0.600  0.667     0.689  0.578  0.578
+recall_-1                          0.500  0.500     0.500  0.500  0.500
+macro_f1                           0.558  0.550     0.562  0.548  0.548
+mcc                                0.439  0.374     0.390  0.426  0.426
+quadratic_weighted_kappa           0.509  0.456     0.461  0.504  0.504
+opposite_sign_errors               1.000  1.000     1.000  1.000  1.000
+auc_macro                          0.785  0.770     0.768  0.792  0.790
+auc_+1_vs_rest                     0.891  0.875     0.874  0.889  0.902
+auc_-1_vs_rest                     0.663  0.647     0.647  0.667  0.659
+auc_0_vs_rest                      0.801  0.787     0.782  0.821  0.810
+spearman_delta_vs_sign             0.581  0.564     0.562  0.585  0.596
+
+== round2 ==
+                                    shiu   fit5  fit5_low     v1     v2
+balanced_accuracy                  0.307  0.393     0.374  0.393  0.393
+balanced_accuracy_alt_minus1_rule  0.307  0.393     0.374  0.393  0.393
+accuracy                           0.519  0.593     0.556  0.593  0.593
+recall_+1                          0.722  0.778     0.722  0.778  0.778
+recall_+0                          0.000  0.000     0.000  0.000  0.000
+recall_-1                          0.200  0.400     0.400  0.400  0.400
+macro_f1                           0.337  0.393     0.381  0.407  0.407
+mcc                                0.143  0.184     0.143  0.187  0.187
+quadratic_weighted_kappa           0.491  0.403     0.372  0.461  0.461
+opposite_sign_errors               1.000  3.000     3.000  2.000  2.000
+auc_macro                          0.751  0.795     0.769  0.749  0.794
+auc_+1_vs_rest                     0.877  0.846     0.833  0.821  0.870
+auc_-1_vs_rest                     0.736  0.745     0.745  0.764  0.773
+auc_0_vs_rest                      0.641  0.793     0.728  0.663  0.739
+spearman_delta_vs_sign             0.578  0.541     0.525  0.515  0.583
+
+== within-paper correlation of mean change with measured effect size, shiu ==
+              group   n  spearman_delta_vs_size
+0  franconville2018  14                   0.717
+1          shiu2024  34                   0.462
+
+== within-paper correlation of mean change with measured effect size, fit5 ==
+              group   n  spearman_delta_vs_size
+0  franconville2018  14                   0.770
+1          shiu2024  34                   0.499
+
+== within-paper correlation of mean change with measured effect size, fit5_low ==
+              group   n  spearman_delta_vs_size
+0  franconville2018  14                   0.770
+1          shiu2024  34                   0.499
+
+== within-paper correlation of mean change with measured effect size, v1 ==
+              group   n  spearman_delta_vs_size
+0  franconville2018  14                   0.748
+1          shiu2024  34                   0.456
+
+== within-paper correlation of mean change with measured effect size, v2 ==
+              group   n  spearman_delta_vs_size
+0  franconville2018  14                   0.717
+1          shiu2024  34                   0.480
+

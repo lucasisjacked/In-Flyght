@@ -1,0 +1,1798 @@
+{
+ "models": {
+  "shiu": {
+   "combined": {
+    "n_rows": 94,
+    "balanced_accuracy": 0.554,
+    "accuracy": 0.617,
+    "recall_+1": 0.7778,
+    "n_+1": 36,
+    "recall_+0": 0.551,
+    "n_+0": 49,
+    "recall_-1": 0.3333,
+    "n_-1": 9,
+    "confusion": {
+     "1": {
+      "1": 28,
+      "0": 9,
+      "-1": 2
+     },
+     "0": {
+      "1": 8,
+      "0": 27,
+      "-1": 4
+     },
+     "-1": {
+      "1": 0,
+      "0": 13,
+      "-1": 3
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6627,
+      "accuracy": 0.6429
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.5556,
+      "accuracy": 0.3333
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6793,
+      "accuracy": 0.7353
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.5949,
+    "opposite_sign_errors": 2
+   },
+   "phase4": {
+    "n_rows": 67,
+    "balanced_accuracy": 0.6444,
+    "accuracy": 0.6567,
+    "recall_+1": 0.8333,
+    "n_+1": 18,
+    "recall_+0": 0.6,
+    "n_+0": 45,
+    "recall_-1": 0.5,
+    "n_-1": 4,
+    "confusion": {
+     "1": {
+      "1": 15,
+      "0": 8,
+      "-1": 1
+     },
+     "0": {
+      "1": 3,
+      "0": 27,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 10,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6627,
+      "accuracy": 0.6429
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.5556,
+      "accuracy": 0.3333
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6793,
+      "accuracy": 0.7353
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6889,
+    "opposite_sign_errors": 1
+   },
+   "round2": {
+    "n_rows": 27,
+    "balanced_accuracy": 0.3074,
+    "accuracy": 0.5185,
+    "recall_+1": 0.7222,
+    "n_+1": 18,
+    "recall_+0": 0.0,
+    "n_+0": 4,
+    "recall_-1": 0.2,
+    "n_-1": 5,
+    "confusion": {
+     "1": {
+      "1": 13,
+      "0": 1,
+      "-1": 1
+     },
+     "0": {
+      "1": 5,
+      "0": 0,
+      "-1": 3
+     },
+     "-1": {
+      "1": 0,
+      "0": 3,
+      "-1": 1
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.3074,
+    "opposite_sign_errors": 1
+   }
+  },
+  "fit5": {
+   "combined": {
+    "n_rows": 94,
+    "balanced_accuracy": 0.593,
+    "accuracy": 0.6383,
+    "recall_+1": 0.7222,
+    "n_+1": 36,
+    "recall_+0": 0.6122,
+    "n_+0": 49,
+    "recall_-1": 0.4444,
+    "n_-1": 9,
+    "confusion": {
+     "1": {
+      "1": 26,
+      "0": 9,
+      "-1": 3
+     },
+     "0": {
+      "1": 9,
+      "0": 30,
+      "-1": 2
+     },
+     "-1": {
+      "1": 1,
+      "0": 10,
+      "-1": 4
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.5794,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.4167,
+      "accuracy": 0.7143
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6138,
+      "accuracy": 0.7647
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.627,
+    "opposite_sign_errors": 4
+   },
+   "phase4": {
+    "n_rows": 67,
+    "balanced_accuracy": 0.6111,
+    "accuracy": 0.6567,
+    "recall_+1": 0.6667,
+    "n_+1": 18,
+    "recall_+0": 0.6667,
+    "n_+0": 45,
+    "recall_-1": 0.5,
+    "n_-1": 4,
+    "confusion": {
+     "1": {
+      "1": 12,
+      "0": 7,
+      "-1": 1
+     },
+     "0": {
+      "1": 6,
+      "0": 30,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 8,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.5794,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.4167,
+      "accuracy": 0.7143
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6138,
+      "accuracy": 0.7647
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6481,
+    "opposite_sign_errors": 1
+   },
+   "round2": {
+    "n_rows": 27,
+    "balanced_accuracy": 0.3926,
+    "accuracy": 0.5926,
+    "recall_+1": 0.7778,
+    "n_+1": 18,
+    "recall_+0": 0.0,
+    "n_+0": 4,
+    "recall_-1": 0.4,
+    "n_-1": 5,
+    "confusion": {
+     "1": {
+      "1": 14,
+      "0": 2,
+      "-1": 2
+     },
+     "0": {
+      "1": 3,
+      "0": 0,
+      "-1": 1
+     },
+     "-1": {
+      "1": 1,
+      "0": 2,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.3926,
+    "opposite_sign_errors": 3
+   }
+  },
+  "fit5_low": {
+   "combined": {
+    "n_rows": 94,
+    "balanced_accuracy": 0.5905,
+    "accuracy": 0.6383,
+    "recall_+1": 0.6944,
+    "n_+1": 36,
+    "recall_+0": 0.6327,
+    "n_+0": 49,
+    "recall_-1": 0.4444,
+    "n_-1": 9,
+    "confusion": {
+     "1": {
+      "1": 25,
+      "0": 9,
+      "-1": 3
+     },
+     "0": {
+      "1": 10,
+      "0": 31,
+      "-1": 2
+     },
+     "-1": {
+      "1": 1,
+      "0": 9,
+      "-1": 4
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.5794,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.4167,
+      "accuracy": 0.7143
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.631,
+      "accuracy": 0.7941
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6177,
+    "opposite_sign_errors": 4
+   },
+   "phase4": {
+    "n_rows": 67,
+    "balanced_accuracy": 0.6185,
+    "accuracy": 0.6716,
+    "recall_+1": 0.6667,
+    "n_+1": 18,
+    "recall_+0": 0.6889,
+    "n_+0": 45,
+    "recall_-1": 0.5,
+    "n_-1": 4,
+    "confusion": {
+     "1": {
+      "1": 12,
+      "0": 7,
+      "-1": 1
+     },
+     "0": {
+      "1": 6,
+      "0": 31,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 7,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.5794,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.4167,
+      "accuracy": 0.7143
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.631,
+      "accuracy": 0.7941
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6481,
+    "opposite_sign_errors": 1
+   },
+   "round2": {
+    "n_rows": 27,
+    "balanced_accuracy": 0.3741,
+    "accuracy": 0.5556,
+    "recall_+1": 0.7222,
+    "n_+1": 18,
+    "recall_+0": 0.0,
+    "n_+0": 4,
+    "recall_-1": 0.4,
+    "n_-1": 5,
+    "confusion": {
+     "1": {
+      "1": 13,
+      "0": 2,
+      "-1": 2
+     },
+     "0": {
+      "1": 4,
+      "0": 0,
+      "-1": 1
+     },
+     "-1": {
+      "1": 1,
+      "0": 2,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.3741,
+    "opposite_sign_errors": 3
+   }
+  },
+  "v1": {
+   "combined": {
+    "n_rows": 94,
+    "balanced_accuracy": 0.5935,
+    "accuracy": 0.6277,
+    "recall_+1": 0.8056,
+    "n_+1": 36,
+    "recall_+0": 0.5306,
+    "n_+0": 49,
+    "recall_-1": 0.4444,
+    "n_-1": 9,
+    "confusion": {
+     "1": {
+      "1": 29,
+      "0": 10,
+      "-1": 3
+     },
+     "0": {
+      "1": 7,
+      "0": 26,
+      "-1": 2
+     },
+     "-1": {
+      "1": 0,
+      "0": 13,
+      "-1": 4
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6151,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6621,
+      "accuracy": 0.7059
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6412,
+    "opposite_sign_errors": 3
+   },
+   "phase4": {
+    "n_rows": 67,
+    "balanced_accuracy": 0.637,
+    "accuracy": 0.6418,
+    "recall_+1": 0.8333,
+    "n_+1": 18,
+    "recall_+0": 0.5778,
+    "n_+0": 45,
+    "recall_-1": 0.5,
+    "n_-1": 4,
+    "confusion": {
+     "1": {
+      "1": 15,
+      "0": 8,
+      "-1": 1
+     },
+     "0": {
+      "1": 3,
+      "0": 26,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 11,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6151,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.6111,
+      "accuracy": 0.4167
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6621,
+      "accuracy": 0.7059
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6889,
+    "opposite_sign_errors": 1
+   },
+   "round2": {
+    "n_rows": 27,
+    "balanced_accuracy": 0.3926,
+    "accuracy": 0.5926,
+    "recall_+1": 0.7778,
+    "n_+1": 18,
+    "recall_+0": 0.0,
+    "n_+0": 4,
+    "recall_-1": 0.4,
+    "n_-1": 5,
+    "confusion": {
+     "1": {
+      "1": 14,
+      "0": 2,
+      "-1": 2
+     },
+     "0": {
+      "1": 4,
+      "0": 0,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 2,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.3926,
+    "opposite_sign_errors": 2
+   }
+  },
+  "v2": {
+   "combined": {
+    "n_rows": 94,
+    "balanced_accuracy": 0.5935,
+    "accuracy": 0.6277,
+    "recall_+1": 0.8056,
+    "n_+1": 36,
+    "recall_+0": 0.5306,
+    "n_+0": 49,
+    "recall_-1": 0.4444,
+    "n_-1": 9,
+    "confusion": {
+     "1": {
+      "1": 29,
+      "0": 10,
+      "-1": 3
+     },
+     "0": {
+      "1": 7,
+      "0": 26,
+      "-1": 2
+     },
+     "-1": {
+      "1": 0,
+      "0": 13,
+      "-1": 4
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6151,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.5556,
+      "accuracy": 0.3333
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6793,
+      "accuracy": 0.7353
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6344,
+    "opposite_sign_errors": 3
+   },
+   "phase4": {
+    "n_rows": 67,
+    "balanced_accuracy": 0.637,
+    "accuracy": 0.6418,
+    "recall_+1": 0.8333,
+    "n_+1": 18,
+    "recall_+0": 0.5778,
+    "n_+0": 45,
+    "recall_-1": 0.5,
+    "n_-1": 4,
+    "confusion": {
+     "1": {
+      "1": 15,
+      "0": 8,
+      "-1": 1
+     },
+     "0": {
+      "1": 3,
+      "0": 26,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 11,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "franconville2018": {
+      "n": 14,
+      "balanced_accuracy": 0.6151,
+      "accuracy": 0.5714
+     },
+     "hampel2015": {
+      "n": 7,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.8571
+     },
+     "shiu2022": {
+      "n": 12,
+      "balanced_accuracy": 0.5556,
+      "accuracy": 0.3333
+     },
+     "shiu2024": {
+      "n": 34,
+      "balanced_accuracy": 0.6793,
+      "accuracy": 0.7353
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.6815,
+    "opposite_sign_errors": 1
+   },
+   "round2": {
+    "n_rows": 27,
+    "balanced_accuracy": 0.3926,
+    "accuracy": 0.5926,
+    "recall_+1": 0.7778,
+    "n_+1": 18,
+    "recall_+0": 0.0,
+    "n_+0": 4,
+    "recall_-1": 0.4,
+    "n_-1": 5,
+    "confusion": {
+     "1": {
+      "1": 14,
+      "0": 2,
+      "-1": 2
+     },
+     "0": {
+      "1": 4,
+      "0": 0,
+      "-1": 1
+     },
+     "-1": {
+      "1": 0,
+      "0": 2,
+      "-1": 2
+     }
+    },
+    "per_paper": {
+     "Alpert_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Frighetto_2026_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Green_2017_Nature": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Ho_2022_Curr_Biol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Hong_and_Wilson_2015_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Huoviala_2018_bioRxiv": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Kele\u015f_2020_Cell_Rep": {
+      "n": 3,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.3333
+     },
+     "Liu_and_Wilson_2013_PNAS": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     },
+     "Lu_2022_Nature": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Mauss_2015_Cell": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Muraro_2015_J_Neurosci": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Root_2008_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Sayin_2019_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "Suzuki_2020_Curr_Biol": {
+      "n": 2,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yaksi_and_Wilson_2010_Neuron": {
+      "n": 1,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0
+     },
+     "Yao_2012_J_Neurophysiol": {
+      "n": 1,
+      "balanced_accuracy": 0.0,
+      "accuracy": 0.0
+     },
+     "von_Reyn_2017_Neuron": {
+      "n": 2,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.5
+     }
+    },
+    "balanced_accuracy_screen_minus1_as_0": 0.3926,
+    "opposite_sign_errors": 2
+   }
+  }
+ },
+ "comparisons": {
+  "v2_vs_shiu_combined": {
+   "bootstrap": {
+    "difference": 0.0395,
+    "ci95_low": -0.0131,
+    "ci95_high": 0.1219,
+    "n_boot": 10000,
+    "n_groups": 61
+   },
+   "sign_test": {
+    "rows_predictions_differ": 5,
+    "only_a_right": 2,
+    "only_b_right": 1,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  },
+  "v1_vs_shiu_combined": {
+   "bootstrap": {
+    "difference": 0.0395,
+    "ci95_low": -0.0234,
+    "ci95_high": 0.1259,
+    "n_boot": 10000,
+    "n_groups": 61
+   },
+   "sign_test": {
+    "rows_predictions_differ": 9,
+    "only_a_right": 4,
+    "only_b_right": 3,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false,
+   "holm_adjusted_sign_p": 1.0,
+   "secondary_rule_met": false
+  },
+  "fit5_vs_shiu_combined": {
+   "bootstrap": {
+    "difference": 0.0389,
+    "ci95_low": -0.0281,
+    "ci95_high": 0.1306,
+    "n_boot": 10000,
+    "n_groups": 61
+   },
+   "sign_test": {
+    "rows_predictions_differ": 11,
+    "only_a_right": 5,
+    "only_b_right": 3,
+    "p_two_sided": 0.7266
+   },
+   "improvement_rule_met": false,
+   "holm_adjusted_sign_p": 1.0,
+   "secondary_rule_met": false
+  },
+  "fit5_low_vs_shiu_combined": {
+   "bootstrap": {
+    "difference": 0.0365,
+    "ci95_low": -0.0335,
+    "ci95_high": 0.1299,
+    "n_boot": 10000,
+    "n_groups": 61
+   },
+   "sign_test": {
+    "rows_predictions_differ": 13,
+    "only_a_right": 6,
+    "only_b_right": 4,
+    "p_two_sided": 0.7539
+   },
+   "improvement_rule_met": false,
+   "holm_adjusted_sign_p": 1.0,
+   "secondary_rule_met": false
+  },
+  "v2_vs_shiu_phase4": {
+   "bootstrap": {
+    "difference": -0.0074,
+    "ci95_low": -0.0267,
+    "ci95_high": 0.0,
+    "n_boot": 10000,
+    "n_groups": 43
+   },
+   "sign_test": {
+    "rows_predictions_differ": 1,
+    "only_a_right": 0,
+    "only_b_right": 1,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  },
+  "v1_vs_shiu_phase4": {
+   "bootstrap": {
+    "difference": -0.0074,
+    "ci95_low": -0.0455,
+    "ci95_high": 0.0256,
+    "n_boot": 10000,
+    "n_groups": 43
+   },
+   "sign_test": {
+    "rows_predictions_differ": 5,
+    "only_a_right": 2,
+    "only_b_right": 3,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  },
+  "fit5_vs_shiu_phase4": {
+   "bootstrap": {
+    "difference": -0.0333,
+    "ci95_low": -0.1238,
+    "ci95_high": 0.0246,
+    "n_boot": 10000,
+    "n_groups": 43
+   },
+   "sign_test": {
+    "rows_predictions_differ": 6,
+    "only_a_right": 3,
+    "only_b_right": 3,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  },
+  "fit5_low_vs_shiu_phase4": {
+   "bootstrap": {
+    "difference": -0.0259,
+    "ci95_low": -0.1154,
+    "ci95_high": 0.034,
+    "n_boot": 10000,
+    "n_groups": 43
+   },
+   "sign_test": {
+    "rows_predictions_differ": 7,
+    "only_a_right": 4,
+    "only_b_right": 3,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  },
+  "v2_vs_shiu_round2": {
+   "bootstrap": {
+    "difference": 0.0852,
+    "ci95_low": 0.0,
+    "ci95_high": 0.1842,
+    "n_boot": 10000,
+    "n_groups": 18
+   },
+   "sign_test": {
+    "rows_predictions_differ": 4,
+    "only_a_right": 2,
+    "only_b_right": 0,
+    "p_two_sided": 0.5
+   },
+   "improvement_rule_met": false
+  },
+  "v1_vs_shiu_round2": {
+   "bootstrap": {
+    "difference": 0.0852,
+    "ci95_low": 0.0,
+    "ci95_high": 0.1842,
+    "n_boot": 10000,
+    "n_groups": 18
+   },
+   "sign_test": {
+    "rows_predictions_differ": 4,
+    "only_a_right": 2,
+    "only_b_right": 0,
+    "p_two_sided": 0.5
+   },
+   "improvement_rule_met": false
+  },
+  "fit5_vs_shiu_round2": {
+   "bootstrap": {
+    "difference": 0.0852,
+    "ci95_low": 0.0,
+    "ci95_high": 0.1842,
+    "n_boot": 10000,
+    "n_groups": 18
+   },
+   "sign_test": {
+    "rows_predictions_differ": 5,
+    "only_a_right": 2,
+    "only_b_right": 0,
+    "p_two_sided": 0.5
+   },
+   "improvement_rule_met": false
+  },
+  "fit5_low_vs_shiu_round2": {
+   "bootstrap": {
+    "difference": 0.0667,
+    "ci95_low": -0.037,
+    "ci95_high": 0.1704,
+    "n_boot": 10000,
+    "n_groups": 18
+   },
+   "sign_test": {
+    "rows_predictions_differ": 6,
+    "only_a_right": 2,
+    "only_b_right": 1,
+    "p_two_sided": 1.0
+   },
+   "improvement_rule_met": false
+  }
+ },
+ "primary": {
+  "comparison": "v2 vs shiu, combined 94 rows",
+  "improvement_rule_met": false
+ }
+}

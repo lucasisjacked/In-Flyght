@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn the round-2 paper PDFs into text and short per-paper snippet files.
 
-Runs inside Lucas's FlightCheck_papers folder (needs `pdftotext` from poppler;
+Runs inside the FlightCheck_papers folder (needs `pdftotext` from poppler;
 no other packages). For every PDF in pdfs/ and every PMC article.html in pmc/:
 
   text/<stem>.txt         full text, one page per form feed (for checking quotes)

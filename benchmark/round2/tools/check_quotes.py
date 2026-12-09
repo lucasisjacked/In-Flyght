@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that every quoted phrase in a row's evidence appears in the paper's text.
 
-Usage (in Lucas's FlightCheck_papers folder, where text/ lives):
+Usage (in the FlightCheck_papers folder, where text/ lives):
     python3 check_quotes.py <rows.csv or paper.json> [...] [--text-dir text]
 
 For each row, every "double-quoted" phrase in `evidence` is looked up in

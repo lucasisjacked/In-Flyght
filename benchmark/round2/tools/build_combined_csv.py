@@ -5,7 +5,7 @@ Run:  python3 -I build_combined_csv.py   (reads rows_part1.csv, part2_parameters
 
 record_type = benchmark_row | parameter | paper. Columns that do not apply to a record type are empty.
 stim_flywire_ids, readout_flywire_ids and mapping_confidence are EMPTY on purpose: the FlyWire v783 mapping
-has not been done (it comes after Lucas decides which `check` rows to keep). The names match the plan's table format.
+has not been done (it comes after deciding which `check` rows to keep). The names match the plan's table format.
 """
 import csv
 import os

@@ -17,11 +17,11 @@ If a result is shown only in a graph and the text and legend don't state the dir
 
 ## How to read a paper
 
-Work from the saved plain text of the paper, `data/round2_text/<drive_file_id>.txt`.
+Work from the saved plain text of the paper, `data/round2_text/<drive_file_id>.txt`, exactly as it was extracted from the PDF. A checker later confirms that every quote given in a row appears in that file.
 
-Then read the paper properly: abstract, Results, figure legends, STAR Methods / Experimental Procedures, and any tables. You may print sections of the saved file with Python in chunks; do not rely on skimming the abstract. The figure images themselves are not available, only text and legends.
+Read the paper properly: abstract, Results, figure legends, STAR Methods or Experimental Procedures, and any tables. Don't rely on the abstract alone. The figure images aren't in the text, only the legends.
 
-## Output files (write them yourself; do not run git, do not touch any other file)
+## Output files
 
 For your batch letter X, write these three files in `/home/user/FlightCheck/benchmark/round2/`:
 

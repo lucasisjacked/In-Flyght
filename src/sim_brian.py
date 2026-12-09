@@ -72,7 +72,7 @@ def run_chunk(exp_name: str, trials: list[int], n_proc: int = 1) -> Path:
     restored to that initial state before every trial (Brian2 store/restore), so
     each trial starts from the same state a fresh build would. This avoids
     rebuilding the 15M-synapse network per trial. Two parallel workers ran out
-    of memory on the 7.8 GB workspace, so trials run serially; n_proc is kept
+    of memory on a 7.8 GB machine, so trials run serially; n_proc is kept
     only for the command line and must be 1.
     """
     from brian2 import Network, seed as b2seed
@@ -80,7 +80,7 @@ def run_chunk(exp_name: str, trials: list[int], n_proc: int = 1) -> Path:
     from experiments import EXPERIMENTS, build_params
 
     if n_proc != 1:
-        raise ValueError("run trials serially (n_proc=1); 2 workers exceed workspace memory")
+        raise ValueError("run trials serially (n_proc=1); 2 workers exceed available memory")
     exp = EXPERIMENTS[exp_name]
     out = chunk_path(exp_name, trials)
     overlap = done_trials(exp_name) & set(trials)

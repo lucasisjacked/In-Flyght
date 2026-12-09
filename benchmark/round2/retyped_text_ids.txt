@@ -1,4 +1,4 @@
-# Drive file IDs whose saved text was re-typed during extraction,
+# Drive file IDs whose saved text was re-typed during extraction ,
 # so the quote check on their rows is not independent of the extraction.
 1vzwka7l6yfu7GvYKPpBFluvZWDvS6yqh
 19QWfFSFLdsCeK1OTwKH1K7BFAxqBCc4T

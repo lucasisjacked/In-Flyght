@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure pass (session 6, 2026-12-02): apply what was read from PDF page images.
+"""Figure pass (2026-12-02): apply what was read from PDF page images.
 
 Run AFTER the C-paper JSONs are merged (merge_batches.py), from anywhere:
     python3 -I apply_figure_pass.py
@@ -13,7 +13,7 @@ What it does (all edits are listed in this file so they can be reviewed):
 
 Rules used: a sign is read only where the legend names the stimulus and the readout and the
 graph shows an unambiguous direction. Nothing is estimated as an effect size. Every figure-read
-row says "FIGURE READ" at the start of notes so it can be found for Lucas's spot check.
+row says "FIGURE READ" at the start of notes so it can be found for the spot check.
 Where a figure could not settle the sign, the row is include = no (or stays check) with the reason.
 """
 import csv

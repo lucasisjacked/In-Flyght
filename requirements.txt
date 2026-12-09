@@ -1,4 +1,4 @@
-# Versions installed and tested in the project workspace on 2026-11-21 (Python 3.13.18)
+# Versions installed and tested on 2026-11-21 (Python 3.13.18)
 brian2==2.11.0
 cython==3.3.1
 numpy==2.5.3

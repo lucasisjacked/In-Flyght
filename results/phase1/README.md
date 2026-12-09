@@ -21,7 +21,7 @@ Agreement between connectome versions (non-stimulated neurons with the same root
 
 ## What the figures compare
 
-The plan asks for this run's rates "next to the paper's". The paper's published figure values aren't available here (the published article needs Lucas's approval to fetch; the preprint was read only through a summarizing tool). So each figure puts the v783 run next to the same experiment on v630, the connectome the paper's figures used, run with Shiu's unchanged code. Step 1 showed that this code reproduces Shiu's own saved output. The paper's qualitative claims checked here: sugar activates MN9; bitter and Ir94e lower it; JO-CE activates aBN1 and JO-F doesn't (or barely does, see below).
+The plan asks for this run's rates "next to the paper's". The paper's published figure values weren't available for this check. So each figure puts the v783 run next to the same experiment on v630, the connectome the paper's figures used, run with Shiu's unchanged code. Step 1 showed that this code reproduces Shiu's own saved output. The paper's qualitative claims checked here: sugar activates MN9; bitter and Ir94e lower it; JO-CE activates aBN1 and JO-F doesn't (or barely does, see below).
 
 ## Mismatches and their likely causes
 

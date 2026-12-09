@@ -2,7 +2,7 @@
 
 Ten benchmark rows picked at random (pandas `sample`, `random_state=20261124`) from the usable rows of `benchmark/experiments.csv`, plus 8 flagged rows. **Done 2026-11-26.**
 
-**How it was checked.** Lucas downloaded the published PDFs (Franconville 2018, Shiu & Sterne 2022, Hampel 2015: article + figures) and each row was compared with the published figure and legend. Shiu 2024 rows were checked against the published text (PMC11446845) and the fly counts in its Supplementary Table 9. Each check below says what was looked at.
+**How it was checked.** The published PDFs (Franconville 2018, Shiu & Sterne 2022, Hampel 2015: article + figures) were downloaded and each row was compared with the published figure and legend. Shiu 2024 rows were checked against the published text (PMC11446845) and the fly counts in its Supplementary Table 9. Each check below says what was looked at.
 
 **Result: 10 of 10 random rows OK.** The rule set before checking was "0–1 wrong: fix and go on; 2 or more: check 10 more random rows", so no second sample was needed.
 
@@ -40,4 +40,4 @@ Because the PDFs covered whole figures, more rows were checked than the sample r
 - **All 30 Shiu & Sterne 2022 taste rows** against Fig. 3B (including Usnea responding only to water and Phantom to both water and sugar). Note: the Fig. 3 legend text has the colors swapped ("water (green), sugar (blue)"); the axis labels on the area plots settle which is which.
 - **All Shiu & Sterne 2022 optogenetic rows** against Fig. 5B,C and Fig. 3—figure supplement 1A. Two rows were **added** from that supplement panel: water GRNs → Fdg (0) and bitter GRNs → Fdg (0).
 - **All Hampel 2015 rows** against Fig. 6 and its text.
-- **Shiu 2024 Fig. 2 screen (106 new rows)** come straight from Supplementary Table 3. Check against the paper's text: 14 cell types have non-zero extension, matching "10 of 11" predicted plus 4 of 95 not predicted; the cell types the text names as causing extension (Phantom, Tentacular, Usnea) are +1. Lucas did not spot-check these rows individually.
+- **Shiu 2024 Fig. 2 screen (106 new rows)** come straight from Supplementary Table 3. Check against the paper's text: 14 cell types have non-zero extension, matching "10 of 11" predicted plus 4 of 95 not predicted; the cell types the text names as causing extension (Phantom, Tentacular, Usnea) are +1. These rows were not checked one by one.

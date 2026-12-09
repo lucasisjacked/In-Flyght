@@ -1,6 +1,6 @@
 """Map v630 FlyWire root IDs that no longer exist in v783 to their most likely v783 successor.
 
-When a neuron is proofread, it gets a new root ID. The cloud machine can't reach
+When a neuron is proofread, it gets a new root ID. This environment can't reach
 FlyWire's CAVE service (which tracks ID lineage), so this script matches by
 wiring instead:
 
@@ -18,7 +18,7 @@ Usage:
   python3 src/map_v630_to_v783.py --sez --out FILE.csv  -> every set in Shiu's sez_neurons.pickle
                                                            (benchmark: benchmark/mappings/id_map_v630_to_v783_benchmark.csv)
 
-Session 2 change: connection lookups use sorted arrays instead of filtering the
+Later change: connection lookups use sorted arrays instead of filtering the
 whole table for every neuron (same algorithm and output, much faster).
 """
 import argparse

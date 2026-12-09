@@ -61,7 +61,7 @@ for t,cs in bt.items():
             if n<2: r['exclude_reason']='single recorded cell; type defined by one neuron'
         elif kp==0 and n>=5 and tot_hits[g]>=10:
             r.update(outcome_sign='0',include='check',effect_size='',effect_units='',
-              exclude_reason='rule-based null set; one paper gives many 0 rows, weighting to be decided by Lucas',
+              exclude_reason='rule-based null set; one paper gives many 0 rows, weighting still to be decided',
               evidence=f'Table S2: none of {n} recorded {t} cells had a hit for {g}; {g} did evoke hits in {tot_hits[g]} of 110 LHNs',
               notes='Null rule: type has >=5 cells, glomerulus evoked hits in >=10 of 110 LHNs. A miss can also be a false miss of the hit criteria.')
         else:

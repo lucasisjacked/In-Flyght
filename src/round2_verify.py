@@ -1,4 +1,4 @@
-"""Round 2 extraction: check the extraction output and merge the batches.
+"""Round 2 extraction: check the batch output and merge the batches.
 
 Reads benchmark/round2/{rows,params,rejected}_<batch>.csv and the saved paper
 texts data/round2_text/<drive_file_id>.txt. A row is VERIFIED only if

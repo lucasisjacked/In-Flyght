@@ -8,7 +8,7 @@ texts data/round2_text/<drive_file_id>.txt. A row is VERIFIED only if
     whitespace, punctuation and hyphenation ignored, so only a real paraphrase
     or an invented sentence fails).
 Writes
-  benchmark/round2_rows.csv          verified benchmark rows (what the user gets)
+  benchmark/round2_rows.csv          verified benchmark rows
   benchmark/round2_rows_failed.csv   rows that failed a check, with the reason
   benchmark/round2_rows_review.csv   verified quotes, but the extraction step flagged the row "LOWER CONFIDENCE"
   benchmark/round2_params.csv        verified parameter rows

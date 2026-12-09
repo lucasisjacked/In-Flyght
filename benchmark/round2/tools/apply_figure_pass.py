@@ -218,7 +218,7 @@ log += [
     dict(paper_key="Turner_Evans_2020_Neuron", item="p-values", what="lost minus signs in extracted p-values", result="no row or parameter depends on them (the two p-values stored are decimals, 0.37 and 0.30)", status="no impact"),
     dict(paper_key="Ribeiro_2018_Cell", item="degree signs", what="lost degree signs", result="no row depends on them", status="no impact"),
     dict(paper_key="Marin_2020_Curr_Biol", item="Table 1 NT column", what="garbled table text", result="not transcribed: lineage-based transmitter predictions for 52 PN types, not measurements; read from PDF Table 1 (pp. 6-8) if wanted", status="not done"),
-    dict(paper_key="Clemens_2015_Neuron", item="Table 1, Fig. S2", what="table/supplement missing from text", result="not read this session (Part 2 only paper)", status="not done"),
+    dict(paper_key="Clemens_2015_Neuron", item="Table 1, Fig. S2", what="table/supplement missing from text", result="not read (Part 2 only paper)", status="not done"),
     dict(paper_key="Yaksi_and_Wilson_2010_Neuron;Huang_2010_Neuron;Liang_2013_Neuron;Hong_and_Wilson_2015_Neuron;Awata_2019_PNAS;Siju_2020_Curr_Biol", item="supplement-only results", what="Figs S1,S3,S4 / S3,S4 / S2,S5,S6 / Suppl. Table 1 / SI S3H,S6G / S5E-F", result="supplements are not in the PDFs; need the supplement files from Lucas", status="needs file"),
 ]
 write(LOG, ["paper_key", "item", "what", "result", "status"], log)

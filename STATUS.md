@@ -34,7 +34,7 @@ All five models were scored once on the 94 held-out rows (67 from the first benc
 - Metrics that use the size of the change, computed afterward and with no part in the decision, say the same thing: v2 is nominally ahead on most, never past noise (`results/phase7/final_test/secondary_metrics_test*.csv`).
 - Cross-validation on the 194 training rows, done before the test, had v2 below Shiu: 0.672 against 0.775 (difference −0.103, interval −0.172 to −0.041; `results/phase7/v2/cv_summary_v2g.json`). Version 1 was also below: 0.735 against 0.829 (`results/phase7/cv_summary.json`).
 
-Why the fits lost: v1 turned true "no response" rows into false effects, partly through whole-brain runaway activity in some folds, which its 4-hop fitting circuits couldn't show. v2 added a runaway check and tighter bounds, and then mostly turned real effects into "no response". The fitted knobs stayed close to 1, so the small gains in the smoothed loss never became changed calls. Where Shiu's weights are wrong on training rows, 32 of 37 mistakes are rows with no real effect where the model predicted one.
+Looking at why the fits lost: v1 turned true "no response" rows into false effects, partly through whole-brain runaway activity in some folds, which its 4-hop fitting circuits couldn't show. v2 added a runaway check and tighter bounds, and then mostly turned real effects into "no response". The fitted knobs stayed close to 1, so the small gains in the smoothed loss never became changed calls. Where Shiu's weights are wrong on training rows, 32 of 37 mistakes are rows with no real effect where the model predicted one.
 
 ## Decisions and dates
 
@@ -63,9 +63,9 @@ Why the fits lost: v1 turned true "no response" rows into false effects, partly 
 - Whole-brain Brian2 runs use about 3.5 GB each, so run them one at a time. The fast simulator in `src/sim_fast.py` caches its network at `data/cache/` and rebuilds it on its own.
 - Long jobs (`scripts/*_run_chain.sh`) save state every generation and resume where they stopped.
 - Any new model has to be fitted on the train rows only. `src/data8.py` refuses test rows.
-- Next steps with the most value: map the unmapped round-2 rows (Jeanne 2018 first), spot-check round 2, then write the paper up around the negative result and the error analysis.
+- Most useful next steps: map the unmapped round-2 rows (Jeanne 2018 first), spot-check round 2, then write the paper around the negative result and the error analysis.
 
-## Numbers that come up
+## Reference numbers
 
 - v783 model: 138,639 neurons, 15,091,983 connections. v630: 127,400 neurons.
 - Shiu's signs agree with the annotations' predicted neurotransmitter (`top_nt`, v3.2.0) in 95.4% of cases.

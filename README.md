@@ -30,13 +30,13 @@ Balanced accuracy on the 94 held-out rows (67 from the first benchmark, 27 from 
 
 The main comparison is v2 against Shiu on all 94 rows. v2 comes out 0.040 higher, but the 95% interval runs from −0.013 to +0.122. The two models make different calls on only 5 rows: v2 is the only one right on 2, Shiu the only one right on 1 (sign test p = 1.0). The rule was not met. The other three models look the same: about +0.04 each, with intervals that include 0 and sign tests nowhere near significant.
 
-So the test can't tell the fitted models apart from Shiu's weights. The fitted models change very few predictions, and the point estimates leaning their way is within noise.
+In other words, the test can't separate the fitted models from Shiu's weights. They change very few calls, and the small edge in the point estimates is within noise.
 
 Cross-validation on the training rows, run before the test, pointed the other way. With groups of rows held out, v2 scored 0.672 against 0.775 for Shiu (difference −0.103, interval −0.172 to −0.041). Version 1, with whole papers held out, scored 0.735 against 0.829. Both fits lowered their own training loss without improving the held-out calls: v1 turned true "no response" rows into false effects, and v2 mostly turned real effects into "no response". Every model scores lower on held-out rows than on training rows. Shiu's weights go from 0.829 on the first benchmark's training rows to 0.644 on its test rows.
 
-Full numbers: `results/phase7/final_test/final_report.md`, the cross-validation files in `results/phase7/` and `results/phase7/v2/`, and the per-phase folders in `results/`.
+The full numbers are in `results/phase7/final_test/final_report.md`. The cross-validation files are in `results/phase7/` and `results/phase7/v2/`, and every phase has its own folder under `results/`.
 
-## What else came out of it
+## Other results
 
 - Shiu's model reproduces on the v783 connectome. The sugar, bitter and antennal grooming experiments match the paper's claims, and water drives the feeding motor neuron only weakly at 150 Hz. The v630 sugar run matches the repo's saved output when run at 200 Hz, which is the rate that file was actually made with (`results/phase1/`).
 - A fast simulator that matches Brian2 (r ≥ 0.9995 on every Phase 1 experiment) and runs a whole-brain trial in 0.3 to 2.6 seconds (`results/phase2/`).

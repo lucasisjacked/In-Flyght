@@ -109,3 +109,4 @@ ValueError: global = 1.18988 outside [0.7, 1.15]
 [final_test] v2: chunk 11 of 12 done, 4554 s
 [final_test] v2: chunk 12 of 12 done, 5328 s
 [final_test] v2 scored on 94 test rows (no score printed; use src/final_report.py after all five)
+[final_test_chain 00:43:58] final test and report done

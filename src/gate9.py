@@ -4,8 +4,11 @@ Reads the per-neuron measurements of src/baseline9.py (whole brain and circuits 
 5 fit trials) and the training labels. Refuses to run unless the plan and permission record are committed and
 all four measurement files exist (no look at a partial grid).
 
-  python3 -I src/gate9.py        # writes results/phase9/v3/gate_results.json, gate_table.csv and v3_spec.json
+  python3 -I src/gate9.py --trials 30   # the run that counts (amendment of 2026-12-12): default = Shiu's rule on its own 30 trials
+                                        # writes results/phase9/v3/gate_results.json, gate_table.csv and v3_spec.json
+  python3 -I src/gate9.py --trials 5    # the first run (5 fit trials); writes only *_5trial files, never v3_spec.json
 """
+import argparse
 import itertools
 import json
 import pickle
@@ -33,6 +36,10 @@ N_DRAWS = 200
 CLASSES = (1, 0, -1)
 
 
+TRIALS = 30          # set from --trials in main(); 5 reproduces the first run
+SUF = "_T30"
+
+
 def guard():
     st = subprocess.run(["git", "status", "--porcelain", "--"] + GUARD, cwd=ROOT, capture_output=True, text=True).stdout
     ok = subprocess.run(["git", "ls-files", "--error-unmatch"] + GUARD, cwd=ROOT, capture_output=True).returncode == 0
@@ -40,13 +47,13 @@ def guard():
         sys.exit("plan or permission record is not committed unchanged; refusing to run")
     for tag in ("", "_L1", "_L2", "_L3"):
         for k in ("pairs", "neuron_counts"):
-            if not (V3 / f"baseline_{k}{tag}.pkl").exists():
-                sys.exit(f"missing measurement file baseline_{k}{tag}.pkl; refusing to run on a partial grid")
+            if not (V3 / f"baseline_{k}{tag}{SUF}.pkl").exists():
+                sys.exit(f"missing measurement file baseline_{k}{tag}{SUF}.pkl; refusing to run on a partial grid")
 
 
 def load(tag):
-    pairs = pickle.load(open(V3 / f"baseline_pairs{tag}.pkl", "rb"))
-    done = pickle.load(open(V3 / f"baseline_neuron_counts{tag}.pkl", "rb"))
+    pairs = pickle.load(open(V3 / f"baseline_pairs{tag}{SUF}.pkl", "rb"))
+    done = pickle.load(open(V3 / f"baseline_neuron_counts{tag}{SUF}.pkl", "rb"))
     return {e: (done[ks][0].astype(float) - done[kc][0].astype(float)) for e, (ks, kc) in pairs.items()}   # trials x neurons
 
 
@@ -93,6 +100,11 @@ def recalls(y, yh):
 
 
 def main():
+    global TRIALS, SUF
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--trials", type=int, choices=(5, 30), default=30)
+    TRIALS = ap.parse_args().trials
+    SUF = "_T30" if TRIALS == 30 else ""
     guard()
     rows = load_rows8("train", "all").reset_index(drop=True)
     ids = rows.exp_id.tolist()
@@ -164,7 +176,9 @@ def main():
             ok &= all(g)
             why.append((variant, g))
         verdict[fname] = dict(passes=bool(ok), detail=why)
-    passing = [f for f in ("F1", "F2", "F3", "all") if verdict[f]["passes"]]
+    # at 30 trials the default must reproduce the saved Shiu calls (same seeds); if it does not, the gain is not against Shiu: no adoption
+    reference_ok = TRIALS == 5 or agree >= 0.98
+    passing = [f for f in ("F1", "F2", "F3", "all") if verdict[f]["passes"] and reference_ok]
     best_family = max(passing, key=lambda f: results[f"without_Root_2008_005|{f}"]["mean_gain"]) if passing else None
     spec = {"status": "no candidate passed all gates", "model": "Shiu default"}
     if best_family:
@@ -176,10 +190,17 @@ def main():
         spec = {"status": "adopted", "family": best_family, "config": list(cfgs[bi]), "in_sample_ba": round(ba(y[keep], C[bi][keep]), 4)}
     out = dict(rows=len(ids), default_agreement_with_saved_30_trial_calls=round(agree, 4),
                default_ba_5_trials_all_rows=round(ba(y, C[default]), 4), results=results, verdict=verdict, spec=spec)
-    (V3 / "gate_results.json").write_text(json.dumps(out, indent=1, default=str))
-    (V3 / "v3_spec.json").write_text(json.dumps(spec, indent=1))
-    pd.DataFrame({"config": [str(c) for c in cfgs], "family": fam, "in_sample_ba_without_Root": [round(ba(y[[e != EXCLUDE for e in ids]], C[i][[e != EXCLUDE for e in ids]]), 4) for i in range(len(cfgs))]}).to_csv(V3 / "gate_table.csv", index=False)
-    print(json.dumps({k: out[k] for k in ("rows", "default_agreement_with_saved_30_trial_calls", "default_ba_5_trials_all_rows")}))
+    out["trials"] = TRIALS
+    out["reference_ok"] = bool(reference_ok)
+    out["saved_30_trial_shiu_ba_all_rows"] = round(ba(y, saved.loc[ids, "pred_sign"].values), 4)
+    final = TRIALS == 30
+    nm = lambda base, ext: f"{base}.{ext}" if final else f"{base}_5trial.{ext}"     # the 5-trial run never writes v3_spec.json
+    (V3 / nm("gate_results", "json")).write_text(json.dumps(out, indent=1, default=str))
+    if final:
+        (V3 / "v3_spec.json").write_text(json.dumps(spec, indent=1))
+    pd.DataFrame({"config": [str(c) for c in cfgs], "family": fam, "in_sample_ba_without_Root": [round(ba(y[[e != EXCLUDE for e in ids]], C[i][[e != EXCLUDE for e in ids]]), 4) for i in range(len(cfgs))]}).to_csv(V3 / nm("gate_table", "csv"), index=False)
+    print(json.dumps({"trials": TRIALS, "rows": out["rows"], "default_agreement_with_saved_30_trial_calls": out["default_agreement_with_saved_30_trial_calls"],
+                      "default_ba_this_run_all_rows": out["default_ba_5_trials_all_rows"], "saved_30_trial_shiu_ba_all_rows": out["saved_30_trial_shiu_ba_all_rows"]}))
     for k, v in results.items():
         print(k, {a: v[a] for a in ("mean_gain", "share_draws_above", "gain_without_source", "mean_recall_change")})
     print("VERDICT", {f: verdict[f]["passes"] for f in verdict}); print("SPEC", spec)

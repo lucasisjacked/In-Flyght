@@ -8,6 +8,7 @@ counts of EVERY readout neuron are kept (src/predict.py averages them away). Tra
   python3 -I src/baseline9.py --smoke       # two rows, checks the run reproduces the saved mean delta
   python3 -I src/baseline9.py               # all 194 train rows, whole brain; resumes from the partial file
   python3 -I src/baseline9.py --circuit L2  # the same on the path circuit of at most 2 connections (L1, L2, L3)
+  python3 -I src/baseline9.py --trials 30   # 30 scoring-seed trials (same seeds as the saved Shiu baseline); files get a _T30 tag
 
 Output: results/phase9/v3/baseline_neuron_counts[_L<k>].pkl  {run key: (counts trials x readout neurons, n_active, aborted)}
 and results/phase9/v3/baseline_pairs[_L<k>].pkl {exp_id: (stim key, control key)}.
@@ -25,11 +26,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 import predict as P  # noqa: E402
 from data8 import load_rows8  # noqa: E402
-from predict import _G, FIT_SEEDS, runs_for  # noqa: E402
+from predict import _G, FIT_SEEDS, SCORE_SEEDS, runs_for  # noqa: E402
 from sim_fast import Drive, run_counts  # noqa: E402
 
 OUT = ROOT / "results" / "phase9" / "v3"
 N_TRIALS = 5
+SEEDS = FIT_SEEDS                # --trials 30 switches to SCORE_SEEDS (see the 2026-12-12 amendment in plan_v3.md)
 CHUNK = 16
 
 
@@ -39,7 +41,7 @@ def _task9(key):
     drives = [Drive.stimulus(ids, hz) for ids, hz in specs] + [Drive.background(readout, rate, kick)]
     t0 = time.time()
     net = P._network(None, circuit, unit)               # Shiu's weights; cut to the circuit unless "whole"
-    counts, n_active, aborted = run_counts(net, drives, list(FIT_SEEDS[:N_TRIALS]), list(readout))
+    counts, n_active, aborted = run_counts(net, drives, list(SEEDS[:N_TRIALS]), list(readout))
     return key, counts.astype(np.int32), n_active, aborted, time.time() - t0
 
 
@@ -47,7 +49,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--circuit", default="whole", help="whole, L1, L2 or L3")
+    ap.add_argument("--trials", type=int, default=5, choices=(5, 30), help="5 = fit seeds (first run); 30 = scoring seeds, as in the saved Shiu baseline")
     a = ap.parse_args()
+    global N_TRIALS, SEEDS
+    if a.trials == 30:
+        N_TRIALS, SEEDS = 30, SCORE_SEEDS
     rows = load_rows8("train", "all")
     if a.smoke:
         rows = rows.iloc[[0, 100]].reset_index(drop=True)
@@ -57,7 +63,7 @@ def main():
         if k[3] is not None:
             units.setdefault(k[2], set()).add(k[3])
     P._init_state({c: sorted(u) for c, u in units.items()})     # network, circuits, background drive, before the fork
-    tag = "" if a.circuit == "whole" else "_" + a.circuit
+    tag = ("" if a.circuit == "whole" else "_" + a.circuit) + ("_T30" if a.trials == 30 else "")
     OUT.mkdir(parents=True, exist_ok=True)
     f = OUT / ("smoke_counts.pkl" if a.smoke else f"baseline_neuron_counts{tag}.pkl")
     done = pickle.load(open(f, "rb")) if f.exists() else {}

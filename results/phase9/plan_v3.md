@@ -61,3 +61,17 @@ Everything resumes from saved partial files and is pushed to the PR branch as it
 ## 8. What would change the plan
 
 Only a failure that is mine (a crash, a bug): fixed and recorded as a dated deviation in this file. A gate failing is not a reason to change a gate.
+
+## 9. Amendment of 2026-12-12 (about 4:05 PM CST): the gate reference is measured at 30 trials
+
+Written before any number from the re-measurement exists, and before any test row is touched. This is a deviation of mine from sections 4 and 5, recorded as section 8 requires.
+
+**What happened.** The first gate run (5 fit-seed trials, as section 4 said) finished on 2026-12-12. By the letter of section 5, three families passed all five gates (F1, F2 and "all"; the F1 candidate would have been the responder-fraction rule with tau 2 Hz, phi 0.25). I did not write that candidate into `v3_spec.json`. The first run's outputs are kept as `gate_results_5trial.json`, `gate_table_5trial.csv` and `v3_spec_5trial_superseded.json` (marked superseded).
+
+**Why I do not accept that pass.** On 5 trials, Shiu's own rule (2 Hz and p < 0.01) is a different, noisier rule than on 30 trials: it reproduces the saved 30-trial Shiu calls on only 92.3% of train rows and scores balanced accuracy 0.686 on all 194 rows (0.688 without the Root row), against 0.775 (0.777) for the real Shiu rule on its 30 trials. The "gain" of 0.056 to 0.063 was a gain over that weakened copy. The nested-CV balanced accuracy of the passing families is about 0.744, which is below the real Shiu's 0.777. A pass of that kind does not show that v3 beats Shiu. Section 4 said the 5-trial default would be reported next to 0.775, but I set no gate on that difference. That is a flaw in my plan, found after I saw the gate output.
+
+**What changes.** Only the measurement. The 194 train rows are re-measured on the 30 scoring seeds (`SCORE_SEEDS`, the same seeds the saved Shiu baseline used), whole brain and circuits L1, L2, L3, with `src/baseline9.py --trials 30` (files tagged `_T30`). A two-row smoke test reproduced the saved Shiu mean changes exactly (-9.17 Hz and 0.00 Hz). The gates are then run with `src/gate9.py --trials 30`, whose default is Shiu's rule on its own 30 trials. One check is added: the default must reproduce the saved Shiu train calls on at least 98% of rows; if it does not, nothing is adopted.
+
+**What does not change.** The 84 configurations, the folds and 200 draws, the tie-breaks, the five gates and their thresholds, the single test of section 6, the permission record, and the rule that if no family passes, v3 is Shiu and nothing is scored. If the 5-trial and 30-trial gate results disagree, the 30-trial result counts. `v3_spec.json` is written only by the 30-trial run.
+
+**Disclosure.** I chose to re-measure after seeing a pass, not a failure, and I saw which configurations led in the first run (responder-fraction rules in F1, path weight 0.5 in F2) before deciding. The grid is not narrowed to them, and selection stays nested over the whole grid, so nothing from the first run enters the re-run except the decision to use 30 trials. The direction of the change makes passing harder, not easier, because the reference becomes the real Shiu rule.

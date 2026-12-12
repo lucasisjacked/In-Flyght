@@ -75,3 +75,9 @@ Written before any number from the re-measurement exists, and before any test ro
 **What does not change.** The 84 configurations, the folds and 200 draws, the tie-breaks, the five gates and their thresholds, the single test of section 6, the permission record, and the rule that if no family passes, v3 is Shiu and nothing is scored. If the 5-trial and 30-trial gate results disagree, the 30-trial result counts. `v3_spec.json` is written only by the 30-trial run.
 
 **Disclosure.** I chose to re-measure after seeing a pass, not a failure, and I saw which configurations led in the first run (responder-fraction rules in F1, path weight 0.5 in F2) before deciding. The grid is not narrowed to them, and selection stays nested over the whole grid, so nothing from the first run enters the re-run except the decision to use 30 trials. The direction of the change makes passing harder, not easier, because the reference becomes the real Shiu rule.
+
+## 10. Amendment of 2026-12-12 (about 4:30 PM CST): no doubled p-value in the report
+
+Lucas typed: "I don't want you to show the p-value times 2 in it" (and, earlier, "I think we should just keep the p-values the same"). Section 6 said the unadjusted p and p x 2 would both be reported. That is withdrawn. The report of the one v3 test shows the plain exact sign-test p-value and the 95% interval, judged by the unchanged project rule (interval of the balanced-accuracy difference above 0 AND plain p below 0.05). No doubled or otherwise adjusted p-value is computed or shown.
+
+The report still states, in words, that these held-out rows had already scored five models before v3 and that v3 is a sixth use, because that is a fact about the data and not a p-value. Written before any test row is touched. Nothing else in this file changes.

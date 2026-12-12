@@ -40,6 +40,16 @@ Power of the rule fixed in Phase 5 and Phase 7 (95% interval above 0 and exact s
 
 Rows are treated as independent here, so real power is a little lower. The point: a model that stays this close to Shiu's weights cannot be shown better by any test set this project can collect (a few dozen new rows at most). A significant win needs a model that changes many more calls and gets most of them right, and nothing tried so far (fit5, fit5_low, v1, v2, a refit cutoff, a second-stage classifier) does that on training rows.
 
+## Could a deep literature search supply enough rows? (2026-12-12)
+
+Short answer: probably not. Searches for a bulk source (a screen reporting hundreds of stimulus-and-response pairs in FlyWire cell types, or paired recordings across many types) found none beyond Franconville 2018 (70 central-complex pairs), which is already in the benchmark. Behavior screens exist (descending-neuron grooming and flight work) but their readout is behavior, which the model can't score for inhibition.
+
+Supply, from round 2: 166 papers screened gave 749 candidate rows, 253 kept, 88 mapped (0.53 mapped rows per paper, 0.12 per candidate row). About 750 more papers would be needed for 400 more mapped rows, and the best-matched papers were screened first. A realistic extra yield is on the order of 100 to 200 rows, plus about 27 from the remapping in `remap_feasibility.md`.
+
+Demand: if v2 were right twice as often as Shiu on the rows where they differ (2 to 1, which is the 2 vs 1 seen on the held-out rows, not an established effect), the sign test first reaches p < 0.05 at 25 vs 12, so 37 differing rows. At 5% disagreement that is about 740 rows; at 10%, about 370. If v2 has no real edge, no number of rows will show one.
+
+One legitimate way to use more data without changing any model: freeze v2 exactly as fitted, collect fresh rows under a size and rule written beforehand, and pool them with the 94 already scored. This is a replication with a fixed extension, not a new test of the same rows.
+
 ## Fresh data: what is and isn't available
 
 - The 139 unmapped round-2 rows are unmapped for reasons the mapping README already gives. Jeanne 2018 (40 rows) needs a morphology crosswalk that can't be made from this repo.

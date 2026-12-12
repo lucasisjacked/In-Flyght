@@ -1,0 +1,36 @@
+{
+ "rows": 133,
+ "default_ba": 0.8291,
+ "size only, lambda=0.01": {
+  "cv_ba_mean": 0.7298,
+  "share_of_draws_above_default": 0.0
+ },
+ "size only, lambda=0.1": {
+  "cv_ba_mean": 0.7288,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus direct-connection features, lambda=0.01": {
+  "cv_ba_mean": 0.7152,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus direct-connection features, lambda=0.1": {
+  "cv_ba_mean": 0.7119,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus method flags, lambda=0.01": {
+  "cv_ba_mean": 0.6636,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus method flags, lambda=0.1": {
+  "cv_ba_mean": 0.6805,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus set sizes and path counts, lambda=0.01": {
+  "cv_ba_mean": 0.6506,
+  "share_of_draws_above_default": 0.0
+ },
+ "plus set sizes and path counts, lambda=0.1": {
+  "cv_ba_mean": 0.6663,
+  "share_of_draws_above_default": 0.0
+ }
+}

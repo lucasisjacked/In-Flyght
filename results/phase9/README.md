@@ -21,6 +21,12 @@ Grouped 3-fold cross-validation over split groups, repeated with random fold dra
 
 (The second-stage rows show the better of the two penalty strengths.) Neither idea beats the default rule. The 2 Hz cutoff is already the best cutoff on the training rows, because the false positives (41 of the 103 true "no response" rows) are about as large as the true inhibition effects, so no size cutoff separates them. The errors sit in the circuit predictions, not in the readout.
 
+## Idea 3: wiring features in the second stage (`scripts/phase9_structural_check.py`, output `structural_check.json`)
+
+Same cross-validation on the 133 first-benchmark training rows (Shiu's balanced accuracy there is 0.829), adding features computed from the wiring alone (`results/phase7/reach.csv`: direct connection or not, direct synapse count, inhibitory share, method flags, set sizes). Every version lost: 0.73 with size only, 0.71 with direct-connection features, 0.65 to 0.68 with the flags and set sizes added, and no fold draw beat the default.
+
+Where the errors are, descriptively (training rows, exploratory, not a result): Shiu is wrong on 23 of 47 directly connected rows and on 14 of 77 two-hop rows. Of the 23 directly connected "no response" rows, 20 are false positives, and 14 of those 23 come from Franconville 2018 (central complex), where pairs with up to 2,868 direct synapses showed no response. Synapse count looks like a poor stand-in for functional strength there.
+
 ## How many fresh rows a real test would need (`src/power9.py`, output `power.csv`)
 
 Power of the rule fixed in Phase 5 and Phase 7 (95% interval above 0 and exact sign test p < 0.05), by simulation. The fitted models have changed about 5% of calls (v2: 11 of 194 in cross-validation, 5 of 94 on the held-out rows).

@@ -6,10 +6,11 @@ counts of EVERY readout neuron are kept (src/predict.py averages them away). Tra
 (src/data8.py refuses test rows). Uses the fit seeds (FIT_SEEDS), not the scoring seeds.
 
   python3 -I src/baseline9.py --smoke       # two rows, checks the run reproduces the saved mean delta
-  python3 -I src/baseline9.py               # all 194 train rows; resumes from the partial file
+  python3 -I src/baseline9.py               # all 194 train rows, whole brain; resumes from the partial file
+  python3 -I src/baseline9.py --circuit L2  # the same on the path circuit of at most 2 connections (L1, L2, L3)
 
-Output: results/phase9/v3/baseline_neuron_counts.pkl  {run key: (counts trials x readout neurons, n_active, aborted)}
-and results/phase9/v3/baseline_pairs.pkl {exp_id: (stim key, control key)}.
+Output: results/phase9/v3/baseline_neuron_counts[_L<k>].pkl  {run key: (counts trials x readout neurons, n_active, aborted)}
+and results/phase9/v3/baseline_pairs[_L<k>].pkl {exp_id: (stim key, control key)}.
 """
 import argparse
 import multiprocessing as mp
@@ -37,25 +38,32 @@ def _task9(key):
     rate, kick = _G["bg"]
     drives = [Drive.stimulus(ids, hz) for ids, hz in specs] + [Drive.background(readout, rate, kick)]
     t0 = time.time()
-    counts, n_active, aborted = run_counts(_G["net"], drives, list(FIT_SEEDS[:N_TRIALS]), list(readout))
+    net = P._network(None, circuit, unit)               # Shiu's weights; cut to the circuit unless "whole"
+    counts, n_active, aborted = run_counts(net, drives, list(FIT_SEEDS[:N_TRIALS]), list(readout))
     return key, counts.astype(np.int32), n_active, aborted, time.time() - t0
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--circuit", default="whole", help="whole, L1, L2 or L3")
     a = ap.parse_args()
     rows = load_rows8("train", "all")
     if a.smoke:
         rows = rows.iloc[[0, 100]].reset_index(drop=True)
-    pairs, keys = runs_for(rows, "whole")
-    P._init_state({})                                    # network + background drive, before the fork
+    pairs, keys = runs_for(rows, a.circuit)
+    units = {}
+    for k in keys:
+        if k[3] is not None:
+            units.setdefault(k[2], set()).add(k[3])
+    P._init_state({c: sorted(u) for c, u in units.items()})     # network, circuits, background drive, before the fork
+    tag = "" if a.circuit == "whole" else "_" + a.circuit
     OUT.mkdir(parents=True, exist_ok=True)
-    f = OUT / ("smoke_counts.pkl" if a.smoke else "baseline_neuron_counts.pkl")
+    f = OUT / ("smoke_counts.pkl" if a.smoke else f"baseline_neuron_counts{tag}.pkl")
     done = pickle.load(open(f, "rb")) if f.exists() else {}
     todo = [k for k in keys if k not in done]
     print(f"[baseline9] {len(rows)} rows, {len(keys)} runs, {len(todo)} to do", flush=True)
-    pickle.dump(pairs, open(OUT / ("smoke_pairs.pkl" if a.smoke else "baseline_pairs.pkl"), "wb"))
+    pickle.dump(pairs, open(OUT / ("smoke_pairs.pkl" if a.smoke else f"baseline_pairs{tag}.pkl"), "wb"))
     t0 = time.time()
     with mp.get_context("fork").Pool(4) as pool:
         for i in range(0, len(todo), CHUNK):

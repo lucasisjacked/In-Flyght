@@ -1,0 +1,41 @@
+# Phase 9: can anything cheap beat Shiu's raw weights? (2026-12-12)
+
+Lucas asked for a new model, new data or a new test that would beat Shiu's weights by a statistically significant margin. This folder records what was tried without touching any held-out row, and what the numbers say about how likely a significant win is.
+
+## What was and wasn't done
+
+- No test call was made. No saved test prediction was rescored, and no per-row file under `results/phase7/final_test/` was opened. The 94 held-out rows were used up on 2026-12-08, and a model designed after seeing their result could not be tested on them fairly anyway.
+- Everything below uses the 194 training rows and the saved Shiu predictions on them.
+
+## Two ideas checked on training rows (`scripts/phase9_train_only_checks.py`, output `train_only_checks.json`)
+
+Grouped 3-fold cross-validation over split groups, repeated with random fold draws. Default rule: change of at least 2 Hz and p < 0.01. Shiu's balanced accuracy on these rows is 0.775.
+
+| Idea | Cross-validated balanced accuracy | Draws that beat the default |
+|---|---|---|
+| Keep Shiu's weights, refit the readout cutoff (Hz and fraction of control rate) | 0.767 | 0 of 200 |
+| Second-stage classifier on predicted size only | 0.712 | 0 of 60 |
+| ... plus relative size | 0.728 | 1 of 60 |
+| ... plus baseline rate | 0.719 | 2 of 60 |
+| ... plus number of neurons active | 0.734 | 7 of 60 |
+
+(The second-stage rows show the better of the two penalty strengths.) Neither idea beats the default rule. The 2 Hz cutoff is already the best cutoff on the training rows, because the false positives (41 of the 103 true "no response" rows) are about as large as the true inhibition effects, so no size cutoff separates them. The errors sit in the circuit predictions, not in the readout.
+
+## How many fresh rows a real test would need (`src/power9.py`, output `power.csv`)
+
+Power of the rule fixed in Phase 5 and Phase 7 (95% interval above 0 and exact sign test p < 0.05), by simulation. The fitted models have changed about 5% of calls (v2: 11 of 194 in cross-validation, 5 of 94 on the held-out rows).
+
+| Share of calls changed | Share of changes that are correct | 100 fresh rows | 200 | 400 | 800 |
+|---|---|---|---|---|---|
+| 5% | 70% | 3% | 13% | 34% | 58% |
+| 5% | 80% | 8% | 32% | 61% | 92% |
+| 10% | 80% | 36% | 61% | 92% | 100% |
+| 20% | 80% | 62% | 91% | 98% | 100% |
+
+Rows are treated as independent here, so real power is a little lower. The point: a model that stays this close to Shiu's weights cannot be shown better by any test set this project can collect (a few dozen new rows at most). A significant win needs a model that changes many more calls and gets most of them right, and nothing tried so far (fit5, fit5_low, v1, v2, a refit cutoff, a second-stage classifier) does that on training rows.
+
+## Fresh data: what is and isn't available
+
+- The 139 unmapped round-2 rows are unmapped for reasons the mapping README already gives. Jeanne 2018 (40 rows) needs a morphology crosswalk that can't be made from this repo.
+- A search for newer FlyWire-aligned functional data found leads (Okuno et al. 2025 on functional versus structural connectivity; a 2026 Tuthill-lab preprint; a connectome-constrained spontaneous-activity preprint), but no ready table of stimulus, readout and sign. Turning them into rows means a new extraction round under `benchmark/round2/EXTRACTION_SPEC.md`.
+- Any new held-out set needs a frozen split and a dated amendment before anything is scored, and Lucas's typed go-ahead for both.

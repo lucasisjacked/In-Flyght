@@ -1,0 +1,44 @@
+{
+ "rows": 194,
+ "idea1_refit_readout_cutoff": {
+  "default_ba": 0.775,
+  "cv_ba_mean": 0.7665,
+  "cv_ba_sd": 0.0241,
+  "share_of_draws_above_default": 0.0
+ },
+ "idea2_second_stage_classifier": {
+  "default_ba": 0.775,
+  "size only, lambda=0.01": {
+   "cv_ba_mean": 0.7107,
+   "share_of_draws_above_default": 0.0
+  },
+  "size only, lambda=0.1": {
+   "cv_ba_mean": 0.7123,
+   "share_of_draws_above_default": 0.0
+  },
+  "plus relative size, lambda=0.01": {
+   "cv_ba_mean": 0.7278,
+   "share_of_draws_above_default": 0.016666666666666666
+  },
+  "plus relative size, lambda=0.1": {
+   "cv_ba_mean": 0.7096,
+   "share_of_draws_above_default": 0.016666666666666666
+  },
+  "plus baseline rate, lambda=0.01": {
+   "cv_ba_mean": 0.7192,
+   "share_of_draws_above_default": 0.03333333333333333
+  },
+  "plus baseline rate, lambda=0.1": {
+   "cv_ba_mean": 0.6975,
+   "share_of_draws_above_default": 0.0
+  },
+  "plus neurons active, lambda=0.01": {
+   "cv_ba_mean": 0.7345,
+   "share_of_draws_above_default": 0.11666666666666667
+  },
+  "plus neurons active, lambda=0.1": {
+   "cv_ba_mean": 0.6983,
+   "share_of_draws_above_default": 0.0
+  }
+ }
+}

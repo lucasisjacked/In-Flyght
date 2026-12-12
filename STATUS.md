@@ -1,6 +1,6 @@
 # Status
 
-Finished for now (last updated 2026-12-08). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
+Finished for now (last updated 2026-12-12). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
 
 ## Where things stand
 
@@ -15,6 +15,7 @@ Finished for now (last updated 2026-12-08). The question was tested and answered
 | 6 | Round-2 benchmark: 749 rows from 166 papers, 88 mapped to FlyWire, split frozen 2026-12-07 | done, `benchmark/round2/` |
 | 7 | Richer models `v1` and `v2`, cross-validation, one final test of all five models | done, `results/phase7/` |
 | 8 | Write-up, walkthrough, rerun notebook | not done |
+| 9 | Cheap ideas on train rows only, power analysis, fresh-data options | done, `results/phase9/` (nothing beat Shiu; no test call) |
 
 ## Final result
 
@@ -36,6 +37,10 @@ All five models were scored once on the 94 held-out rows (67 from the first benc
 
 Looking at why the fits lost: v1 turned true "no response" rows into false effects, partly through whole-brain runaway activity in some folds, which its 4-hop fitting circuits couldn't show. v2 added a runaway check and tighter bounds, and then mostly turned real effects into "no response". The fitted knobs stayed close to 1, so the small gains in the smoothed loss never became changed calls. Where Shiu's weights are wrong on training rows, 32 of 37 mistakes are rows with no real effect where the model predicted one.
 
+## Phase 9 (2026-12-12)
+
+Lucas asked for anything that could give a significant win over Shiu's weights. No test call was made and no held-out row was touched (the 2026-12-08 permission is used up, and a model designed after seeing that result can't be tested on those rows fairly). On training rows, a refit readout cutoff and a second-stage classifier both lost to the default rule in grouped cross-validation (0.767 and 0.734 at best, against 0.775). A power simulation says the current models, which change about 5% of calls, could only be shown better with several hundred fresh rows even if 80% of their changes were right (`results/phase9/README.md`). A real shot at a significant win needs both a model that changes many more calls correctly and a new held-out set, which means a new extraction round, a frozen split, a dated amendment and Lucas's typed go-ahead.
+
 ## Decisions and dates
 
 | Date | What |
@@ -46,6 +51,7 @@ Looking at why the fits lost: v1 turned true "no response" rows into false effec
 | 2026-12-07 | Scoring rule for −1 calls on Fig. 2 screen rows: the Phase 5 rule stays primary (a −1 call counts as a miss); the alternative is reported as a sensitivity value only. |
 | 2026-12-07 | Version 2 approved, with a protocol committed before any v2 fit (`results/phase7/protocol_v2.md`). |
 | 2026-12-08 | Permission for the one-time test typed and recorded (`results/phase7/final_test_permission.json`). Scoring ran from 2:20 to 6:43 PM CST, and the report was read only after all five models were scored. |
+| 2026-12-12 | Phase 9: train-only checks and power analysis, no scoring. A request to "do whatever you need" for a significant result was not treated as permission for any test call or new split. |
 
 ## Known issues
 

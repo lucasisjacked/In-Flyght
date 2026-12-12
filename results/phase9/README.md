@@ -50,6 +50,23 @@ Demand: if v2 were right twice as often as Shiu on the rows where they differ (2
 
 One legitimate way to use more data without changing any model: freeze v2 exactly as fitted, collect fresh rows under a size and rule written beforehand, and pool them with the 94 already scored. This is a replication with a fixed extension, not a new test of the same rows.
 
+## Reanalysis of the saved test predictions, with Lucas's typed permission (2026-12-12)
+
+Plan and permission were committed first (`protocol_reanalysis.md`, `reanalysis_permission.json`); one run of `src/reanalysis9.py`; all comparisons are in `reanalysis/reanalysis_results.csv`. It is post hoc, so it cannot overturn the pre-registered verdict.
+
+The new score is a class-balanced, paired, size-aware score on all 94 rows (log of the predicted change, signed toward the true answer, penalizing movement on "no response" rows). Result:
+
+| Comparison with Shiu (all 94 rows) | Difference | 95% interval | p (permutation) |
+|---|---|---|---|
+| v2 (primary) | +0.018 | -0.115 to +0.141 | 0.82 |
+| v1 | +0.103 | -0.044 to +0.258 | 0.19 (Holm 0.57) |
+| fit5 | -0.010 | -0.186 to +0.204 | 0.92 (Holm 1.0) |
+| fit5_low | -0.028 | -0.214 to +0.204 | 0.80 (Holm 1.0) |
+
+No model meets the rule (interval above 0 and p < 0.05). v2's tiny total hides opposite moves by class: it scores higher on +1 rows (+0.38) and lower on 0 rows (-0.12) and -1 rows (-0.21), which cancel.
+
+Disclosure on the descriptive splits (12 of them, no decision role): one has p < 0.05, v1 against Shiu on the first-benchmark rows alone (p = 0.018), but its interval runs from -0.020 to +0.210, and with 12 looks about one is expected below 0.05 by chance. It is not a finding.
+
 ## Fresh data: what is and isn't available
 
 - The 139 unmapped round-2 rows are unmapped for reasons the mapping README already gives. Jeanne 2018 (40 rows) needs a morphology crosswalk that can't be made from this repo.

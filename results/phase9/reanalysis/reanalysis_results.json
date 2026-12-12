@@ -1,0 +1,258 @@
+[
+ {
+  "comparison": "v2 vs shiu, all 94",
+  "rows": 94,
+  "stat": 0.0183,
+  "ci_lo": -0.1151,
+  "ci_hi": 0.1414,
+  "p_perm": 0.8152,
+  "share_rows_better": 0.447,
+  "share_rows_worse": 0.319,
+  "unweighted_mean_d": 0.065,
+  "per_class_mean_d": {
+   "1": 0.3845,
+   "0": -0.1191,
+   "-1": -0.2104
+  }
+ },
+ {
+  "comparison": "v1 vs shiu, all 94",
+  "rows": 94,
+  "stat": 0.103,
+  "ci_lo": -0.0436,
+  "ci_hi": 0.2576,
+  "p_perm": 0.1914,
+  "share_rows_better": 0.543,
+  "share_rows_worse": 0.255,
+  "unweighted_mean_d": 0.1441,
+  "per_class_mean_d": {
+   "1": 0.4844,
+   "0": -0.0578,
+   "-1": -0.1177
+  }
+ },
+ {
+  "comparison": "fit5 vs shiu, all 94",
+  "rows": 94,
+  "stat": -0.0098,
+  "ci_lo": -0.1859,
+  "ci_hi": 0.2044,
+  "p_perm": 0.9243,
+  "share_rows_better": 0.479,
+  "share_rows_worse": 0.298,
+  "unweighted_mean_d": 0.0501,
+  "per_class_mean_d": {
+   "1": -0.1489,
+   "0": 0.2248,
+   "-1": -0.1052
+  }
+ },
+ {
+  "comparison": "fit5_low vs shiu, all 94",
+  "rows": 94,
+  "stat": -0.0277,
+  "ci_lo": -0.2141,
+  "ci_hi": 0.2041,
+  "p_perm": 0.8024,
+  "share_rows_better": 0.479,
+  "share_rows_worse": 0.309,
+  "unweighted_mean_d": 0.0395,
+  "per_class_mean_d": {
+   "1": -0.222,
+   "0": 0.2612,
+   "-1": -0.1223
+  }
+ },
+ {
+  "comparison": "v2 vs shiu, phase4 only (descriptive)",
+  "rows": 67,
+  "stat": 0.0582,
+  "ci_lo": -0.0437,
+  "ci_hi": 0.1378,
+  "p_perm": 0.0788,
+  "share_rows_better": 0.358,
+  "share_rows_worse": 0.313,
+  "unweighted_mean_d": 0.0172,
+  "per_class_mean_d": {
+   "1": 0.3144,
+   "0": -0.0963,
+   "-1": -0.0436
+  }
+ },
+ {
+  "comparison": "v2 vs shiu, round2 only (descriptive)",
+  "rows": 27,
+  "stat": -0.0883,
+  "ci_lo": -0.3194,
+  "ci_hi": 0.2603,
+  "p_perm": 0.6781,
+  "share_rows_better": 0.667,
+  "share_rows_worse": 0.333,
+  "unweighted_mean_d": 0.1837,
+  "per_class_mean_d": {
+   "1": 0.4546,
+   "0": -0.3756,
+   "-1": -0.3438
+  }
+ },
+ {
+  "comparison": "v2 vs shiu, all 94, negative change on screen rows counted as 0 (descriptive)",
+  "rows": 94,
+  "stat": 0.0361,
+  "ci_lo": -0.0961,
+  "ci_hi": 0.1606,
+  "p_perm": 0.6508,
+  "share_rows_better": 0.436,
+  "share_rows_worse": 0.245,
+  "unweighted_mean_d": 0.0928,
+  "per_class_mean_d": {
+   "1": 0.3845,
+   "0": -0.0658,
+   "-1": -0.2104
+  }
+ },
+ {
+  "comparison": "v1 vs shiu, phase4 only (descriptive)",
+  "rows": 67,
+  "stat": 0.0984,
+  "ci_lo": -0.0199,
+  "ci_hi": 0.2098,
+  "p_perm": 0.018,
+  "share_rows_better": 0.448,
+  "share_rows_worse": 0.269,
+  "unweighted_mean_d": 0.095,
+  "per_class_mean_d": {
+   "1": 0.2933,
+   "0": 0.0263,
+   "-1": -0.0244
+  }
+ },
+ {
+  "comparison": "v1 vs shiu, round2 only (descriptive)",
+  "rows": 27,
+  "stat": -0.1739,
+  "ci_lo": -0.5248,
+  "ci_hi": 0.3526,
+  "p_perm": 0.8134,
+  "share_rows_better": 0.778,
+  "share_rows_worse": 0.222,
+  "unweighted_mean_d": 0.2659,
+  "per_class_mean_d": {
+   "1": 0.6755,
+   "0": -1.005,
+   "-1": -0.1922
+  }
+ },
+ {
+  "comparison": "v1 vs shiu, all 94, negative change on screen rows counted as 0 (descriptive)",
+  "rows": 94,
+  "stat": 0.0981,
+  "ci_lo": -0.0473,
+  "ci_hi": 0.2525,
+  "p_perm": 0.2101,
+  "share_rows_better": 0.468,
+  "share_rows_worse": 0.223,
+  "unweighted_mean_d": 0.1365,
+  "per_class_mean_d": {
+   "1": 0.4844,
+   "0": -0.0724,
+   "-1": -0.1177
+  }
+ },
+ {
+  "comparison": "fit5 vs shiu, phase4 only (descriptive)",
+  "rows": 67,
+  "stat": -0.1243,
+  "ci_lo": -0.3337,
+  "ci_hi": 0.0637,
+  "p_perm": 0.243,
+  "share_rows_better": 0.448,
+  "share_rows_worse": 0.254,
+  "unweighted_mean_d": -0.0013,
+  "per_class_mean_d": {
+   "1": -0.5741,
+   "0": 0.2303,
+   "-1": -0.0289
+  }
+ },
+ {
+  "comparison": "fit5 vs shiu, round2 only (descriptive)",
+  "rows": 27,
+  "stat": 0.0911,
+  "ci_lo": -0.1647,
+  "ci_hi": 0.4144,
+  "p_perm": 0.6005,
+  "share_rows_better": 0.556,
+  "share_rows_worse": 0.407,
+  "unweighted_mean_d": 0.1776,
+  "per_class_mean_d": {
+   "1": 0.2763,
+   "0": 0.1631,
+   "-1": -0.1662
+  }
+ },
+ {
+  "comparison": "fit5 vs shiu, all 94, negative change on screen rows counted as 0 (descriptive)",
+  "rows": 94,
+  "stat": -0.0324,
+  "ci_lo": -0.2083,
+  "ci_hi": 0.177,
+  "p_perm": 0.7527,
+  "share_rows_better": 0.372,
+  "share_rows_worse": 0.309,
+  "unweighted_mean_d": 0.0147,
+  "per_class_mean_d": {
+   "1": -0.1489,
+   "0": 0.157,
+   "-1": -0.1052
+  }
+ },
+ {
+  "comparison": "fit5_low vs shiu, phase4 only (descriptive)",
+  "rows": 67,
+  "stat": -0.1295,
+  "ci_lo": -0.354,
+  "ci_hi": 0.1114,
+  "p_perm": 0.2497,
+  "share_rows_better": 0.448,
+  "share_rows_worse": 0.254,
+  "unweighted_mean_d": 0.0166,
+  "per_class_mean_d": {
+   "1": -0.6452,
+   "0": 0.2853,
+   "-1": -0.0286
+  }
+ },
+ {
+  "comparison": "fit5_low vs shiu, round2 only (descriptive)",
+  "rows": 27,
+  "stat": -0.002,
+  "ci_lo": -0.2971,
+  "ci_hi": 0.3972,
+  "p_perm": 0.9918,
+  "share_rows_better": 0.556,
+  "share_rows_worse": 0.444,
+  "unweighted_mean_d": 0.0962,
+  "per_class_mean_d": {
+   "1": 0.2012,
+   "0": -0.0099,
+   "-1": -0.1972
+  }
+ },
+ {
+  "comparison": "fit5_low vs shiu, all 94, negative change on screen rows counted as 0 (descriptive)",
+  "rows": 94,
+  "stat": -0.0524,
+  "ci_lo": -0.239,
+  "ci_hi": 0.1741,
+  "p_perm": 0.6317,
+  "share_rows_better": 0.372,
+  "share_rows_worse": 0.319,
+  "unweighted_mean_d": 0.0008,
+  "per_class_mean_d": {
+   "1": -0.222,
+   "0": 0.1871,
+   "-1": -0.1223
+  }
+ }
+]

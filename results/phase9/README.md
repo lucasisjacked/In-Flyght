@@ -67,6 +67,27 @@ No model meets the rule (interval above 0 and p < 0.05). v2's tiny total hides o
 
 Disclosure on the descriptive splits (12 of them, no decision role): one has p < 0.05, v1 against Shiu on the first-benchmark rows alone (p = 0.018), but its interval runs from -0.020 to +0.210, and with 12 looks about one is expected below 0.05 by chance. It is not a finding.
 
+## v3: Shiu's weights with a different readout and path order (2026-12-12 to 12-13)
+
+Lucas typed permission to build one new "best" model and to score it once on the held-out rows if it passed its gates (`v3_permission.json`). Plan: `plan_v3.md`, committed before any label-dependent analysis. v3 keeps Shiu's raw weights and changes only how the answer is read from the simulation: a statistic of the per-neuron changes (mean, trimmed means, median, or a responder-fraction rule) and a path-order weight that turns down effects arriving through long indirect routes. 84 configurations; chosen by nested grouped cross-validation on the 194 training rows (200 random fold draws), against five gates (gain of at least 0.03 balanced accuracy, at least 90% of draws ahead, gain survives dropping each large source, no class loses more than 0.10 recall, same with the Root_2008_Neuron_005 row). If no family passed, v3 is Shiu and nothing is scored.
+
+Per-neuron measurements of Shiu's weights on the training rows: `src/baseline9.py` (whole brain and path circuits L1, L2, L3). Gates: `src/gate9.py`.
+
+**First run, 5 trials (not accepted).** Three families passed as written, but against a weakened default: Shiu's rule on 5 trials agrees with the saved 30-trial Shiu calls on only 92.3% of rows and scores 0.686 (0.775 on 30 trials). The nested score of the passing families, about 0.744, was below the real Shiu. I treated that as a flaw in my plan, wrote a dated amendment before any new number existed (`plan_v3.md`, section 9), and kept the outputs as `v3/gate_results_5trial.json`, `gate_table_5trial.csv` and `v3_spec_5trial_superseded.json`.
+
+**Second run, 30 trials on Shiu's own seeds (the one that counts).** The default reproduces the saved Shiu train calls on 100% of rows (balanced accuracy 0.775; 0.777 without the Root row). Nested cross-validation, gain over the real Shiu (without the Root row; with it the numbers are within 0.001):
+
+| Family | Mean gain | Draws ahead of Shiu | Passes |
+|---|---|---|---|
+| F1, readout statistic only | -0.031 | 0% | no |
+| F2, path order only | -0.017 | 0% | no |
+| F3, both | -0.023 | 0% | no |
+| all 84 configurations | -0.038 | 0% | no |
+
+In sample, only 2 of the 84 configurations score above the default (best 0.785 against 0.777, the responder-fraction rule with 2 Hz and 10%), and that edge disappears once the choice has to be made without seeing the held-out fold. `v3/v3_spec.json`: no candidate passed, v3 is Shiu's rule.
+
+**Consequence.** No v3 test was run and no held-out row was touched. Amendment 10 (`plan_v3.md`) records Lucas's instruction not to show a doubled p-value in a v3 report; it is moot because no report exists. Reading: Shiu's false positives are rows where the model is confident, so a different way of reading the same simulated response, or a discount on indirect paths, does not separate them from the true effects.
+
 ## Fresh data: what is and isn't available
 
 - The 139 unmapped round-2 rows are unmapped for reasons the mapping README already gives. Jeanne 2018 (40 rows) needs a morphology crosswalk that can't be made from this repo.

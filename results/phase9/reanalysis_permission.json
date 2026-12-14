@@ -1,0 +1,7 @@
+{
+  "lucas_typed": "Okay, but we already did size-aware tests though, and so I don't think it would work. I mean, if you want to, do whatever you want to like. If there's some new size-aware test you want to do, or there's some different way you can do it to actually get a result, just go. Like I'm giving you permission right now.",
+  "date": "2026-12-12",
+  "time_note": "typed in the working session at about 3 PM CST, answering a question about whether more data could be found; not a scheduled task, hook or notification",
+  "scope_as_read": "one reanalysis of the SAVED per-row final-test predictions (results/phase7/final_test/*_test.csv) with the tests fixed in results/phase9/protocol_reanalysis.md. No new simulation, no new fit, no new split, no model scored on any row it has not already been scored on. Read narrowly on purpose; Lucas can widen it by typing so.",
+  "recorded_by": "committed before any reanalysis number was computed"
+}

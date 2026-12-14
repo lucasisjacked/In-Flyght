@@ -1,0 +1,14 @@
+{
+ "SUPERSEDED": "Written by the first gate run (5 fit trials). Not the v3 spec. See the 2026-12-12 amendment in plan_v3.md; the spec that counts is v3_spec.json written by `gate9.py --trials 30`.",
+ "first_run_output": {
+  "status": "adopted",
+  "family": "F1",
+  "config": [
+   "frac",
+   2.0,
+   0.25,
+   1.0
+  ],
+  "in_sample_ba": 0.788
+ }
+}

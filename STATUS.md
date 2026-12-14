@@ -1,6 +1,6 @@
 # Status
 
-Finished for now (last updated 2026-12-08). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
+Finished for now (last updated 2026-12-13). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
 
 ## Where things stand
 
@@ -15,6 +15,7 @@ Finished for now (last updated 2026-12-08). The question was tested and answered
 | 6 | Round-2 benchmark: 749 rows from 166 papers, 88 mapped to FlyWire, split frozen 2026-12-07 | done, `benchmark/round2/` |
 | 7 | Richer models `v1` and `v2`, cross-validation, one final test of all five models | done, `results/phase7/` |
 | 8 | Write-up, walkthrough, rerun notebook | not done |
+| 9 | Cheap ideas on train rows only, power analysis, fresh-data options | done, `results/phase9/` (nothing beat Shiu; v3 built and gated, collapsed to Shiu; no test call) |
 
 ## Final result
 
@@ -36,6 +37,12 @@ All five models were scored once on the 94 held-out rows (67 from the first benc
 
 Looking at why the fits lost: v1 turned true "no response" rows into false effects, partly through whole-brain runaway activity in some folds, which its 4-hop fitting circuits couldn't show. v2 added a runaway check and tighter bounds, and then mostly turned real effects into "no response". The fitted knobs stayed close to 1, so the small gains in the smoothed loss never became changed calls. Where Shiu's weights are wrong on training rows, 32 of 37 mistakes are rows with no real effect where the model predicted one.
 
+## Phase 9 (2026-12-12)
+
+Lucas asked for anything that could give a significant win over Shiu's weights. No test call was made and no held-out row was touched (the 2026-12-08 permission is used up, and a model designed after seeing that result can't be tested on those rows fairly). On training rows, a refit readout cutoff and a second-stage classifier both lost to the default rule in grouped cross-validation (0.767 and 0.734 at best, against 0.775), and so did a version with wiring features added (0.73 or lower, against 0.829 on the 133 first-benchmark rows). A power simulation says the current models, which change about 5% of calls, could only be shown better with several hundred fresh rows even if 80% of their changes were right (`results/phase9/README.md`). A second, post hoc look at the saved test predictions with a new class-balanced size-aware score (Lucas typed permission on 2026-12-12; plan committed first) also found no difference: v2 minus Shiu +0.018, interval -0.115 to +0.141, p = 0.82; the three other models were not better either (`results/phase9/README.md`). A real shot at a significant win needs both a model that changes many more calls correctly and a new held-out set, which means a new extraction round, a frozen split, a dated amendment and Lucas's typed go-ahead.
+
+On 2026-12-12 Lucas also typed permission to build one new "best" model (v3: Shiu's raw weights with a different readout statistic and a path-order weight, 84 settings chosen by nested cross-validation on the 194 training rows) and to score it once on the held-out rows if it passed its gates. The plan (`results/phase9/plan_v3.md`) was committed first. A first gate run on 5 trials passed against a weakened copy of Shiu and was not accepted (plan section 9); the run that counts, on 30 trials with Shiu's own seeds, found every family below the real Shiu in cross-validation (gain -0.017 to -0.038, no draw ahead). v3 is Shiu's rule, so no test was run (`results/phase9/README.md`, `results/phase9/v3/`).
+
 ## Decisions and dates
 
 | Date | What |
@@ -46,6 +53,8 @@ Looking at why the fits lost: v1 turned true "no response" rows into false effec
 | 2026-12-07 | Scoring rule for −1 calls on Fig. 2 screen rows: the Phase 5 rule stays primary (a −1 call counts as a miss); the alternative is reported as a sensitivity value only. |
 | 2026-12-07 | Version 2 approved, with a protocol committed before any v2 fit (`results/phase7/protocol_v2.md`). |
 | 2026-12-08 | Permission for the one-time test typed and recorded (`results/phase7/final_test_permission.json`). Scoring ran from 2:20 to 6:43 PM CST, and the report was read only after all five models were scored. |
+| 2026-12-12 | Phase 9: train-only checks and power analysis, no scoring. A request to "do whatever you need" for a significant result was not treated as permission for any test call or new split. Later the same day Lucas typed explicit permission for a new size-aware test; used for one reanalysis of the saved test predictions (`results/phase9/protocol_reanalysis.md`), null result. |
+| 2026-12-13 | Phase 9 v3: built under Lucas's typed permission (build, then one test only if gates pass). The first gate run (5 trials) was set aside by a dated amendment; the 30-trial run failed every gate, so v3 = Shiu and no test was run. Lucas also asked that no doubled p-value be shown in a v3 report (plan section 10). |
 
 ## Known issues
 

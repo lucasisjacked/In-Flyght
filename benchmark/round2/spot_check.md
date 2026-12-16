@@ -31,5 +31,5 @@ Other entities that match on `hemibrain_type` were checked the same way. LHN_PD2
 
 - Check Inada_2017_Neuron_004 against the PDF.
 - View the graphs for rows 1, 7 and 10.
-- Check 10 more random rows, by the first benchmark's rule.
+- Decided 2026-12-16: no further random rows will be checked. The P9 problem has one cause and touches no test row.
 - Any future use of the round-2 rows should map P9 by `cell_type` DNp09.

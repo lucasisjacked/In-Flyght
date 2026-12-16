@@ -1,6 +1,6 @@
 # Status
 
-Finished for now (last updated 2026-12-13). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
+Finished for now (last updated 2026-12-16). The question was tested and answered, and the answer is negative: no fitted model beat Shiu's raw weights on the held-out experiments. The test permission is used up, so any further test needs a new written permission and a dated protocol amendment.
 
 ## Where things stand
 
@@ -60,7 +60,7 @@ On 2026-12-12 Lucas also typed permission to build one new "best" model (v3: Shi
 
 - 139 of the 253 `include = yes` round-2 rows are unmapped (the biggest block is Jeanne 2018, 40 rows, which needs a crosswalk from its own lateral horn cell classes to FlyWire types). 26 more were set aside on purpose, with the reason in `benchmark/round2/mapping/rows_map.csv`. The judgment calls in the mapping are listed in `benchmark/round2/mapping/README.md`.
 - Rows whose notes start with `FIGURE READ` take the sign from a graph and have no quote from the text. They have not been checked independently.
-- The round-2 rows have not had a spot check. The first benchmark did: 10 of 10 random rows matched their figures (`benchmark/spot_check.md`).
+- Round-2 spot check (2026-12-16, `benchmark/round2/spot_check.md`): 9 of 10 random rows checked against the paper text, no wrong sign found; 3 graph-read signs not yet viewed; Inada 2017 not checked. Entity `DNp09` also pulls in 2 FlyWire DNp71 neurons (4 train rows, no test row). By the first benchmark's rule, 10 more rows should be checked. The first benchmark: 10 of 10 random rows matched their figures (`benchmark/spot_check.md`).
 - The splits keep exact repeats together but can't separate rows that only share part of a circuit.
 - The Fig. 2 screen can show extension but not inhibition, so a −1 call on those rows can't be verified.
 - Papers still missing for a few round-2 rows: supplements for Tanaka & Clark 2020, Yaksi & Wilson 2010, Huang 2010, Liang 2013, Hong & Wilson 2015, Awata 2019 and Siju 2020, plus the Frank 2017 PDF and Pulver 2009.

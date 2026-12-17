@@ -70,6 +70,10 @@ python3 src/final_report.py   # rebuilds the final test report from the saved pr
 | `figures/` | plots from phases 1 to 5 |
 | `third_party/` | Shiu et al.'s license |
 
+## AI disclosure
+
+All model architecture, major decisions, research, data analysis, and public-facing text was created by humans (me!). Artificial intelligence tools were used for coding the model itself.
+
 ## Credits
 
 - The model and connectome files come from Shiu, P. K. et al. (2024). A Drosophila computational brain model reveals sensorimotor processing. *Nature* 634, 210–219. Their code is MIT-licensed, and anything copied from it keeps their license notice.

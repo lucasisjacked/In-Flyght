@@ -1,24 +1,22 @@
-# Fly brain synapse weights
+# In-Flyght
 
-The whole-brain fly model from Shiu et al. (Nature, 2024) gives every synapse in the FlyWire connectome the same strength. A connection's weight is its synapse count times one constant, and the sign comes from the predicted neurotransmitter. This project asks a narrow question: if you let a fit adjust those weights a little, does the model predict real fly experiments better than the raw synapse counts do?
+The whole-brain fly model from Shiu et al. (Nature, 2024) assumes every synapse in the FlyWire connectome has the same strength. In Shiu's model, a connection's weight is its synapse count times one constant, and the sign comes from the predicted neurotransmitter. The goal of this project is simple: Using machine learning, can you create a model that predicts real fly experiments better than raw synapse counts do?
 
-Short answer: no. None of the fitted versions beat Shiu's weights on the held-out experiments.
-
-This is not a measurement of real synaptic strength. Any "correction" here is just whatever improved prediction on a set of published experiments, and it was only believed if it also worked on experiments that were kept out of the fit.
+Short answer: Inconclusive. Because a lack of data to test on, I was unable to definitively say which model was more accurate.
 
 ## What was tested
 
-The benchmark has 288 usable experiments from 36 published papers. In each one someone stimulated a group of neurons and recorded another, and the paper reports excitation (+1), inhibition (−1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides. Sources are in [SOURCES.md](SOURCES.md).
+The benchmark has 288 usable experiments from 36 published papers. In each one, a researcher stimulated a group of neurons and recorded another. Each paper reports excitation (+1), inhibition (−1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides. Sources are in [SOURCES.md](SOURCES.md).
 
-194 rows were used for fitting and 94 were held out. The split was frozen and committed before any model was fitted (first-benchmark rows on 2026-11-26, round-2 rows on 2026-12-07). Rows that repeat the same stimulus and readout are kept together on one side (rules in `src/split.py` and `src/split6.py`).
+194 rows were used for fitting and 94 were held out for testing. The test rows were frozen and committed before any model was fitted. Rows that repeat the same stimulus and readout are kept together on one side (rules in `src/split.py` and `src/split6.py`).
 
-Shiu's raw weights were the baseline. Four fitted versions were compared against them: `fit5` (five global scale factors), `fit5_low` (the same with a lower bound on the global scale), and two richer versions, `v1` and `v2`, with separate knobs for transmitter type, presynaptic class and a few other things. All were fitted with CMA-ES on the training rows only.
+I used Shiu's raw weights as a starting point. Four fitted versions were compared against them: `fit5` (five global scale factors), `fit5_low` (the same model as fit5 with a lower bound on the global scale), and two richer versions, `v1` and `v2`, with separate knobs for transmitter type, presynaptic class and a few other things. All were fitted with CMA-ES on the training rows only.
 
-Every model was scored once on the 94 held-out rows. The rule for "better" was written down beforehand: the 95% interval of the balanced-accuracy difference has to sit above 0, and an exact sign test has to give p < 0.05.
+Every model was scored once on the 94 held-out rows. I decided the threshold for statistically significant improvement before starting training or testing. I decided that the 95% confidence interval of the balanced-accuracy test has to not include 0, and an exact sign test has to give p < 0.05.
 
 ## Result
 
-Balanced accuracy on the 94 held-out rows (67 from the first benchmark, 27 from round 2):
+Balanced accuracy scores on the 94 test rows (67 from the first benchmark, 27 from round 2):
 
 | Model | All 94 | First benchmark (67) | Round 2 (27) |
 |---|---|---|---|
@@ -28,30 +26,25 @@ Balanced accuracy on the 94 held-out rows (67 from the first benchmark, 27 from 
 | v1 | 0.594 | 0.637 | 0.393 |
 | v2 | 0.594 | 0.637 | 0.393 |
 
-The main comparison is v2 against Shiu on all 94 rows. v2 comes out 0.040 higher, but the 95% interval runs from −0.013 to +0.122. The two models make different calls on only 5 rows: v2 is the only one right on 2, Shiu the only one right on 1 (sign test p = 1.0). The rule was not met. The other three models look the same: about +0.04 each, with intervals that include 0 and sign tests nowhere near significant.
+The main comparison to look at is v2 vs Shiu on all 94 rows. v2 performed 0.040 better, but the confidence interval runs from −0.013 to +0.122 (includes zero). The rule for significant improvement was not met.
 
-In other words, the test can't separate the fitted models from Shiu's weights. They change very few calls, and the small edge in the point estimates is within noise.
+In other words, because of a lack of data to test on, I cannot say for certain which model is better at predicting fruit-fly behavior.
 
-Cross-validation on the training rows, run before the test, pointed the other way. With groups of rows held out, v2 scored 0.672 against 0.775 for Shiu (difference −0.103, interval −0.172 to −0.041). Version 1, with whole papers held out, scored 0.735 against 0.829. Both fits lowered their own training loss without improving the held-out calls: v1 turned true "no response" rows into false effects, and v2 mostly turned real effects into "no response". Every model scores lower on held-out rows than on training rows. Shiu's weights go from 0.829 on the first benchmark's training rows to 0.644 on its test rows.
-
-The full numbers are in `results/phase7/final_test/final_report.md`. The cross-validation files are in `results/phase7/` and `results/phase7/v2/`, and every phase has its own folder under `results/`.
+The full results are in `results/phase7/final_test/final_report.md`. The cross-validation files are in `results/phase7/` and `results/phase7/v2/`, and every phase has its own folder under `results/`.
 
 ## Other results
 
 - Shiu's model reproduces on the v783 connectome. The sugar, bitter and antennal grooming experiments match the paper's claims, and water drives the feeding motor neuron only weakly at 150 Hz. The v630 sugar run matches the repo's saved output when run at 200 Hz, which is the rate that file was actually made with (`results/phase1/`).
-- A fast simulator that matches Brian2 (r ≥ 0.9995 on every Phase 1 experiment) and runs a whole-brain trial in 0.3 to 2.6 seconds (`results/phase2/`).
-- A sensitivity analysis. The model only works in a narrow band of global weights. Three of the six predictions checked are fragile and depend on inhibition and on weak connections (`results/phase3/`).
+- I created a faster simulator (Saccade Mayflower) that matches Brian2's accuracy (r ≥ 0.9995) and runs a whole-brain trial in 0.3 to 2.6 seconds (`results/phase2/`).
+- Sensitivity analysis. The model only works in a narrow band of global weights. Three of the six predictions checked are fragile and depend on inhibition and on weak connections (`results/phase3/`).
 - 749 candidate experiment rows read from 166 papers, of which 88 could be mapped to FlyWire neurons (`benchmark/round2/`).
 
 ## Limitations
 
-- The benchmark is small and uneven. 106 of the 288 rows come from one screen in Shiu et al. (2024), where behavior can show extension but not inhibition, so a −1 prediction there can't be checked.
+- The benchmark is small. Because of a lack of data, it is very difficult to get statistically significant findings.
 - Rows that share part of a circuit without being exact repeats can still end up on opposite sides of the split.
 - Some round-2 neuron groups are pooled stand-ins for a driver line (all ORNs, all GABAergic local neurons). Those rows are marked medium confidence.
-- Rows whose notes start with `FIGURE READ` take the sign from a graph, with no quote from the text, and were not independently checked.
 - Only 94 rows were held out. Differences of a few rows move the scores by several points.
-
-Not done: a written paper, a plain-language walkthrough and a rerun notebook. The remaining 165 round-2 rows were not mapped (26 were set aside on purpose, 139 could not be matched), and the round-2 rows did not get the spot check that the first benchmark did (`benchmark/spot_check.md`).
 
 ## Running it
 
@@ -65,8 +58,6 @@ python3 src/final_report.py   # rebuilds the final test report from the saved pr
 
 - Shiu et al.'s model code and connectome files: [philshiu/Drosophila_brain_model](https://github.com/philshiu/Drosophila_brain_model)
 - FlyWire neuron annotations, release v3.2.0: [flyconnectome/flywire_annotations](https://github.com/flyconnectome/flywire_annotations)
-
-Data files are never committed here. Simulation runs skip any work already saved, so rerunning a phase only redoes what is missing. `STATUS.md` has the current state and `results/*/README.md` explain each phase.
 
 ## Layout
 

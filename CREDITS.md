@@ -228,7 +228,9 @@ The experiments did not fit the benchmark. In most, the stimulus was an odor, so
 
 ## Project website
 
+- Music: "Cipher" by LEMMiNO, licensed CC BY-SA 4.0. The track is from the video "LEMMiNO - Cipher (BGM)" on the LEMMiNO Music channel. LEMMiNO is the artist and author of the track, and no separate composer is listed.
+- 3D fly model: "3D DROSOPHILA FLY MODEL" by joaquinvilla (Joaquin Villa) on Sketchfab. It is a 3D-printed fruit fly anatomical model made with the School of Biosciences at the University of Birmingham, with Dr. Alicia Hidalgo and Dr. Parastoo J. The fly image in the page header was rendered from this model.
+- Rendering: the fly image was rendered with [three.js](https://threejs.org) (MIT license).
 - Font: [Archivo](https://github.com/Omnibus-Type/Archivo), designed by Omnibus-Type (SIL Open Font License 1.1).
-- The fly image on the page was rendered with [three.js](https://threejs.org) (MIT license).
 - Neuron positions in the brain image are from the FlyWire annotations listed above (release v3.2.0).
 

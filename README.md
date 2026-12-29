@@ -2,8 +2,6 @@
 
 The whole-brain fly model from Shiu et al. (Nature, 2024) assumes every synapse in the FlyWire connectome has the same strength. In Shiu's model, a connection's weight is its synapse count times one constant, and the sign comes from the predicted neurotransmitter. The goal of this project is simple: Using machine learning, can you create a model that predicts real fly experiments better than raw synapse counts do?
 
-Short answer: Inconclusive. Because a lack of data to test on, I was unable to definitively say which model was more accurate.
-
 ## What was tested
 
 The benchmark has 288 usable experiments from 36 published papers. In each one, a researcher stimulated a group of neurons and recorded another. Each paper reports excitation (+1), inhibition (−1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides. Sources are in [SOURCES.md](SOURCES.md).
@@ -72,7 +70,7 @@ python3 src/final_report.py   # rebuilds the final test report from the saved pr
 
 ## AI disclosure
 
-All model architecture, major decisions, research, data analysis, and public-facing text was created by humans (me!). Artificial intelligence tools were used for coding the model itself.
+All model architecture, major decisions, research, data analysis, and this very readme was created by humans (me!). Artificial intelligence tools were used for coding the model itself.
 
 ## Credits
 

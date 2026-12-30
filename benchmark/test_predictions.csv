@@ -1,0 +1,95 @@
+exp_id,source,split_group,outcome_sign,stim_cell_type,readout_cell_type,pred_shiu,delta_hz_shiu,pred_fit5,delta_hz_fit5,pred_fit5_low,delta_hz_fit5_low,pred_v1,delta_hz_v1,pred_v2,delta_hz_v2
+franconville2018_005,first,franconville2018|stim=GL-N1,1,GL-N1 (GLNO:4),L-Ei (ER1:29),0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+franconville2018_006,first,franconville2018|stim=GL-N1,0,GL-N1 (GLNO:4),L-Em (ER1:29),0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+franconville2018_008,first,franconville2018|stim=GL-N1,-1,GL-N1 (GLNO:4),P-F3N2d (PFNd:40),0,0.0267,0,0.1592,0,0.1608,0,0.1367,0,0.1125
+franconville2018_009,first,franconville2018|stim=GL-N1,0,GL-N1 (GLNO:4),P-F3N2v (PFNv:21),0,-0.4,0,-0.0762,0,-0.1175,0,-0.773,0,-0.4492
+franconville2018_015,first,franconville2018|stim=P-EN1,0,P-EN1 (PEN_a(PEN1):20),GL-N1 (GLNO:4),1,103.675,1,80.6583,1,76.2167,1,138.6833,1,133.0917
+franconville2018_022,first,franconville2018|stim=AMPG-E,1,AMPG-E (PFGs:22;FC3:1;PFR_a:1),E-PG (EPG:47),1,2.2525,0,0.6191,0,0.3624,1,6.366,1,4.7773
+franconville2018_023,first,franconville2018|stim=CreL-N2,0,CreL-N2 (LNO1:4),P-F3N2v (PFNv:21),-1,-14.9571,-1,-13.6778,-1,-11.3397,-1,-16.6921,-1,-21.581
+franconville2018_041,first,franconville2018|stim=GL-N1,-1,GL-N1 (GLNO:4),P-EN1 (PEN_a(PEN1):20),-1,-10.4633,-1,-13.6967,-1,-13.0517,-1,-12.7583,-1,-9.81
+franconville2018_042,first,franconville2018|stim=GL-N1,-1,GL-N1 (GLNO:4),P-EN2 (PEN_b(PEN2):22),-1,-37.9061,-1,-21.0773,-1,-18.6121,-1,-42.7076,-1,-49.6773
+franconville2018_053,first,franconville2018|stim=P-EN1,1,P-EN1 (PEN_a(PEN1):20),E-PG (EPG:47),1,24.317,1,27.2532,1,30.7035,1,63.295,1,49.234
+franconville2018_054,first,franconville2018|stim=P-EN1,0,P-EN1 (PEN_a(PEN1):20),P-EG (PEG:20),1,4.9967,1,6.8467,1,7.6133,1,47.5433,1,21.7217
+franconville2018_055,first,franconville2018|stim=P-EN1,1,P-EN1 (PEN_a(PEN1):20),P-EN2 (PEN_b(PEN2):22),1,19.5818,1,36.8076,1,37.8455,1,71.0,1,48.9636
+franconville2018_062,first,franconville2018|stim=S-P,0,S-P (SpsP:7),P-EN1 (PEN_a(PEN1):20),0,-0.2717,0,-0.7817,0,-0.615,0,-1.0317,0,-0.4217
+franconville2018_063,first,franconville2018|stim=S-P,0,S-P (SpsP:7),P-F3N2v (PFNv:21),0,-1.1492,0,-1.0667,0,-0.9984,-1,-4.6778,-1,-3.4286
+hampel2015_001,first,hampel2015,1,aJO (zones C/E),aBN1,1,57.6667,1,41.1667,1,36.9,1,88.2667,1,86.9333
+hampel2015_002,first,hampel2015,1,aJO (zones C/E),aBN2,1,9.4889,0,1.9,0,1.4333,1,23.4111,1,20.4889
+hampel2015_003,first,hampel2015,1,aJO (zones C/E),aDN1,1,26.4667,1,6.5333,1,5.2,1,44.1,1,53.6333
+hampel2015_005,first,hampel2015,1,aBN1,aBN2,1,20.0778,1,10.8333,1,9.6333,1,25.8333,1,23.6444
+hampel2015_007,first,hampel2015,1,aBN1,aDN (aDN-LexA),1,58.0833,1,32.5667,1,31.55,1,67.8833,1,68.7167
+hampel2015_008,first,hampel2015,1,aBN2,aDN1,1,63.8333,1,35.2667,1,32.0,1,72.6,1,74.7667
+hampel2015_009,first,hampel2015,-1,aBN2,aDN2,1,14.0667,1,9.9,1,8.2333,1,19.2333,1,19.3333
+shiu2022_006,first,shiu2022|readout=Fdg,1,sugar GRNs (Gr5a),Fdg,1,27.7833,1,19.1167,1,14.8333,1,42.1667,1,35.9833
+shiu2022_007,first,shiu2022|readout=Clavicle,1,sugar taste on proboscis (model: sugar GRNs),Clavicle,1,35.6167,1,30.4333,1,30.5333,1,25.4333,1,40.7
+shiu2022_008,first,shiu2022|readout=Clavicle,0,water taste on proboscis (model: water GRNs),Clavicle,1,37.7833,1,32.2833,1,31.7167,1,27.5,1,41.0
+shiu2022_009,first,shiu2022|readout=Clavicle,0,bitter taste on proboscis (model: bitter GRNs),Clavicle,0,-0.7167,0,-0.4333,0,-0.1333,0,0.0667,0,-0.6
+shiu2022_025,first,shiu2022|readout=Rattle,1,sugar taste on proboscis (model: sugar GRNs),Rattle,1,45.05,1,35.6,1,33.8333,1,30.8667,1,48.1333
+shiu2022_026,first,shiu2022|readout=Rattle,0,water taste on proboscis (model: water GRNs),Rattle,1,16.3,1,11.5833,1,10.55,1,9.55,1,15.6
+shiu2022_027,first,shiu2022|readout=Rattle,0,bitter taste on proboscis (model: bitter GRNs),Rattle,-1,-3.4833,0,-1.5833,0,-1.0833,0,-1.05,-1,-3.3833
+shiu2022_028,first,shiu2022|readout=Fdg,0,sugar taste on proboscis (model: sugar GRNs),Fdg,1,27.7833,1,19.1167,1,14.8333,1,22.2167,1,28.3167
+shiu2022_029,first,shiu2022|readout=Fdg,0,water taste on proboscis (model: water GRNs),Fdg,1,5.8833,1,3.4,1,2.1167,1,2.2833,1,4.9333
+shiu2022_030,first,shiu2022|readout=Fdg,0,bitter taste on proboscis (model: bitter GRNs),Fdg,-1,-6.15,-1,-3.0167,-1,-2.2,-1,-3.25,-1,-6.1667
+shiu2022_037,first,shiu2022|readout=Fdg,0,water GRNs (ppk28),Fdg,1,5.8833,1,3.4,1,2.1167,1,8.1833,1,5.8667
+shiu2022_038,first,shiu2022|readout=Fdg,0,bitter GRNs (Gr66a),Fdg,-1,-6.15,-1,-3.0167,-1,-2.2,-1,-8.7167,-1,-8.7
+shiu2024_007,first,shiu2024|screen|stim=roundup,1,roundup,MN9 / rostrum extension,1,132.0333,1,83.9667,1,85.7333,1,137.3333,1,154.1333
+shiu2024_009,first,shiu2024|screen|stim=sink_sync,1,sink_sync,MN9 / rostrum extension,1,73.9333,1,21.9667,1,18.5667,1,71.2667,1,96.1
+shiu2024_012,first,shiu2024|screen|stim=Fdg,1,Fdg,MN9 / rostrum extension,1,60.7667,0,1.1667,0,0.9333,1,80.8333,1,88.1
+shiu2024_019,first,shiu2024|screen|stim=seagull,0,seagull,MN9 / rostrum extension,0,1.5333,0,0.0,0,0.0,0,0.0,0,0.1
+shiu2024_020,first,shiu2024|screen|stim=mist,0,mist,MN9 / rostrum extension,0,1.9,0,0.0,0,0.0,1,2.0333,0,-0.9333
+shiu2024_022,first,shiu2024|screen|stim=fudog,0,fudog,MN9 / rostrum extension,1,3.2333,0,0.0,0,0.0,0,0.5333,1,7.5667
+shiu2024_028,first,shiu2024|screen|stim=bamboo,0,bamboo,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_031,first,shiu2024|screen|stim=bobber,0,bobber,MN9 / rostrum extension,-1,-5.8667,0,0.0333,0,0.0333,-1,-2.7667,-1,-5.9
+shiu2024_032,first,shiu2024|screen|stim=box,0,box,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_036,first,shiu2024|screen|stim=buddy,0,buddy,MN9 / rostrum extension,-1,-9.5,-1,-9.5,-1,-9.5,-1,-9.4667,-1,-9.5
+shiu2024_047,first,shiu2024|screen|stim=gazebo,0,gazebo,MN9 / rostrum extension,0,-0.0333,0,0.0,0,0.0,0,0.2333,0,-0.6667
+shiu2024_050,first,shiu2024|screen|stim=good_dog,0,good_dog,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_052,first,shiu2024|screen|stim=handle,0,handle,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_053,first,shiu2024|screen|stim=handup,0,handup,MN9 / rostrum extension,-1,-2.7667,-1,-2.1,0,-1.8,-1,-3.1667,-1,-2.8333
+shiu2024_056,first,shiu2024|screen|stim=horntail,0,horntail,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_058,first,shiu2024|screen|stim=hound,0,hound,MN9 / rostrum extension,0,-1.3333,0,-0.2333,0,-0.1667,0,0.0,0,-1.5667
+shiu2024_059,first,shiu2024|screen|stim=hyacinth,0,hyacinth,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_061,first,shiu2024|screen|stim=kelp,0,kelp,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_070,first,shiu2024|screen|stim=moor,0,moor,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_074,first,shiu2024|screen|stim=nori,0,nori,MN9 / rostrum extension,-1,-9.4667,-1,-9.1333,-1,-8.8333,-1,-8.1333,-1,-9.4667
+shiu2024_076,first,shiu2024|screen|stim=OinkT,0,OinkT,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_080,first,shiu2024|screen|stim=peafowl,0,peafowl,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_082,first,shiu2024|screen|stim=phantom,1,phantom,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_083,first,shiu2024|screen|stim=planter,0,planter,MN9 / rostrum extension,0,-0.5333,0,-0.4667,0,-0.4333,0,-0.7,0,-0.7
+shiu2024_086,first,shiu2024|screen|stim=puddle,0,puddle,MN9 / rostrum extension,-1,-9.4667,-1,-9.3333,-1,-9.2333,-1,-9.4,-1,-9.4667
+shiu2024_087,first,shiu2024|screen|stim=rocket,0,rocket,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_091,first,shiu2024|screen|stim=shark,0,shark,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_095,first,shiu2024|screen|stim=sullivan,0,sullivan,MN9 / rostrum extension,0,-0.1667,0,0.0,0,0.0,0,0.0,0,-1.5667
+shiu2024_096,first,shiu2024|screen|stim=sundrop,0,sundrop,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_100,first,shiu2024|screen|stim=TPN4,0,TPN4,MN9 / rostrum extension,0,-0.2667,0,0.0,0,0.0,-1,-2.9333,0,-1.0667
+shiu2024_101,first,shiu2024|screen|stim=trident,0,trident,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_108,first,shiu2024|screen|stim=usnea,1,usnea,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_109,first,shiu2024|screen|stim=wafflecone,0,wafflecone,MN9 / rostrum extension,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0
+shiu2024_111,first,shiu2024|screen|stim=web,0,web,MN9 / rostrum extension,-1,-9.3,-1,-8.8,-1,-7.9667,-1,-6.8667,-1,-9.0333
+Liu_and_Wilson_2013_PNAS_001,round2,Liu_and_Wilson_2013_PNAS,-1,glutamatergic antennal lobe local neurons (Glu-LNs),antennal lobe projection neurons (PNs),0,-0.7341,-1,-3.553,-1,-3.2878,-1,-8.7805,-1,-4.6851
+Liu_and_Wilson_2013_PNAS_003,round2,Liu_and_Wilson_2013_PNAS,-1,glutamatergic antennal lobe local neurons (Glu-LNs),GABAergic antennal lobe local neurons (GABA-LNs),0,3.9678,1,68.0646,1,67.8952,1,91.4279,1,68.2753
+Hong_and_Wilson_2015_Neuron_005,round2,Hong_and_Wilson_2015_Neuron,1,ORNs of glomerulus DA2,"GABAergic antennal lobe LNs (population, across glomeruli)",0,1.0388,1,66.9841,1,60.5306,1,102.8066,1,72.5429
+Mauss_2015_Cell_001,round2,Mauss_2015_Cell,-1,"LPi3-4 neurons (lobula plate intrinsic, glutamatergic)",VS cells (vertical-system lobula plate tangential cells),0,-0.2542,0,-0.2292,0,-0.2,0,-0.5229,0,-0.3417
+Root_2008_Neuron_002,round2,Root_2008_Neuron,1,Or47b ORNs (VA1lm glomerulus),VA1lm PNs,1,139.5128,1,117.6,1,110.2641,1,150.3795,1,136.5718
+Root_2008_Neuron_004,round2,Root_2008_Neuron,1,ORNs of DA1 glomerulus (cVA),DA1 PNs (dendrites),1,75.2902,1,145.0333,1,136.7157,1,83.0137,1,82.6686
+Keleş_2020_Cell_Rep_001,round2,Keleş_2020_Cell_Rep,1,T3 neurons (columnar lobula/medulla),"LC11 (lobula columnar, glomerulus terminals)",1,77.1134,1,76.9491,1,75.5336,1,134.1709,1,109.9486
+Keleş_2020_Cell_Rep_002,round2,Keleş_2020_Cell_Rep,0,T2 neurons (columnar),"LC11 (lobula columnar, glomerulus terminals)",-1,-3.9811,1,2.2808,1,10.089,1,90.794,1,16.9168
+Keleş_2020_Cell_Rep_003,round2,Keleş_2020_Cell_Rep,0,T4/T5 neurons,"LC11 (lobula columnar, glomerulus terminals)",-1,-2.1362,-1,-3.0076,-1,-2.0785,-1,-6.237,-1,-4.0171
+Sayin_2019_Neuron_001,round2,Sayin_2019_Neuron,-1,OA-VPM4 (octopaminergic ventral paired median neuron),MBON-g1pedc>a/b (MVP2),1,17.1833,1,9.3333,1,8.65,1,25.15,1,24.95
+von_Reyn_2017_Neuron_001,round2,von_Reyn_2017_Neuron,1,LC4 (lobula columnar neurons),giant fiber descending neurons (GF),1,109.9833,1,112.8167,1,107.4833,1,150.2167,1,125.6833
+von_Reyn_2017_Neuron_002,round2,von_Reyn_2017_Neuron,0,LC11 (lobula columnar neurons),giant fiber descending neurons (GF),-1,-9.75,-1,-7.4667,-1,-6.2333,-1,-9.2667,-1,-9.15
+Alpert_2020_Curr_Biol_001,round2,Alpert_2020_Curr_Biol,1,small ventral lateral neurons (sLNv; PDF clock neurons),DN1a clock neurons,0,0.8667,0,0.775,0,0.6083,0,1.525,0,0.75
+Alpert_2020_Curr_Biol_002,round2,Alpert_2020_Curr_Biol,1,small ventral lateral neurons (sLNv) activated during a cold step,DN1a clock neurons,0,0.8667,0,0.775,0,0.6083,0,1.525,0,0.75
+Frighetto_2026_Curr_Biol_001,round2,Frighetto_2026_Curr_Biol,1,"T3 neurons (presynaptic terminals, about three per hologram)",LC17 neurons (most proximal dendritic branch),1,6.0604,1,11.4965,1,14.8545,1,72.8957,1,17.8318
+Ho_2022_Curr_Biol_001,round2,Ho_2022_Curr_Biol,1,"R5 ring neurons (EB sleep-drive neurons), single cell",EPG neurons (single cell),0,-1.3326,-1,-3.122,-1,-2.8539,0,-1.5723,0,-1.4213
+PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793_001,round2,PMCHTML_3A_Jeanne_and_Wilson_2015_Neuron_PMC5488793,1,DA1 olfactory receptor neurons (ORNs),"DA1 projection neurons (six uniglomerular PNs, Mz19-Gal4 positive)",1,75.2902,1,145.0333,1,136.7157,1,95.2314,1,91.6255
+Green_2017_Nature_001,round2,Green_2017_Nature,1,"P-EN1 (shifting neurons, protocerebral bridge-ellipsoid body-noduli), local 1-2 glomeruli",E-PG (ellipsoid body-protocerebral bridge-gall neurons),1,24.317,1,27.2532,1,30.7035,1,63.295,1,49.234
+Green_2017_Nature_002,round2,Green_2017_Nature,1,"P-EN2 (shifting neurons), local 1-2 glomeruli",E-PG (ellipsoid body-protocerebral bridge-gall neurons),1,25.7957,1,18.7461,1,21.0468,1,56.0376,1,38.5447
+Yao_2012_J_Neurophysiol_001,round2,Yao_2012_J_Neurophysiol,0,PDF-expressing LNvs (l-LNv and s-LNv together),LNd clock neurons (Ca2+),1,4.0556,1,2.9722,1,2.5778,1,5.9333,1,3.1806
+Lu_2022_Nature_001,round2,Lu_2022_Nature,-1,SpsP neurons,PFNd neurons,-1,-4.5333,-1,-6.4,-1,-5.4233,-1,-7.2683,-1,-4.6283
+Muraro_2015_J_Neurosci_001,round2,Muraro_2015_J_Neurosci,1,L2 lamina monopolar neurons (cholinergic),"large lateral ventral neurons (lLNvs, PDF+)",0,-0.3875,0,-0.3875,0,-0.2583,0,-0.1792,0,-0.3208
+Huoviala_2018_bioRxiv_001,round2,Huoviala_2018_bioRxiv,1,"Or56a ORNs (geosmin-specific olfactory receptor neurons), via geosmin odor",DA2 uniglomerular projection neurons,1,95.903,1,67.297,1,53.0848,1,98.5364,1,96.2455
+Huoviala_2018_bioRxiv_002,round2,Huoviala_2018_bioRxiv,1,"Or56a ORNs (geosmin-specific olfactory receptor neurons), via geosmin odor",LHAV1a1 lateral horn neurons (2 per hemisphere; LH dendrites imaged),1,138.9778,1,17.4167,0,5.3611,1,144.35,1,135.1778
+Suzuki_2020_Curr_Biol_R02,round2,Suzuki_2020_Curr_Biol,1,OR67d ORNs (cVA-responsive ORNs of glomerulus DA1),DA1 projection neurons,1,75.2902,1,145.0333,1,136.7157,1,83.0137,1,82.6686
+Suzuki_2020_Curr_Biol_R03,round2,Suzuki_2020_Curr_Biol,1,OR67d ORNs (cVA),5-HT7R MiMIC LNs (11-12 GABAergic LNs),1,13.5141,1,77.5274,1,75.8601,1,106.9354,1,82.4893
+Yaksi_and_Wilson_2010_Neuron_R05,round2,Yaksi_and_Wilson_2010_Neuron,1,ORNs of glomerulus DA1 (cis-vaccenyl acetate is the only known ligand),DA1 projection neurons,1,75.2902,1,145.0333,1,136.7157,1,83.0137,1,82.6686

@@ -2,19 +2,9 @@
 
 The whole-brain fly model from Shiu et al. (Nature, 2024) assumes every synapse in the FlyWire connectome has the same strength. In Shiu's model, a connection's weight is its synapse count times one constant, and the sign comes from the predicted neurotransmitter. The goal of this project is simple: Using machine learning, can you create a model that predicts real fly experiments better than raw synapse counts do?
 
-## What was tested
-
-The benchmark has 288 usable experiments from 36 published papers. In each one, a researcher stimulated a group of neurons and recorded another. Each paper reports excitation (+1), inhibition (−1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides. Sources are in [SOURCES.md](SOURCES.md).
-
-194 rows were used for fitting and 94 were held out for testing. The test rows were frozen and committed before any model was fitted. Rows that repeat the same stimulus and readout are kept together on one side (rules in `src/split.py` and `src/split6.py`).
-
-I used Shiu's raw weights as a starting point. Four fitted versions were compared against them: `fit5` (five global scale factors), `fit5_low` (the same model as fit5 with a lower bound on the global scale), and two richer versions, `v1` and `v2`, with separate knobs for transmitter type, presynaptic class and a few other things. All were fitted with CMA-ES on the training rows only.
-
-Every model was scored once on the 94 held-out rows. I decided the threshold for statistically significant improvement before starting training or testing. I decided that the 95% confidence interval of the balanced-accuracy test has to not include 0, and an exact sign test has to give p < 0.05.
-
 ## Result
 
-Balanced accuracy scores on the 94 test rows (67 from the first benchmark, 27 from round 2):
+Balanced accuracy on 94 held-out experiments:
 
 | Model | All 94 | First benchmark (67) | Round 2 (27) |
 |---|---|---|---|
@@ -24,18 +14,37 @@ Balanced accuracy scores on the 94 test rows (67 from the first benchmark, 27 fr
 | v1 | 0.594 | 0.637 | 0.393 |
 | v2 | 0.594 | 0.637 | 0.393 |
 
-The main comparison to look at is v2 vs Shiu on all 94 rows. v2 performed 0.040 better, but the confidence interval runs from −0.013 to +0.122 (includes zero). The rule for significant improvement was not met.
+The main comparison to look at is v2 vs Shiu on all 94 rows. v2 scored 0.04 higher, but the 95% confidence interval runs from -0.013 to +0.122, which includes zero. The two models only disagree on 5 rows, and the exact sign test gives p = 1.0. The rule for a significant improvement was not met, and it wasn't met for any of the other three versions either.
 
 In other words, because of a lack of data to test on, I cannot say for certain which model is better at predicting fruit-fly behavior.
 
-The full results are in `results/phase7/final_test/final_report.md`. The cross-validation files are in `results/phase7/` and `results/phase7/v2/`, and every phase has its own folder under `results/`.
+A later attempt kept Shiu's weights and changed only how the answer is read from the simulation. It did not beat Shiu on the training rows, so no new test was run.
 
-## Other results
+## The models
 
-- Shiu's model reproduces on the v783 connectome. The sugar, bitter and antennal grooming experiments match the paper's claims, and water drives the feeding motor neuron only weakly at 150 Hz. The v630 sugar run matches the repo's saved output when run at 200 Hz, which is the rate that file was actually made with (`results/phase1/`).
-- I created a faster simulator (Saccade Mayflower) that matches Brian2's accuracy (r ≥ 0.9995) and runs a whole-brain trial in 0.3 to 2.6 seconds (`results/phase2/`).
-- Sensitivity analysis. The model only works in a narrow band of global weights. Three of the six predictions checked are fragile and depend on inhibition and on weak connections (`results/phase3/`).
-- 749 candidate experiment rows read from 166 papers, of which 88 could be mapped to FlyWire neurons (`benchmark/round2/`).
+All four versions start from Shiu's weights and change them with a small number of shared settings (knobs), fitted with CMA-ES on training rows only. With every knob at its default, the weights are exactly Shiu's.
+
+| Model | Knobs | What they change |
+|---|---|---|
+| fit5 | 5 | overall weight size, inhibitory GABA weights, inhibitory glutamate weights, how weight grows with synapse count, very weak connections (1 or 2 synapses) |
+| fit5_low | 5 | the same as fit5, with a lower limit on the overall weight size |
+| v1 | 14 | weight size for each transmitter type, synapse count and weak connections, confidence of the transmitter prediction, updated transmitter annotations, and input strength for each stimulation method |
+| v2 | 19 | v1 plus four presynaptic classes (sensory, central, ascending or descending, visual) and one more stimulation method |
+
+The fitted values are in `models/`. fit5, fit5_low and v1 were fitted on the first benchmark's training rows. v2 also used the round-2 training rows.
+
+## The benchmark
+
+288 usable experiments from 36 published papers. In each one, a researcher stimulated a group of neurons and recorded another. Each paper reports excitation (+1), inhibition (-1) or no response (0). Every row gives its paper, figure and the FlyWire neurons on both sides.
+
+194 rows are for fitting and 94 were held out for testing. Rows that repeat the same stimulus and readout are kept together on one side. The 67 test rows from the first benchmark were frozen and committed before any model was fitted. The 27 round-2 test rows were frozen before v2 was fitted (the other versions never use round-2 rows). Every model was scored once on the 94 test rows.
+
+A model calls a row +1 if the readout firing rate rises by at least 2 Hz with p < 0.01 across trials, -1 if it falls that much, and 0 otherwise. The bar for a significant improvement was set before testing: the 95% confidence interval of the balanced-accuracy difference has to stay above 0, and an exact sign test has to give p < 0.05.
+
+## Other findings
+
+- Shiu's model reproduces on the v783 connectome. The sugar, bitter and antennal grooming experiments match the paper's claims, and water drives the feeding motor neuron only weakly at 150 Hz.
+- The model only works in a narrow band of overall weight sizes. Three of the six predictions checked are fragile and depend on inhibition and on weak connections.
 
 ## Limitations
 
@@ -46,40 +55,39 @@ The full results are in `results/phase7/final_test/final_report.md`. The cross-v
 
 ## Running it
 
+You need Python 3, git and about 420 MB of disk space for the data.
+
 ```bash
 pip install -r requirements.txt
-bash scripts/get_data.sh      # downloads pinned data into data/ and builds data/neurons.parquet
-python3 src/final_report.py   # rebuilds the final test report from the saved predictions
+bash get_data.sh                                   # Shiu et al.'s model files and the FlyWire annotations
+python3 -m in_flyght.score                         # the results table, from the saved test predictions
+python3 -m in_flyght.predict v2 --out v2_test.csv  # simulate the test rows again
+python3 -m in_flyght.train v2                      # fit v2 again on the training rows
 ```
 
-`get_data.sh` fetches two repositories at pinned commits (about 420 MB):
-
-- Shiu et al.'s model code and connectome files: [philshiu/Drosophila_brain_model](https://github.com/philshiu/Drosophila_brain_model)
-- FlyWire neuron annotations, release v3.2.0: [flyconnectome/flywire_annotations](https://github.com/flyconnectome/flywire_annotations)
-
-## Layout
+The model names for `predict` are `shiu`, `fit5`, `fit5_low`, `v1` and `v2`. Simulating and fitting use the whole brain, so they take a while.
 
 | Folder | Contents |
 |---|---|
-| `src/` | simulators, fitting code, scoring, split rules |
-| `scripts/` | data download, run chains, literature search tools |
-| `benchmark/` | experiment tables, frozen splits, FlyWire mappings |
-| `results/` | outputs and protocols for each phase |
-| `figures/` | plots from phases 1 to 5 |
+| `in_flyght/` | simulator, weight models, fitting, prediction and scoring |
+| `models/` | fitted knob values and what fitting needs |
+| `benchmark/` | the experiments, the train/test split and the saved test predictions |
 | `third_party/` | Shiu et al.'s license |
+
+The simulator here is [Saccade](https://github.com/lucasisjacked/Saccade) Mayflower, which was written for this project. It matches Brian2's firing rates (r of at least 0.9995). It is now a legacy version, and new work should use Saccade Myriad. It stays in this repo so the numbers above come out the same.
 
 ## AI disclosure
 
-All model architecture, major decisions, research, data analysis, and this very readme was created by humans (me!). Artificial intelligence tools were used for coding the model itself.
+Artificial intelligence tools were used for parts of the development of this project.
 
 ## Credits
 
-- The model and connectome files come from Shiu, P. K. et al. (2024). A Drosophila computational brain model reveals sensorimotor processing. *Nature* 634, 210–219. Their code is MIT-licensed, and anything copied from it keeps their license notice.
+- The model and connectome files come from Shiu, P. K. et al. (2024). A Drosophila computational brain model reveals sensorimotor processing. *Nature* 634, 210-219. Their code is MIT-licensed, and anything copied from it keeps their license notice.
 - The connectome is FlyWire: Dorkenwald, S. et al. (2024). Neuronal wiring diagram of an adult brain. *Nature*.
 - Neuron annotations: Schlegel, P. et al. (2024). Whole-brain annotation and multi-connectome cell typing of Drosophila. *Nature*, plus later updates in the flywire_annotations repo.
-- Spiking simulations use Brian2: Stimberg, M., Brette, R. & Goodman, D. F. M. (2019). *eLife* 8, e47314.
+- Brian2: Stimberg, M., Brette, R. & Goodman, D. F. M. (2019). *eLife* 8, e47314.
 
-The full list of benchmark papers is in [SOURCES.md](SOURCES.md).
+The 36 benchmark papers are listed in [CREDITS.md](CREDITS.md).
 
 ## License
 
